@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "research_date": "2026-11-27",
+  "source_artifacts": {
+    "archive_sha256": "c582f826f1442fc9e7b34440ebb86741e8aeb5a197a239a397bd7204a4b1e1f3",
+    "bundle_sha256": "0ee4eed1bc21cc1b202cf119f0afda3f5336a28381ec34fc7b651b3d8b8bc18b",
+    "proxy_sha256": "d1a7279388af55ce366fa0386b0afa4322f4a86777c011d26aca637f21704318",
+    "npm_integrity": "sha512-rCd7XQDT3srplmeWA5GpEdS7UT63yQrCLuPS8im7D3V6M7+4EyYfEqfH0F2N4cnTC8/Q1FqkpheZpZ1fTU49LA=="
+  },
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 8,
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+    },
+    {
+      "path": "data/PARITY.json",
+      "bytes": 256,
+      "sha256": "a7ba4de29b50eea73eb983e26381444b463cb6a701c2582082a6cce1f60b2968"
+    },
+    {
+      "path": "data/PIN-CHANGES.json",
+      "bytes": 1662,
+      "sha256": "752aacab47d8db485d6eed68f0b9f60f7776ae1b0fdb65ab233b5518541ec356"
+    },
+    {
+      "path": "data/RESULTS.json",
+      "bytes": 8659,
+      "sha256": "de149b6edc65608aa72d58365085bb77ddc5e68306f643b7a7404e338f06ff84"
+    },
+    {
+      "path": "data/SCOPE-RETRY.json",
+      "bytes": 3727,
+      "sha256": "fdb1fd864b008ae979f6537fc706d0d38824a520603aa4bb081c51f25660a6f9"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4549,
+      "sha256": "f4119f70b63c83490a0d7e1ffe32ed1935c5bd4fec98f6e5fcee20233d400852"
+    }
+  ]
+}

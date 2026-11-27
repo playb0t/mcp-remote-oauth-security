@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "replacements": 16,
+  "files": [
+    {
+      "id": "pin-01",
+      "series": "v2",
+      "sha256_before": "fd716291268389a3e51a13dec224d78fc35e9d54b9c8f81da358a80fac5ba868",
+      "sha256_after": "d141301ee3fc01e67316610f81384273fed913e8546e41c6635aabfbe078833d",
+      "substitutions": 3
+    },
+    {
+      "id": "pin-02",
+      "series": "cache-r2",
+      "sha256_before": "fd716291268389a3e51a13dec224d78fc35e9d54b9c8f81da358a80fac5ba868",
+      "sha256_after": "d141301ee3fc01e67316610f81384273fed913e8546e41c6635aabfbe078833d",
+      "substitutions": 3
+    },
+    {
+      "id": "pin-03",
+      "series": "cache-r3",
+      "sha256_before": "fd716291268389a3e51a13dec224d78fc35e9d54b9c8f81da358a80fac5ba868",
+      "sha256_after": "d141301ee3fc01e67316610f81384273fed913e8546e41c6635aabfbe078833d",
+      "substitutions": 3
+    },
+    {
+      "id": "pin-04",
+      "series": "five",
+      "sha256_before": "61f5b1be2c104bd9cb3af1de1094ab6b5d771705682ec5340b429cb26bb087ae",
+      "sha256_after": "38bd52d4256e50474af64744f0c7711c4d11702749abc3d40759624cac25ec0c",
+      "substitutions": 1
+    },
+    {
+      "id": "pin-05",
+      "series": "five",
+      "sha256_before": "cf01c89a7dfdf9127d9f15bf678c2b584d6e6ad28194eb5a82d15512659acf1c",
+      "sha256_after": "48daf0f9a4a269bbad5e012cb1f426a3aff286a0edd3684ea452288825bdc3bf",
+      "substitutions": 1
+    },
+    {
+      "id": "pin-06",
+      "series": "extra",
+      "sha256_before": "2fb77596c33bebfbd2ecd9aad79701ab783fd959cf0c7c08cba0cddbdb1dea0d",
+      "sha256_after": "3d3b47e9af4d7e455b06fe45b5236495c06912e9a2fa0e83ae0c33cd8700c13e",
+      "substitutions": 5
+    }
+  ]
+}

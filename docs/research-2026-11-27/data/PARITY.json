@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "node_version_recorded": "24.20.0",
+  "node_binary_sha256": "5c976096e04e5c2c1f091938926234cc9fbebfe9787ddd149351b3b0ecc707b5",
+  "dependency_files_matched": 889,
+  "reference_version": "0.16.7",
+  "observed_version": "0.17.1"
+}

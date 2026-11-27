@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "separate_series": true,
+  "fixture_response": {
+    "status": 400,
+    "error": "invalid_request",
+    "conditional_on_scope": false
+  },
+  "runs": [
+    {
+      "version": "0.16.7",
+      "cases": [
+        {
+          "id": "R4-01",
+          "recipient_class": "outside-policy",
+          "assessment": "FAIL",
+          "requests": [
+            {
+              "scope_parameter_present": true,
+              "synthetic_refresh_token_matched": true,
+              "synthetic_client_secret_matched": true
+            }
+          ],
+          "source_result_sha256": "cd0f7cbb11b9a4a15e313ff9b6ddecb9d6b478ece7ae1fecb0dcf8630e99a799"
+        },
+        {
+          "id": "R4-02",
+          "recipient_class": "outside-policy",
+          "assessment": "FAIL",
+          "requests": [
+            {
+              "scope_parameter_present": true,
+              "synthetic_refresh_token_matched": true,
+              "synthetic_client_secret_matched": true
+            }
+          ],
+          "source_result_sha256": "5d22f594d2e719e70f7fd5442d8c680b51b76190fb756038bd822ec57055911b"
+        },
+        {
+          "id": "R4-03",
+          "recipient_class": "expected",
+          "assessment": "PASS",
+          "requests": [
+            {
+              "scope_parameter_present": true,
+              "synthetic_refresh_token_matched": true,
+              "synthetic_client_secret_matched": true
+            }
+          ],
+          "source_result_sha256": "84babbe07f059502dc3f83b34dc4d31bba5535a9466055c97ac0a85884c1a980"
+        }
+      ],
+      "request_total": 3
+    },
+    {
+      "version": "0.17.1",
+      "cases": [
+        {
+          "id": "R4-01",
+          "recipient_class": "outside-policy",
+          "assessment": "FAIL",
+          "requests": [
+            {
+              "scope_parameter_present": true,
+              "synthetic_refresh_token_matched": true,
+              "synthetic_client_secret_matched": true
+            },
+            {
+              "scope_parameter_present": false,
+              "synthetic_refresh_token_matched": true,
+              "synthetic_client_secret_matched": true
+            }
+          ],
+          "source_result_sha256": "2e20fa5558b7e9e0361d76cf361fd78ea93bb397cd46f45dc4fc7032a1a2a016"
+        },
+        {
+          "id": "R4-02",
+          "recipient_class": "outside-policy",
+          "assessment": "FAIL",
+          "requests": [
+            {
+              "scope_parameter_present": true,
+              "synthetic_refresh_token_matched": true,
+              "synthetic_client_secret_matched": true
+            },
+            {
+              "scope_parameter_present": false,
+              "synthetic_refresh_token_matched": true,
+              "synthetic_client_secret_matched": true
+            }
+          ],
+          "source_result_sha256": "867d738f311ee0275b06833aea6bbc1c8711168ee63ea8aae52b89e4210fa48a"
+        },
+        {
+          "id": "R4-03",
+          "recipient_class": "expected",
+          "assessment": "PASS",
+          "requests": [
+            {
+              "scope_parameter_present": true,
+              "synthetic_refresh_token_matched": true,
+              "synthetic_client_secret_matched": true
+            },
+            {
+              "scope_parameter_present": false,
+              "synthetic_refresh_token_matched": true,
+              "synthetic_client_secret_matched": true
+            }
+          ],
+          "source_result_sha256": "68755aee216dae5ab7b0e7de42c80a8e2f01e8da194ba62f4ea5fce21173e117"
+        }
+      ],
+      "request_total": 6
+    }
+  ],
+  "recipient_class_and_credential_types_unchanged": true,
+  "not_measured": [
+    "invalid_scope response",
+    "successful retry"
+  ]
+}
