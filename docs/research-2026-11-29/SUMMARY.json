@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "research_date": "2026-11-29",
+  "baseline": {
+    "version": "0.17.1",
+    "git_head": "c1d76e4293b538697a15ce79497038ec91099847",
+    "archive_sha256": "c582f826f1442fc9e7b34440ebb86741e8aeb5a197a239a397bd7204a4b1e1f3"
+  },
+  "candidate": {
+    "version": "0.17.2",
+    "npm_published_utc": "2026-11-28T07:53:11.582Z",
+    "git_head": "edf15ef30b86492b598a437ed9967abb3ca58e80",
+    "archive_sha256": "13bc26baf203a87be0c839419ea226de34a41cdd8a01959a66d605f2b9e60f13"
+  },
+  "upstream": {
+    "pull_request": 406,
+    "commits_since_baseline": 1,
+    "npm_dependency_declaration_changed": false,
+    "lockfile_changed": false
+  },
+  "comparison": {
+    "completed_pairs": 22,
+    "setup_failure_records": 4,
+    "default_scenarios_only": true,
+    "seven_bounded_observations_retained": true,
+    "records": [
+      "F-01",
+      "F-02",
+      "F-04",
+      "F-08",
+      "F-09",
+      "F-10",
+      "F-11"
+    ],
+    "setup_error_stage": "directory_layout_before_measurement",
+    "setup_failure_series_rerun": 4
+  },
+  "f08_log_review": {
+    "saved_pairs": 3,
+    "matched_recording_outcomes": 3,
+    "matched_recorded_request_sequences": 3,
+    "matched_process_stop": 3,
+    "raw_log_equality": false,
+    "bounded_observation_changed": false
+  },
+  "hardening_classification_retained": [
+    "F-04",
+    "F-11"
+  ],
+  "author": "Alex Gercog"
+}
