@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "research_date": "2026-12-04",
+  "source_artifacts": {
+    "repo_base": "d1ddc94f34b8804c14b3df7380855aa7b9ccffd7",
+    "package_archive_sha256": "63cafc6880a1d9fde2a1adb3c9f3f0f3e2a0defc405ef9f9f6f8f76bc1495639"
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 2121,
+      "sha256": "e991d011d795220aab4bb61bae11698719cf8eea786a3e80e80c373e97d50c5b"
+    },
+    {
+      "path": "SUMMARY.json",
+      "bytes": 1251,
+      "sha256": "a25e71301a3ce32b36bc25910a16dc9a52736961474bde3453d3db20c62c060a"
+    }
+  ]
+}

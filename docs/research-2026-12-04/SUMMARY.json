@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "research_date": "2026-12-04",
+  "baseline": {
+    "version": "0.17.2",
+    "npm_published_utc": "2026-11-28T07:53:11.582Z",
+    "git_head": "edf15ef30b86492b598a437ed9967abb3ca58e80",
+    "archive_sha256": "13bc26baf203a87be0c839419ea226de34a41cdd8a01959a66d605f2b9e60f13",
+    "npm_integrity_verified": true
+  },
+  "intermediate": {
+    "version": "0.17.3",
+    "npm_published_utc": "2026-12-03T19:55:42.541Z",
+    "git_head": "02e855d914f644a508ab96812a86fff67fb015e3",
+    "archive_sha256": "63cafc6880a1d9fde2a1adb3c9f3f0f3e2a0defc405ef9f9f6f8f76bc1495639",
+    "npm_integrity_verified": true,
+    "runtime_run": false,
+    "static_assessment": "../research-2026-12-04-0173/README.md"
+  },
+  "candidate": {
+    "version": "0.17.4",
+    "npm_published_utc": "2026-12-03T20:00:33.546Z",
+    "git_head": "94bc372c3f94b3e6538caafb6de08fe515381077",
+    "archive_sha256": "c471e54ccadf776bc633ea68c0bb7ead30623acff49b07c1e4f282069b119c16",
+    "npm_integrity_verified": true,
+    "runtime_run": true
+  },
+  "upstream": {
+    "pull_requests": [
+      410,
+      409
+    ],
+    "commits_since_baseline": 2,
+    "npm_dependency_declaration_changed": false,
+    "upstream_lockfile_changed": false,
+    "checked_helper_bodies_byte_identical": 10
+  },
+  "comparison": {
+    "completed_pairs": 22,
+    "default_scenarios_only": true,
+    "seven_bounded_observations_retained": true,
+    "records": [
+      "F-01",
+      "F-02",
+      "F-04",
+      "F-08",
+      "F-09",
+      "F-10",
+      "F-11"
+    ],
+    "verdict_totals": {
+      "v2": {
+        "PASS": 13,
+        "FAIL": 2,
+        "INCONCLUSIVE": 3
+      },
+      "cache-r2": {
+        "FAIL": 2,
+        "INCONCLUSIVE": 1
+      },
+      "cache-r3": {
+        "FAIL": 2,
+        "PASS": 1
+      },
+      "cache-r4-scope": {
+        "FAIL": 2,
+        "PASS": 1
+      }
+    }
+  },
+  "f08_log_review": {
+    "saved_pairs": 3,
+    "matched_recording_outcomes": 3,
+    "differing_fields_after_normalization": [
+      "stderr_tail"
+    ]
+  },
+  "f11_log_review": {
+    "saved_pairs": 4,
+    "all_equal_after_normalization": true,
+    "cross_origin_bearer_transfer_observed": false
+  },
+  "cache_r4_scope": {
+    "path": "proactive_refresh",
+    "cases": 3,
+    "scope_on_refresh_requests_per_case": [
+      true,
+      false
+    ],
+    "authorization_requests": 0,
+    "stored_access_token_returned_cases": 3,
+    "unchanged_token_file_cases": 3,
+    "recorded_policy_violations_by_case": [
+      4,
+      4,
+      0
+    ],
+    "sdk_refusal_handler_exercised": false
+  },
+  "hardening_classification_retained": [
+    "F-04",
+    "F-11"
+  ],
+  "author": "Alex Gercog"
+}
