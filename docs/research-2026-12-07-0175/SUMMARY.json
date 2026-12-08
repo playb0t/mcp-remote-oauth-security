@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "research_date": "2026-12-07",
+  "author": "Alex Gercog",
+  "assessment_type": "static_package_comparison",
+  "baseline": {
+    "version": "0.17.4",
+    "npm_published_utc": "2026-12-03T20:00:33.546Z",
+    "git_head": "94bc372c3f94b3e6538caafb6de08fe515381077",
+    "archive_sha256": "c471e54ccadf776bc633ea68c0bb7ead30623acff49b07c1e4f282069b119c16",
+    "npm_integrity_verified": true
+  },
+  "candidate": {
+    "version": "0.17.5",
+    "npm_published_utc": "2026-12-07T09:33:18.935Z",
+    "git_head": "e6e7722c3763d5bef94451b6bfc2f0907a90012a",
+    "archive_sha256": "62e62894b8ef3de29df05d5f1bfb95dd709b93ef326e05fe8af5d51a94e63157",
+    "npm_integrity_verified": true
+  },
+  "upstream": {
+    "pull_request": 415,
+    "commits_since_baseline": 1,
+    "next_release": "0.18.0",
+    "next_release_contains_candidate_commit": true
+  },
+  "comparison": {
+    "normalization": [
+      "package version",
+      "main bundle filename and matching entrypoint imports"
+    ],
+    "changed_packaged_files_after_normalization": [
+      "dist/main-chunk.js"
+    ],
+    "checked_helper_bodies_byte_identical": 12,
+    "runtime_run": false,
+    "stream_close_cancellation_measured": false,
+    "cve_version_ranges_reassessed": false
+  }
+}

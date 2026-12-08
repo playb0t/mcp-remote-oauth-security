@@ -30,6 +30,8 @@
 | 2026-11-29 | [0.17.2 default-scenario assessment](docs/research-2026-11-29/README.md): observations retained for the seven original records. The release is one upstream commit. The F-08 full-CLI logs differ from 0.17.1 in per-run values and in the placement of two diagnostic lines; the recorded result is the same. |
 | 2026-12-04 | [0.17.3 static package assessment](docs/research-2026-12-04-0173/README.md): the published package adds an SDK refresh-refusal fallback. Ten checked helper bodies matched 0.17.2. Runtime behavior was outside this assessment. |
 | 2026-12-04 | [0.17.4 default-scenario assessment](docs/research-2026-12-04/README.md): observations retained for the seven original records. The proactive refresh comparison leaves the new SDK sign-in fallback unmeasured. |
+| 2026-12-07 | [0.17.5 static package assessment](docs/research-2026-12-07-0175/README.md): the published package changes how the proxy cancels a client request. Twelve checked helper bodies matched 0.17.4. Runtime behavior was outside this assessment. |
+| 2026-12-07 | [0.18.0 default-scenario assessment](docs/research-2026-12-07/README.md): observations retained for the seven original records. The new `--header-command` and `--no-oauth` options were not set in the run and remain unmeasured. |
 
 ## Coordination status
 

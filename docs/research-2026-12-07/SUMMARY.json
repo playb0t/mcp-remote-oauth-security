@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "research_date": "2026-12-07",
+  "readback_date": "2026-12-08",
+  "baseline": {
+    "version": "0.17.4",
+    "npm_published_utc": "2026-12-03T20:00:33.546Z",
+    "git_head": "94bc372c3f94b3e6538caafb6de08fe515381077",
+    "archive_sha256": "c471e54ccadf776bc633ea68c0bb7ead30623acff49b07c1e4f282069b119c16",
+    "npm_integrity_verified": true
+  },
+  "intermediate": {
+    "version": "0.17.5",
+    "npm_published_utc": "2026-12-07T09:33:18.935Z",
+    "git_head": "e6e7722c3763d5bef94451b6bfc2f0907a90012a",
+    "archive_sha256": "62e62894b8ef3de29df05d5f1bfb95dd709b93ef326e05fe8af5d51a94e63157",
+    "npm_integrity_verified": true,
+    "runtime_run": false,
+    "static_assessment": "../research-2026-12-07-0175/README.md"
+  },
+  "candidate": {
+    "version": "0.18.0",
+    "npm_published_utc": "2026-12-07T09:35:53.413Z",
+    "git_head": "64a55e93928ac67575d718949512f439ef9ff293",
+    "archive_sha256": "8cd3aa9b167d29a5d92a468d36645094d470cfbf18126abae58b5f106d37d695",
+    "npm_integrity_verified": true,
+    "runtime_run": true
+  },
+  "upstream": {
+    "pull_requests": [
+      415,
+      413,
+      412
+    ],
+    "commits_since_baseline": 3,
+    "npm_dependency_declaration_changed": false,
+    "bundled_sdk_client_and_core": "2.4.0",
+    "bundled_sdk_changed": false,
+    "checked_helper_bodies_byte_identical": 12
+  },
+  "authorization_path_change": {
+    "function": "connectToRemoteServer",
+    "no_oauth_ends_attempt_on_401": true,
+    "header_command_wrapper_returns_original_fetch_when_unset": true,
+    "basis": "static reading of the published bundle",
+    "options_set_in_the_run": []
+  },
+  "comparison": {
+    "completed_pairs": 22,
+    "default_scenarios_only": true,
+    "seven_bounded_observations_retained": true,
+    "records": [
+      "F-01",
+      "F-02",
+      "F-04",
+      "F-08",
+      "F-09",
+      "F-10",
+      "F-11"
+    ],
+    "verdict_totals": {
+      "v2": {
+        "PASS": 13,
+        "FAIL": 2,
+        "INCONCLUSIVE": 3
+      },
+      "cache-r2": {
+        "FAIL": 2,
+        "INCONCLUSIVE": 1
+      },
+      "cache-r3": {
+        "FAIL": 2,
+        "PASS": 1
+      },
+      "cache-r4-scope": {
+        "FAIL": 2,
+        "PASS": 1
+      }
+    }
+  },
+  "f08_log_review": {
+    "saved_pairs": 3,
+    "matched_recording_outcomes": 3,
+    "differing_fields_after_normalization": [
+      "stderr_tail"
+    ]
+  },
+  "f11_log_review": {
+    "saved_pairs": 4,
+    "all_equal_after_normalization": true,
+    "cross_origin_bearer_transfer_observed": false
+  },
+  "cache_r4_scope": {
+    "path": "proactive_refresh",
+    "cases": 3,
+    "token_endpoint_requests_per_case": 2,
+    "recorded_policy_violations_by_case": [
+      4,
+      4,
+      0
+    ],
+    "sdk_refusal_handler_exercised": false
+  },
+  "not_measured": [
+    "--header-command",
+    "--header-command-timeout",
+    "--no-oauth",
+    "entry points without OAuth",
+    "HTTP server URL on the IPv6 loopback address",
+    "SDK sign-in fallback after a refused refresh",
+    "modern response-stream cancellation",
+    "optional flags of earlier releases",
+    "sign-in midway through a session",
+    "pending-browser-tab limit"
+  ],
+  "hardening_classification_retained": [
+    "F-04",
+    "F-11"
+  ],
+  "author": "Alex Gercog"
+}
