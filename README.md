@@ -28,10 +28,15 @@
   <a href="docs/research-2026-12-04/README.md">0.17.4 default-scenario assessment, 4 December 2026</a> ·
   <a href="docs/research-2026-12-07-0175/README.md">0.17.5 static package assessment, 7 December 2026</a> ·
   <a href="docs/research-2026-12-07/README.md">0.18.0 default-scenario assessment, 7 December 2026</a> ·
+  <a href="docs/research-2026-12-09-0181/README.md">0.18.1 static package assessment, 9 December 2026</a> ·
   <a href="https://github.com/playb0t/mcp-host-matrix">MCP Host Matrix, 25 October 2026</a> ·
   <a href="#advisory-index">Advisory index</a> ·
   <a href="https://playb0t.com">Impact ledger</a>
 </p>
+
+## Research update: 9 December 2026
+
+mcp-remote 0.18.1 of 8 December changes the cookie store. Apart from the version string and the generated bundle filename, the rest of the published code is byte-identical to 0.18.0, where the observations for all seven original records were retained on 7 December. The release note names none of the five published CVE records. The bench did not run on 0.18.1. [0.18.1 static package assessment](docs/research-2026-12-09-0181/README.md).
 
 ## Research update: 7 December 2026
 
@@ -147,9 +152,9 @@ Picked up: [agent-audit-kit v0.6.18](https://github.com/sattyamjjain/agent-audit
 
 ## Responsible-disclosure summary
 
-The private advisory was submitted on 17 February 2026 and the findings revalidated on 3 May 2026 after no maintainer response or new release; the reviewed and revalidated commit is `02619aff36e79803d7c894e8c8ae7b34b2d11f8c` (`0.1.38`). Public disclosure on 31 July 2026 followed an extended coordination period. Since disclosure, releases `0.1.39` (21 August 2026) through `0.18.0` (7 December 2026) were published from `punkpeye/mcp-remote`, where the repository moved; the CVE records name it `geelen mcp-remote`, and the `geelen` URLs redirect. The earlier [CVE-2025-6514](https://nvd.nist.gov/vuln/detail/CVE-2025-6514) fixed command injection in the browser-launch path in `0.1.16`; this repository documents the adjacent trust-boundary findings.
+The private advisory was submitted on 17 February 2026 and the findings revalidated on 3 May 2026 after no maintainer response or new release; the reviewed and revalidated commit is `02619aff36e79803d7c894e8c8ae7b34b2d11f8c` (`0.1.38`). Public disclosure on 31 July 2026 followed an extended coordination period. Since disclosure, releases `0.1.39` (21 August 2026) through `0.18.1` (8 December 2026) were published from `punkpeye/mcp-remote`, where the repository moved; the CVE records name it `geelen mcp-remote`, and the `geelen` URLs redirect. The earlier [CVE-2025-6514](https://nvd.nist.gov/vuln/detail/CVE-2025-6514) fixed command injection in the browser-launch path in `0.1.16`; this repository documents the adjacent trust-boundary findings.
 
-The latest default-scenario assessment covers `0.18.0` on 7 December 2026. [Assessment, results and limits](docs/research-2026-12-07/README.md). The [19 November assessment](docs/research-2026-11-19/README.md) documents the two cache changes measured on `0.16.7`.
+The latest default-scenario assessment covers `0.18.0` on 7 December 2026. [Assessment, results and limits](docs/research-2026-12-07/README.md). The [0.18.1 static package assessment](docs/research-2026-12-09-0181/README.md) of 9 December covers the release that followed. The [19 November assessment](docs/research-2026-11-19/README.md) documents the two cache changes measured on `0.16.7`.
 
 [Full timeline](TIMELINE.md) · [Scope and version corrections](CORRECTIONS.md) · [Publication corrections and upstream routing](SECURITY.md)
 

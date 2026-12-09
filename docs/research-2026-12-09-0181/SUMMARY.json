@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "research_date": "2026-12-09",
+  "author": "Alex Gercog",
+  "assessment_type": "static_package_comparison",
+  "baseline": {
+    "version": "0.18.0",
+    "npm_published_utc": "2026-12-07T09:35:53.413Z",
+    "git_head": "64a55e93928ac67575d718949512f439ef9ff293",
+    "archive_sha256": "8cd3aa9b167d29a5d92a468d36645094d470cfbf18126abae58b5f106d37d695",
+    "npm_integrity_verified": true
+  },
+  "candidate": {
+    "version": "0.18.1",
+    "npm_published_utc": "2026-12-08T21:28:37.442Z",
+    "git_head": "794ad8c2c40d924bc03660e7ef09d0995a946e14",
+    "archive_sha256": "d5530db54e8d69ac67cfe165851e84fb9bab2cb75b6208fa4e78c3d41e1ef025",
+    "npm_integrity_verified": true
+  },
+  "upstream": {
+    "pull_request": 417,
+    "commits_since_baseline": 1,
+    "npm_dependency_declaration_changed": false,
+    "bundled_sdk_changed": false
+  },
+  "comparison": {
+    "normalization": [
+      "package version",
+      "main bundle filename and matching entrypoint imports"
+    ],
+    "changed_packaged_files_after_normalization": [
+      "dist/main-chunk.js"
+    ],
+    "main_bundle_difference": [
+      "version string",
+      "cookie store (src/lib/cookie-jar.ts)"
+    ],
+    "main_bundle_identical_outside_difference": true,
+    "runtime_run": false,
+    "latest_runtime_run": {
+      "version": "0.18.0",
+      "assessment": "../research-2026-12-07/README.md"
+    },
+    "cookie_store_change_executes_only_after_set_cookie": true,
+    "cookie_store_helper_defined_at_load": true,
+    "latest_run_fixtures_send_set_cookie": false,
+    "cookie_handling_measured": false,
+    "cve_version_ranges_reassessed": false
+  }
+}
