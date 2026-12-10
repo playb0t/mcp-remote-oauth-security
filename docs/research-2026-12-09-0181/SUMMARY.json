@@ -37,9 +37,10 @@
     ],
     "main_bundle_identical_outside_difference": true,
     "runtime_run": false,
+    "candidate_runtime_run_in_separate_assessment": true,
     "latest_runtime_run": {
-      "version": "0.18.0",
-      "assessment": "../research-2026-12-07/README.md"
+      "version": "0.18.1",
+      "assessment": "../research-2026-12-09/README.md"
     },
     "cookie_store_change_executes_only_after_set_cookie": true,
     "cookie_store_helper_defined_at_load": true,

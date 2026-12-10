@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "research_date": "2026-12-09",
+  "readback_date": "2026-12-10",
+  "baseline": {
+    "version": "0.18.0",
+    "npm_published_utc": "2026-12-07T09:35:53.413Z",
+    "git_head": "64a55e93928ac67575d718949512f439ef9ff293",
+    "archive_sha256": "8cd3aa9b167d29a5d92a468d36645094d470cfbf18126abae58b5f106d37d695",
+    "npm_integrity_verified": true
+  },
+  "candidate": {
+    "version": "0.18.1",
+    "npm_published_utc": "2026-12-08T21:28:37.442Z",
+    "git_head": "794ad8c2c40d924bc03660e7ef09d0995a946e14",
+    "archive_sha256": "d5530db54e8d69ac67cfe165851e84fb9bab2cb75b6208fa4e78c3d41e1ef025",
+    "npm_integrity_verified": true,
+    "runtime_run": true,
+    "static_assessment": "../research-2026-12-09-0181/README.md"
+  },
+  "upstream": {
+    "pull_requests": [
+      417
+    ],
+    "commits_since_baseline": 1,
+    "npm_dependency_declaration_changed": false,
+    "bundled_sdk_changed": false,
+    "main_bundle_identical_outside_version_line_and_cookie_store": true
+  },
+  "comparison": {
+    "completed_pairs": 22,
+    "pairs_against_the_package": 16,
+    "bench_self_check_pairs": 6,
+    "default_scenarios_only": true,
+    "seven_bounded_observations_retained": true,
+    "records": [
+      "F-01",
+      "F-02",
+      "F-04",
+      "F-08",
+      "F-09",
+      "F-10",
+      "F-11"
+    ],
+    "verdict_totals": {
+      "v2": {
+        "PASS": 13,
+        "FAIL": 2,
+        "INCONCLUSIVE": 3
+      },
+      "cache-r2": {
+        "FAIL": 2,
+        "INCONCLUSIVE": 1
+      },
+      "cache-r3": {
+        "FAIL": 2,
+        "PASS": 1
+      },
+      "cache-r4-scope": {
+        "FAIL": 2,
+        "PASS": 1
+      }
+    }
+  },
+  "f08_log_review": {
+    "saved_pairs": 3,
+    "matched_recording_outcomes": 3,
+    "differing_fields_after_normalization": [
+      "stderr_tail"
+    ]
+  },
+  "f11_log_review": {
+    "saved_pairs": 4,
+    "all_equal_after_normalization": true,
+    "cross_origin_bearer_transfer_observed": false
+  },
+  "cache_r4_scope": {
+    "path": "proactive_refresh",
+    "cases": 3,
+    "token_endpoint_requests_per_case": 2,
+    "recorded_policy_violations_by_case": [
+      4,
+      4,
+      0
+    ],
+    "sdk_refusal_handler_exercised": false
+  },
+  "cookie_store": {
+    "changed_in_this_release": true,
+    "change_executes_only_after_set_cookie": true,
+    "helper_defined_at_load": true,
+    "run_fixtures_send_set_cookie": false,
+    "cookie_handling_measured": false
+  },
+  "not_measured": [
+    "cookie handling, including the 0.18.1 change",
+    "--header-command",
+    "--header-command-timeout",
+    "--no-oauth",
+    "entry points without OAuth",
+    "HTTP server URL on the IPv6 loopback address",
+    "SDK sign-in fallback after a refused refresh",
+    "modern response-stream cancellation",
+    "optional flags of earlier releases",
+    "sign-in midway through a session",
+    "pending-browser-tab limit",
+    "npm provenance attestations"
+  ],
+  "hardening_classification_retained": [
+    "F-04",
+    "F-11"
+  ],
+  "author": "Alex Gercog"
+}

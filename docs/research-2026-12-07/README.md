@@ -23,8 +23,8 @@ All 22 paired series completed with exit code 0 on both versions. The recorded v
 | F-04 | The component verdict remained FAIL. The environment pair and three registration checks matched. | The hardening classification remains in place. |
 | F-08 | Two full-CLI cases recorded an event and the control case recorded none on both versions. After normalization, only the captured stderr tails differed. | The component result retains its fixture limitation. |
 | F-09 | The repeat recorded the same successful write and read under one OS principal. | The observation covers the same-principal case. |
-| F-10 | The two metadata cases retained their outcomes. The grant-request control again produced no recording. | The result covers the three recorded comparison cases. |
-| F-11 | All four full-CLI rows matched after normalization. No cross-origin Bearer transfer was observed in those rows. | The hardening classification remains in place. The result covers the tested transport. |
+| F-10 | The two metadata redirect cases retained their outcomes. In the same-origin control the second origin again received no request. | The result covers the three recorded comparison cases. |
+| F-11 | All four rows of the original transport procedure matched after normalization. No cross-origin Bearer transfer was observed in those rows. | The hardening classification remains in place. The result covers the tested transport. |
 
 ## Proactive refresh in cache-r4-scope
 

@@ -2,19 +2,19 @@
   "schema_version": 1,
   "research_date": "2026-12-09",
   "source_artifacts": {
-    "repo_base": "41ca484b5e0ae5635677880b25f76ba77e39a46b",
+    "repo_base": "00ccd4ae5a040be65dd945297c64fb5e45a6850b",
     "package_archive_sha256": "d5530db54e8d69ac67cfe165851e84fb9bab2cb75b6208fa4e78c3d41e1ef025"
   },
   "files": [
     {
       "path": "README.md",
-      "bytes": 2664,
-      "sha256": "196313fc700527492fa754a437c5e441cadc401fc910ae18a10386e3b7a51819"
+      "bytes": 2936,
+      "sha256": "c27630b06d9c8271b85160692ad63302b08f9ae90a4d15b338b14207bf5e33dd"
     },
     {
       "path": "SUMMARY.json",
-      "bytes": 1641,
-      "sha256": "fb21ca385a4413a83cdc56ce61ae0d9ed7da382828b24eeb6f85064f9d054c37"
+      "bytes": 1699,
+      "sha256": "6ca2e04b1cb06fe6dbdadd3273b0724e1df5fd87bd6a3e5e4cd146865b2bbe77"
     }
   ]
 }

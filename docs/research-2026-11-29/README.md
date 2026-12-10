@@ -19,8 +19,8 @@ The assessment contains 22 completed pairs. Four earlier attempts stopped before
 | F-04 | The component verdict remained FAIL. The environment pair and three registration checks also matched. | The hardening classification remains in place. |
 | F-08 | Both releases recorded two full-CLI observations. The third case had no recording in either release. The compared request sequences and process termination matched after normalization. | The component result retains its fixture limitation. |
 | F-09 | The repeat recorded the same successful write and read under one OS principal. | The observation covers the same-principal case. |
-| F-10 | The two metadata cases retained their recorded outcomes. The grant-request control again produced no recording. | The result covers the three recorded comparison cases. |
-| F-11 | All four full-CLI comparison rows matched after environment normalization. | The hardening classification remains in place and the observation covers the tested transport. |
+| F-10 | The two metadata redirect cases retained their recorded outcomes. In the same-origin control the second origin again received no request. | The result covers the three recorded comparison cases. |
+| F-11 | All four comparison rows of the original transport procedure matched after environment normalization. | The hardening classification remains in place and the observation covers the tested transport. |
 
 ## F-08 log differences
 

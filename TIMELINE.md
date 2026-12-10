@@ -32,7 +32,8 @@
 | 2026-12-04 | [0.17.4 default-scenario assessment](docs/research-2026-12-04/README.md): observations retained for the seven original records. The proactive refresh comparison leaves the new SDK sign-in fallback unmeasured. |
 | 2026-12-07 | [0.17.5 static package assessment](docs/research-2026-12-07-0175/README.md): the published package changes how the proxy cancels a client request. Twelve checked helper bodies matched 0.17.4. Runtime behavior was outside this assessment. |
 | 2026-12-07 | [0.18.0 default-scenario assessment](docs/research-2026-12-07/README.md): observations retained for the seven original records. The new `--header-command` and `--no-oauth` options were not set in the run and remain unmeasured. |
-| 2026-12-09 | [0.18.1 static package assessment](docs/research-2026-12-09-0181/README.md): the published package changes how the cookie store keys cookies. Outside the cookie store and the version string, the main bundle is identical to 0.18.0. Runtime behavior was outside this assessment. |
+| 2026-12-09 | [0.18.1 static package assessment](docs/research-2026-12-09-0181/README.md): the published package changes how the cookie store keys cookies. Outside the cookie store and the version string, the main bundle is byte-identical to 0.18.0. Runtime behavior was outside this assessment. |
+| 2026-12-09 | [0.18.1 default-scenario assessment](docs/research-2026-12-09/README.md): observations retained for the seven original records. No fixture sends a Set-Cookie header, so the changed cookie handling did not run, and cookie handling remains unmeasured. |
 
 ## Coordination status
 
