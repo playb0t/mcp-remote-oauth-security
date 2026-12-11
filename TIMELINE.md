@@ -34,6 +34,7 @@
 | 2026-12-07 | [0.18.0 default-scenario assessment](docs/research-2026-12-07/README.md): observations retained for the seven original records. The new `--header-command` and `--no-oauth` options were not set in the run and remain unmeasured. |
 | 2026-12-09 | [0.18.1 static package assessment](docs/research-2026-12-09-0181/README.md): the published package changes how the cookie store keys cookies. Outside the cookie store and the version string, the main bundle is byte-identical to 0.18.0. Runtime behavior was outside this assessment. |
 | 2026-12-09 | [0.18.1 default-scenario assessment](docs/research-2026-12-09/README.md): observations retained for the seven original records. No fixture sends a Set-Cookie header, so the changed cookie handling did not run, and cookie handling remains unmeasured. |
+| 2026-12-11 | [Cookie store and launch options on 0.18.1 and 0.18.0](docs/research-2026-12-11/README.md): 0.18.1 keeps cookies with one name on different paths apart; in both versions cookies stayed on the origin that set them and `--no-oauth` started no sign-in. In this fixture a header set with `--header` reached the authorization server's origin on a repeated metadata request, the behavior the comparison of 9 November recorded for 0.14.3 and 0.16.5. A separate profile; no verdict is added to the seven original records. |
 
 ## Coordination status
 

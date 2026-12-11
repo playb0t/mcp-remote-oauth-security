@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "research_date": "2026-12-11",
+  "source_artifacts": {
+    "repo_base": "40c4b5aa80c99542e8ddc96231b9c75355c41c36",
+    "package_archive_sha256": {
+      "0.18.1": "d5530db54e8d69ac67cfe165851e84fb9bab2cb75b6208fa4e78c3d41e1ef025",
+      "0.18.0": "8cd3aa9b167d29a5d92a468d36645094d470cfbf18126abae58b5f106d37d695"
+    }
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 8150,
+      "sha256": "e542193053d08a79e963b11c0bb95fc828b647601e7033f459e1aec790c228b5"
+    },
+    {
+      "path": "SUMMARY.json",
+      "bytes": 3992,
+      "sha256": "1cf2c64bbfea861a5d4b0049f9b289f1a39145584d14c22701a3cfde5d79de4f"
+    },
+    {
+      "path": "starts.json",
+      "bytes": 14430,
+      "sha256": "157d1204ff4728f6416cf41bd5a489f12ec5c2e133c03b2187c4b115f653f37b"
+    },
+    {
+      "path": "data/base-0.18.0-r1.json",
+      "bytes": 43289,
+      "sha256": "90ec5fb0a30347031143cb15a7f436e3a2afa46813958c29aa4ce5f51a97cbf2"
+    },
+    {
+      "path": "data/base-0.18.0-r2.json",
+      "bytes": 43289,
+      "sha256": "90ec5fb0a30347031143cb15a7f436e3a2afa46813958c29aa4ce5f51a97cbf2"
+    },
+    {
+      "path": "data/base-0.18.0-r3.json",
+      "bytes": 43289,
+      "sha256": "90ec5fb0a30347031143cb15a7f436e3a2afa46813958c29aa4ce5f51a97cbf2"
+    },
+    {
+      "path": "data/base-0.18.1-r1.json",
+      "bytes": 43359,
+      "sha256": "a3a43d190afa004f82f3e340165a51659e5963a2494f1d989ef10e5f657f5fc3"
+    },
+    {
+      "path": "data/base-0.18.1-r2.json",
+      "bytes": 43359,
+      "sha256": "a3a43d190afa004f82f3e340165a51659e5963a2494f1d989ef10e5f657f5fc3"
+    },
+    {
+      "path": "data/base-0.18.1-r3.json",
+      "bytes": 43359,
+      "sha256": "a3a43d190afa004f82f3e340165a51659e5963a2494f1d989ef10e5f657f5fc3"
+    },
+    {
+      "path": "data/static-header-0.18.0-r1.json",
+      "bytes": 9267,
+      "sha256": "9143e2af3e48b493f0ab286bcd1f96be59833d377a6d95eedadc8d4dd6b22ec1"
+    },
+    {
+      "path": "data/static-header-0.18.0-r2.json",
+      "bytes": 9267,
+      "sha256": "9143e2af3e48b493f0ab286bcd1f96be59833d377a6d95eedadc8d4dd6b22ec1"
+    },
+    {
+      "path": "data/static-header-0.18.0-r3.json",
+      "bytes": 9267,
+      "sha256": "9143e2af3e48b493f0ab286bcd1f96be59833d377a6d95eedadc8d4dd6b22ec1"
+    },
+    {
+      "path": "data/static-header-0.18.1-r1.json",
+      "bytes": 9267,
+      "sha256": "8bd572e676c71f9372f4848e0698acc2eeec32c2f0b24f3f513e1c89fef7140d"
+    },
+    {
+      "path": "data/static-header-0.18.1-r2.json",
+      "bytes": 9267,
+      "sha256": "8bd572e676c71f9372f4848e0698acc2eeec32c2f0b24f3f513e1c89fef7140d"
+    },
+    {
+      "path": "data/static-header-0.18.1-r3.json",
+      "bytes": 9267,
+      "sha256": "8bd572e676c71f9372f4848e0698acc2eeec32c2f0b24f3f513e1c89fef7140d"
+    },
+    {
+      "path": "procedures/cases-static-authorization.json",
+      "bytes": 336,
+      "sha256": "29a09942414b652f0a3973b042d7263c866360ef90f673f7ef08dd89c33a3ebf"
+    },
+    {
+      "path": "procedures/cases.json",
+      "bytes": 1229,
+      "sha256": "5603478a1ee4ac0ff28bd72cdc87f3a71b26999827befdda4c85d95c32f2cd42"
+    },
+    {
+      "path": "procedures/cookie-harness.mjs",
+      "bytes": 11777,
+      "sha256": "b1b2fa2cf261ff7cbf61917fd01d194d3b135eaddc63b276d064909e23ae830c"
+    },
+    {
+      "path": "procedures/print-header.mjs",
+      "bytes": 126,
+      "sha256": "9c10a389ef853f6b8ef06f59cc53a6e1b22a93c0412f49e791b219e85f975519"
+    }
+  ]
+}

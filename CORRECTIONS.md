@@ -91,3 +91,7 @@ These are corrections to future research replays. The existing observations, evi
 The F-10 and F-11 rows in the assessments of 29 November, 4 December and 7 December carried two wrong labels. The F-10 row named a grant-request control. The third F-10 case is a same-origin redirect control, in which the second origin receives no request. The F-11 row called its four rows full-CLI rows. That procedure imports `connectToRemoteServer` from the published bundle and drives it with a controlled provider; it does not start the CLI. The rows now say so. The recorded outcomes, counts and classifications are unchanged.
 
 The 0.18.1 static package assessment of 9 December was written before the bench ran on that release. Its opening line and limits now point to the 0.18.1 assessment of the same day.
+
+## 11 December 2026: pointers to the run that measured cookie handling and two launch options
+
+The 0.18.1 assessment and the 0.18.1 static package assessment of 9 December, and the root README updates of 9 December and 7 December, said that cookie handling, or the `--header-command` and `--no-oauth` options, remain unmeasured. Each now says what was not measured in that run and points to the run of 11 December, which measured it. The recorded outcomes of 9 December and 7 December are unchanged.

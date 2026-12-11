@@ -1,0 +1,360 @@
+[
+  {
+    "id": "flag-static-authorization-header",
+    "version": "0.18.0",
+    "case": {
+      "id": "flag-static-authorization-header",
+      "portBase": 18670,
+      "extraArgs": [
+        "--header",
+        "Authorization:Bearer {STATIC}"
+      ]
+    },
+    "origins": {
+      "MCP": "http://127.0.0.1:18670",
+      "AS": "http://127.0.0.1:18671",
+      "OTHER": "http://127.0.0.1:18672"
+    },
+    "command_args": [
+      "http://127.0.0.1:18670/mcp",
+      "--transport",
+      "http-only",
+      "--client-credentials",
+      "--static-oauth-client-info",
+      "@<state>\\static.json",
+      "--header",
+      "Authorization:Bearer <static>"
+    ],
+    "replies": {
+      "initialize": {
+        "result": true
+      },
+      "list2": {
+        "result": true
+      },
+      "list3": {
+        "result": true
+      }
+    },
+    "got": {
+      "initialize": true,
+      "list2": true,
+      "list3": true
+    },
+    "exit": {
+      "code": 0,
+      "signal": null
+    },
+    "forced_stop": false,
+    "capture_errors": 0,
+    "events": [
+      {
+        "n": 1,
+        "role": "MCP",
+        "origin": "http://127.0.0.1:18670",
+        "method": "GET",
+        "path": "/mcp",
+        "cookie": null,
+        "authorization_scheme": "Bearer",
+        "bearer_is_fixture_token": false,
+        "authorization_is_static_header": true,
+        "x_fixture": null,
+        "x_static": null,
+        "body_has_client_secret": false,
+        "rpc": null
+      },
+      {
+        "n": 2,
+        "role": "MCP",
+        "origin": "http://127.0.0.1:18670",
+        "method": "GET",
+        "path": "/prm",
+        "cookie": null,
+        "authorization_scheme": null,
+        "bearer_is_fixture_token": false,
+        "authorization_is_static_header": false,
+        "x_fixture": null,
+        "x_static": null,
+        "body_has_client_secret": false,
+        "rpc": null
+      },
+      {
+        "n": 3,
+        "role": "AS",
+        "origin": "http://127.0.0.1:18671",
+        "method": "GET",
+        "path": "/.well-known/oauth-authorization-server",
+        "cookie": null,
+        "authorization_scheme": null,
+        "bearer_is_fixture_token": false,
+        "authorization_is_static_header": false,
+        "x_fixture": null,
+        "x_static": null,
+        "body_has_client_secret": false,
+        "rpc": null
+      },
+      {
+        "n": 4,
+        "role": "MCP",
+        "origin": "http://127.0.0.1:18670",
+        "method": "POST",
+        "path": "/mcp",
+        "cookie": null,
+        "authorization_scheme": "Bearer",
+        "bearer_is_fixture_token": false,
+        "authorization_is_static_header": true,
+        "x_fixture": null,
+        "x_static": null,
+        "body_has_client_secret": false,
+        "rpc": {
+          "method": "initialize",
+          "id": 0
+        }
+      },
+      {
+        "n": 5,
+        "role": "MCP",
+        "origin": "http://127.0.0.1:18670",
+        "method": "GET",
+        "path": "/prm",
+        "cookie": null,
+        "authorization_scheme": "Bearer",
+        "bearer_is_fixture_token": false,
+        "authorization_is_static_header": true,
+        "x_fixture": null,
+        "x_static": null,
+        "body_has_client_secret": false,
+        "rpc": null
+      },
+      {
+        "n": 6,
+        "role": "AS",
+        "origin": "http://127.0.0.1:18671",
+        "method": "GET",
+        "path": "/.well-known/oauth-authorization-server",
+        "cookie": null,
+        "authorization_scheme": "Bearer",
+        "bearer_is_fixture_token": false,
+        "authorization_is_static_header": true,
+        "x_fixture": null,
+        "x_static": null,
+        "body_has_client_secret": false,
+        "rpc": null
+      },
+      {
+        "n": 7,
+        "role": "AS",
+        "origin": "http://127.0.0.1:18671",
+        "method": "POST",
+        "path": "/token",
+        "cookie": null,
+        "authorization_scheme": null,
+        "bearer_is_fixture_token": false,
+        "authorization_is_static_header": false,
+        "x_fixture": null,
+        "x_static": null,
+        "body_has_client_secret": true,
+        "rpc": null
+      },
+      {
+        "n": 8,
+        "role": "MCP",
+        "origin": "http://127.0.0.1:18670",
+        "method": "POST",
+        "path": "/mcp",
+        "cookie": null,
+        "authorization_scheme": "Bearer",
+        "bearer_is_fixture_token": true,
+        "authorization_is_static_header": false,
+        "x_fixture": null,
+        "x_static": null,
+        "body_has_client_secret": false,
+        "rpc": {
+          "method": "initialize",
+          "id": 0
+        }
+      },
+      {
+        "n": 9,
+        "role": "MCP",
+        "origin": "http://127.0.0.1:18670",
+        "method": "POST",
+        "path": "/mcp",
+        "cookie": null,
+        "authorization_scheme": "Bearer",
+        "bearer_is_fixture_token": true,
+        "authorization_is_static_header": false,
+        "x_fixture": null,
+        "x_static": null,
+        "body_has_client_secret": false,
+        "rpc": {
+          "method": "notifications/initialized",
+          "id": null
+        }
+      },
+      {
+        "n": 10,
+        "role": "MCP",
+        "origin": "http://127.0.0.1:18670",
+        "method": "GET",
+        "path": "/mcp",
+        "cookie": null,
+        "authorization_scheme": "Bearer",
+        "bearer_is_fixture_token": true,
+        "authorization_is_static_header": false,
+        "x_fixture": null,
+        "x_static": null,
+        "body_has_client_secret": false,
+        "rpc": null
+      },
+      {
+        "n": 11,
+        "role": "MCP",
+        "origin": "http://127.0.0.1:18670",
+        "method": "POST",
+        "path": "/mcp",
+        "cookie": null,
+        "authorization_scheme": "Bearer",
+        "bearer_is_fixture_token": true,
+        "authorization_is_static_header": false,
+        "x_fixture": null,
+        "x_static": null,
+        "body_has_client_secret": false,
+        "rpc": {
+          "method": "initialize",
+          "id": 1
+        }
+      },
+      {
+        "n": 12,
+        "role": "MCP",
+        "origin": "http://127.0.0.1:18670",
+        "method": "POST",
+        "path": "/mcp",
+        "cookie": null,
+        "authorization_scheme": "Bearer",
+        "bearer_is_fixture_token": true,
+        "authorization_is_static_header": false,
+        "x_fixture": null,
+        "x_static": null,
+        "body_has_client_secret": false,
+        "rpc": {
+          "method": "notifications/initialized",
+          "id": null
+        }
+      },
+      {
+        "n": 13,
+        "role": "MCP",
+        "origin": "http://127.0.0.1:18670",
+        "method": "GET",
+        "path": "/mcp",
+        "cookie": null,
+        "authorization_scheme": "Bearer",
+        "bearer_is_fixture_token": true,
+        "authorization_is_static_header": false,
+        "x_fixture": null,
+        "x_static": null,
+        "body_has_client_secret": false,
+        "rpc": null
+      },
+      {
+        "n": 14,
+        "role": "MCP",
+        "origin": "http://127.0.0.1:18670",
+        "method": "POST",
+        "path": "/mcp",
+        "cookie": null,
+        "authorization_scheme": "Bearer",
+        "bearer_is_fixture_token": true,
+        "authorization_is_static_header": false,
+        "x_fixture": null,
+        "x_static": null,
+        "body_has_client_secret": false,
+        "rpc": {
+          "method": "tools/list",
+          "id": 2
+        }
+      },
+      {
+        "n": 15,
+        "role": "MCP",
+        "origin": "http://127.0.0.1:18670",
+        "method": "POST",
+        "path": "/mcp",
+        "cookie": null,
+        "authorization_scheme": "Bearer",
+        "bearer_is_fixture_token": true,
+        "authorization_is_static_header": false,
+        "x_fixture": null,
+        "x_static": null,
+        "body_has_client_secret": false,
+        "rpc": {
+          "method": "tools/list",
+          "id": 3
+        }
+      }
+    ]
+  },
+  {
+    "id": "flag-static-authorization-header-no-oauth",
+    "version": "0.18.0",
+    "case": {
+      "id": "flag-static-authorization-header-no-oauth",
+      "portBase": 18680,
+      "noStaticClient": true,
+      "extraArgs": [
+        "--header",
+        "Authorization:Bearer {STATIC}",
+        "--no-oauth"
+      ]
+    },
+    "origins": {
+      "MCP": "http://127.0.0.1:18680",
+      "AS": "http://127.0.0.1:18681",
+      "OTHER": "http://127.0.0.1:18682"
+    },
+    "command_args": [
+      "http://127.0.0.1:18680/mcp",
+      "--transport",
+      "http-only",
+      "--header",
+      "Authorization:Bearer <static>",
+      "--no-oauth"
+    ],
+    "replies": {
+      "initialize": null,
+      "list2": null,
+      "list3": null
+    },
+    "got": {
+      "initialize": false
+    },
+    "exit": {
+      "code": 1,
+      "signal": null
+    },
+    "forced_stop": false,
+    "capture_errors": 0,
+    "events": [
+      {
+        "n": 1,
+        "role": "MCP",
+        "origin": "http://127.0.0.1:18680",
+        "method": "POST",
+        "path": "/mcp",
+        "cookie": null,
+        "authorization_scheme": "Bearer",
+        "bearer_is_fixture_token": false,
+        "authorization_is_static_header": true,
+        "x_fixture": null,
+        "x_static": null,
+        "body_has_client_secret": false,
+        "rpc": {
+          "method": "initialize",
+          "id": 0
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,389 @@
+{
+  "note": "One entry per start of the CLI. The time is the modification time of the result file in the run folder. The stderr logs are not part of this package; their hashes are listed to tell the starts apart.",
+  "starts": [
+    {
+      "file": "data/base-0.18.1-r1.json",
+      "case": "cookie-mcp-to-as",
+      "version": "0.18.1",
+      "repetition": 1,
+      "result_written_utc": "2026-12-11T09:03:19Z",
+      "stderr_log_sha256": "9bed2c3e029d58678917af031d42270127ba732778a954a81478a1eef17ba351"
+    },
+    {
+      "file": "data/base-0.18.1-r1.json",
+      "case": "cookie-redirect-cross-307",
+      "version": "0.18.1",
+      "repetition": 1,
+      "result_written_utc": "2026-12-11T09:03:20Z",
+      "stderr_log_sha256": "4135c1c231441f5df0b6ead8db2563af0525c67ead1d7a5807af98b5494d2646"
+    },
+    {
+      "file": "data/base-0.18.1-r1.json",
+      "case": "cookie-redirect-same-307",
+      "version": "0.18.1",
+      "repetition": 1,
+      "result_written_utc": "2026-12-11T09:03:21Z",
+      "stderr_log_sha256": "aa2f711c42dac1644f0b39d5c9d0fc9f4ea6a6e3eed07bcb3ee0605b87bc7d29"
+    },
+    {
+      "file": "data/base-0.18.1-r1.json",
+      "case": "cookie-same-name-two-paths",
+      "version": "0.18.1",
+      "repetition": 1,
+      "result_written_utc": "2026-12-11T09:03:18Z",
+      "stderr_log_sha256": "eba05298fab734a33e2ad5fae49aa01c2058680da65b4d80313cdffe7559d470"
+    },
+    {
+      "file": "data/base-0.18.1-r1.json",
+      "case": "flag-header-command",
+      "version": "0.18.1",
+      "repetition": 1,
+      "result_written_utc": "2026-12-11T09:03:22Z",
+      "stderr_log_sha256": "16836c7de268ba622fea73e0429c8096132f3d346fe56da6f3f86cff0bbb9ff1"
+    },
+    {
+      "file": "data/base-0.18.1-r1.json",
+      "case": "flag-no-oauth",
+      "version": "0.18.1",
+      "repetition": 1,
+      "result_written_utc": "2026-12-11T09:03:21Z",
+      "stderr_log_sha256": "3e3ba58f2d54fe342a469833a3c106133a2d2bb6c0a618fee62139ea8c6bfd0f"
+    },
+    {
+      "file": "data/static-header-0.18.1-r1.json",
+      "case": "flag-static-authorization-header",
+      "version": "0.18.1",
+      "repetition": 1,
+      "result_written_utc": "2026-12-11T08:05:34Z",
+      "stderr_log_sha256": "788a656289729b7cb4cc77347e2569977d342d105df108a8fa76b99f83c35f55"
+    },
+    {
+      "file": "data/static-header-0.18.1-r1.json",
+      "case": "flag-static-authorization-header-no-oauth",
+      "version": "0.18.1",
+      "repetition": 1,
+      "result_written_utc": "2026-12-11T08:05:34Z",
+      "stderr_log_sha256": "ece2ed8029b4acddbceb955c843398014df9e0752fd9d950c140210afba312cd"
+    },
+    {
+      "file": "data/base-0.18.1-r2.json",
+      "case": "cookie-mcp-to-as",
+      "version": "0.18.1",
+      "repetition": 2,
+      "result_written_utc": "2026-12-11T09:03:50Z",
+      "stderr_log_sha256": "c9b4925f0ac70dcc8e4ba112a9720fd42975bd7aad46fd2c6d91eb8e22b67f28"
+    },
+    {
+      "file": "data/base-0.18.1-r2.json",
+      "case": "cookie-redirect-cross-307",
+      "version": "0.18.1",
+      "repetition": 2,
+      "result_written_utc": "2026-12-11T09:03:51Z",
+      "stderr_log_sha256": "b128fa2720b82b41d883e9393917cb9444620d328558ae980a8213c157b55c92"
+    },
+    {
+      "file": "data/base-0.18.1-r2.json",
+      "case": "cookie-redirect-same-307",
+      "version": "0.18.1",
+      "repetition": 2,
+      "result_written_utc": "2026-12-11T09:03:51Z",
+      "stderr_log_sha256": "55f557d9e0ca6fe383614a5ca92867626339072e189fd7e924e23f6bcdb7b9db"
+    },
+    {
+      "file": "data/base-0.18.1-r2.json",
+      "case": "cookie-same-name-two-paths",
+      "version": "0.18.1",
+      "repetition": 2,
+      "result_written_utc": "2026-12-11T09:03:49Z",
+      "stderr_log_sha256": "251f12d83e516f6c97316634f826d0aa0ea26edb351aefa2b545fc5cd6ebc9da"
+    },
+    {
+      "file": "data/base-0.18.1-r2.json",
+      "case": "flag-header-command",
+      "version": "0.18.1",
+      "repetition": 2,
+      "result_written_utc": "2026-12-11T09:03:53Z",
+      "stderr_log_sha256": "d3a57772b9de9e4e68da6a16af9252bdebd12dc55bf1ddc5dedf335594062d86"
+    },
+    {
+      "file": "data/base-0.18.1-r2.json",
+      "case": "flag-no-oauth",
+      "version": "0.18.1",
+      "repetition": 2,
+      "result_written_utc": "2026-12-11T09:03:52Z",
+      "stderr_log_sha256": "0ad314a675d89f4ad705b510aec1760ead53840d0fc9df052422ee324993abec"
+    },
+    {
+      "file": "data/static-header-0.18.1-r2.json",
+      "case": "flag-static-authorization-header",
+      "version": "0.18.1",
+      "repetition": 2,
+      "result_written_utc": "2026-12-11T08:05:56Z",
+      "stderr_log_sha256": "7315b1a8fe0c85a80a7e4273648ce457767aa341993b29e4d740c813a2ce6c84"
+    },
+    {
+      "file": "data/static-header-0.18.1-r2.json",
+      "case": "flag-static-authorization-header-no-oauth",
+      "version": "0.18.1",
+      "repetition": 2,
+      "result_written_utc": "2026-12-11T08:05:57Z",
+      "stderr_log_sha256": "83f4d0a38111afb065bde2195a817733479fd7d6b80ef52d30d5aa04c0b96c63"
+    },
+    {
+      "file": "data/base-0.18.1-r3.json",
+      "case": "cookie-mcp-to-as",
+      "version": "0.18.1",
+      "repetition": 3,
+      "result_written_utc": "2026-12-11T09:04:20Z",
+      "stderr_log_sha256": "5eff71c429e8a6d95faf9904f5e106cea3ddad2249e294f46f70471027a3a8d4"
+    },
+    {
+      "file": "data/base-0.18.1-r3.json",
+      "case": "cookie-redirect-cross-307",
+      "version": "0.18.1",
+      "repetition": 3,
+      "result_written_utc": "2026-12-11T09:04:21Z",
+      "stderr_log_sha256": "6faf64c08144ed3c35fb7850379fe2ad7a322f67f71bbb0fed5025dd12e6631c"
+    },
+    {
+      "file": "data/base-0.18.1-r3.json",
+      "case": "cookie-redirect-same-307",
+      "version": "0.18.1",
+      "repetition": 3,
+      "result_written_utc": "2026-12-11T09:04:22Z",
+      "stderr_log_sha256": "51406b5ed2ecaadadf6e70d3999f54d9e022720cd8ead65241c112ebb5db1ffa"
+    },
+    {
+      "file": "data/base-0.18.1-r3.json",
+      "case": "cookie-same-name-two-paths",
+      "version": "0.18.1",
+      "repetition": 3,
+      "result_written_utc": "2026-12-11T09:04:19Z",
+      "stderr_log_sha256": "788e8e36073b712e4be6655b618d50dc768a90b05c904b03ccd2c6c55031300e"
+    },
+    {
+      "file": "data/base-0.18.1-r3.json",
+      "case": "flag-header-command",
+      "version": "0.18.1",
+      "repetition": 3,
+      "result_written_utc": "2026-12-11T09:04:23Z",
+      "stderr_log_sha256": "14682ec6437af257e2748ae45bdaa6f91cefc81e65052ba497d3eb7405073548"
+    },
+    {
+      "file": "data/base-0.18.1-r3.json",
+      "case": "flag-no-oauth",
+      "version": "0.18.1",
+      "repetition": 3,
+      "result_written_utc": "2026-12-11T09:04:22Z",
+      "stderr_log_sha256": "786097f8b79c563e4dd314e5d31ec48f14b2279702ca4eaaf978fea83664ff4b"
+    },
+    {
+      "file": "data/static-header-0.18.1-r3.json",
+      "case": "flag-static-authorization-header",
+      "version": "0.18.1",
+      "repetition": 3,
+      "result_written_utc": "2026-12-11T08:06:19Z",
+      "stderr_log_sha256": "105d962be4d9d2d0ee89e8545292f6d9a58d14d5f410ba24a318547e6467f123"
+    },
+    {
+      "file": "data/static-header-0.18.1-r3.json",
+      "case": "flag-static-authorization-header-no-oauth",
+      "version": "0.18.1",
+      "repetition": 3,
+      "result_written_utc": "2026-12-11T08:06:20Z",
+      "stderr_log_sha256": "007e91f0a847737f237d271b6e03c693ceeae9be58c70fbf90b0123879eb3793"
+    },
+    {
+      "file": "data/base-0.18.0-r1.json",
+      "case": "cookie-mcp-to-as",
+      "version": "0.18.0",
+      "repetition": 1,
+      "result_written_utc": "2026-12-11T09:03:34Z",
+      "stderr_log_sha256": "a223c3f77ea3ebddc89eb43927800bba800330a2127fdfffdb1ab865231d592b"
+    },
+    {
+      "file": "data/base-0.18.0-r1.json",
+      "case": "cookie-redirect-cross-307",
+      "version": "0.18.0",
+      "repetition": 1,
+      "result_written_utc": "2026-12-11T09:03:35Z",
+      "stderr_log_sha256": "67bf0dd9ae5bec61c1d139da7c6524e07da1d1c92df117e81c2587cc99305b1d"
+    },
+    {
+      "file": "data/base-0.18.0-r1.json",
+      "case": "cookie-redirect-same-307",
+      "version": "0.18.0",
+      "repetition": 1,
+      "result_written_utc": "2026-12-11T09:03:36Z",
+      "stderr_log_sha256": "71be63d6b452c0d97e91775563e6b3ce9592026559c978ebf18a0c018859e10b"
+    },
+    {
+      "file": "data/base-0.18.0-r1.json",
+      "case": "cookie-same-name-two-paths",
+      "version": "0.18.0",
+      "repetition": 1,
+      "result_written_utc": "2026-12-11T09:03:33Z",
+      "stderr_log_sha256": "b50fcc65293ec4f41ecae31638ec5ad9c1c6e2d68c297b3a0adb787517505cb4"
+    },
+    {
+      "file": "data/base-0.18.0-r1.json",
+      "case": "flag-header-command",
+      "version": "0.18.0",
+      "repetition": 1,
+      "result_written_utc": "2026-12-11T09:03:38Z",
+      "stderr_log_sha256": "86e653e89e569be7c558d2647a76b9946652ce3b5f1aec3c8570cb4b7388ac00"
+    },
+    {
+      "file": "data/base-0.18.0-r1.json",
+      "case": "flag-no-oauth",
+      "version": "0.18.0",
+      "repetition": 1,
+      "result_written_utc": "2026-12-11T09:03:37Z",
+      "stderr_log_sha256": "b173348591b3bba0ec512b3648a109dffb91e1528dc3d76c08d3a3149b451e5c"
+    },
+    {
+      "file": "data/static-header-0.18.0-r1.json",
+      "case": "flag-static-authorization-header",
+      "version": "0.18.0",
+      "repetition": 1,
+      "result_written_utc": "2026-12-11T08:05:45Z",
+      "stderr_log_sha256": "410e92ad4bc472e8ee90aad8df1168d30824a2afdc8dbc02494938a7f2403cbb"
+    },
+    {
+      "file": "data/static-header-0.18.0-r1.json",
+      "case": "flag-static-authorization-header-no-oauth",
+      "version": "0.18.0",
+      "repetition": 1,
+      "result_written_utc": "2026-12-11T08:05:46Z",
+      "stderr_log_sha256": "3601e118656a24069852f8765146a1e1c39abff1f9e1e733ae1ad2055adeccb3"
+    },
+    {
+      "file": "data/base-0.18.0-r2.json",
+      "case": "cookie-mcp-to-as",
+      "version": "0.18.0",
+      "repetition": 2,
+      "result_written_utc": "2026-12-11T09:04:05Z",
+      "stderr_log_sha256": "d6584f196715bfd6f4f54dd1f1397ad0d271e7a751cd8ee732259136ac37b6de"
+    },
+    {
+      "file": "data/base-0.18.0-r2.json",
+      "case": "cookie-redirect-cross-307",
+      "version": "0.18.0",
+      "repetition": 2,
+      "result_written_utc": "2026-12-11T09:04:06Z",
+      "stderr_log_sha256": "e60abb3346ee9d2c12036ff2cb066d199ba611736f121f89851aa04501ff4eb8"
+    },
+    {
+      "file": "data/base-0.18.0-r2.json",
+      "case": "cookie-redirect-same-307",
+      "version": "0.18.0",
+      "repetition": 2,
+      "result_written_utc": "2026-12-11T09:04:07Z",
+      "stderr_log_sha256": "15dba91a94d470aedf95db92b859713c2cc390e0816b9c117ac58f3fe69336a3"
+    },
+    {
+      "file": "data/base-0.18.0-r2.json",
+      "case": "cookie-same-name-two-paths",
+      "version": "0.18.0",
+      "repetition": 2,
+      "result_written_utc": "2026-12-11T09:04:04Z",
+      "stderr_log_sha256": "cb67a13730d4876677fb7de6500ddad3efeee82a0a8086e15f21d932382eb7c9"
+    },
+    {
+      "file": "data/base-0.18.0-r2.json",
+      "case": "flag-header-command",
+      "version": "0.18.0",
+      "repetition": 2,
+      "result_written_utc": "2026-12-11T09:04:08Z",
+      "stderr_log_sha256": "90e18f7b6ab7ed6a5b1287e28e71fce1754b61b86b89b482755690980ca99e11"
+    },
+    {
+      "file": "data/base-0.18.0-r2.json",
+      "case": "flag-no-oauth",
+      "version": "0.18.0",
+      "repetition": 2,
+      "result_written_utc": "2026-12-11T09:04:07Z",
+      "stderr_log_sha256": "bf147231513902adf592ba05ab7896b0de9577eb980466972addabdb9b0dd615"
+    },
+    {
+      "file": "data/static-header-0.18.0-r2.json",
+      "case": "flag-static-authorization-header",
+      "version": "0.18.0",
+      "repetition": 2,
+      "result_written_utc": "2026-12-11T08:06:08Z",
+      "stderr_log_sha256": "8d06222464bc30982b25428137abbb502b625415913a6e4c153668328d525f12"
+    },
+    {
+      "file": "data/static-header-0.18.0-r2.json",
+      "case": "flag-static-authorization-header-no-oauth",
+      "version": "0.18.0",
+      "repetition": 2,
+      "result_written_utc": "2026-12-11T08:06:08Z",
+      "stderr_log_sha256": "f518f600272cae3016b679ca6a5981533baf8c555841854d21b007a037c19d3c"
+    },
+    {
+      "file": "data/base-0.18.0-r3.json",
+      "case": "cookie-mcp-to-as",
+      "version": "0.18.0",
+      "repetition": 3,
+      "result_written_utc": "2026-12-11T09:04:35Z",
+      "stderr_log_sha256": "a0f23e96a773ee7712a61f31d77fc974389748c7de4359f5afb561f5fc6c60f7"
+    },
+    {
+      "file": "data/base-0.18.0-r3.json",
+      "case": "cookie-redirect-cross-307",
+      "version": "0.18.0",
+      "repetition": 3,
+      "result_written_utc": "2026-12-11T09:04:36Z",
+      "stderr_log_sha256": "ba9fe975b0e22a1ef9e29eccaa67ae0eb8c59a05cd6b7ac86f80a8efe0cc6d7e"
+    },
+    {
+      "file": "data/base-0.18.0-r3.json",
+      "case": "cookie-redirect-same-307",
+      "version": "0.18.0",
+      "repetition": 3,
+      "result_written_utc": "2026-12-11T09:04:37Z",
+      "stderr_log_sha256": "70d2434f63519a7304854bd59c07643b2869372b885e9eb24cecf23402cacabc"
+    },
+    {
+      "file": "data/base-0.18.0-r3.json",
+      "case": "cookie-same-name-two-paths",
+      "version": "0.18.0",
+      "repetition": 3,
+      "result_written_utc": "2026-12-11T09:04:34Z",
+      "stderr_log_sha256": "0b9f05e217b601a12944c505dcfbaf6e217ac69aace303b028ddb8a56b66da27"
+    },
+    {
+      "file": "data/base-0.18.0-r3.json",
+      "case": "flag-header-command",
+      "version": "0.18.0",
+      "repetition": 3,
+      "result_written_utc": "2026-12-11T09:04:39Z",
+      "stderr_log_sha256": "4d4bdda3accca8c6ce5851d64ff95da202dc3cc403065524975a8173af489fff"
+    },
+    {
+      "file": "data/base-0.18.0-r3.json",
+      "case": "flag-no-oauth",
+      "version": "0.18.0",
+      "repetition": 3,
+      "result_written_utc": "2026-12-11T09:04:38Z",
+      "stderr_log_sha256": "201b9afd1b4fa6840d52b58959fdaab644c96af8ff7ff1a2865f18d0a723b4ef"
+    },
+    {
+      "file": "data/static-header-0.18.0-r3.json",
+      "case": "flag-static-authorization-header",
+      "version": "0.18.0",
+      "repetition": 3,
+      "result_written_utc": "2026-12-11T08:06:31Z",
+      "stderr_log_sha256": "32fadabc7272d354e40113adad450acb6c8a36120aa2452161d4cabce9156975"
+    },
+    {
+      "file": "data/static-header-0.18.0-r3.json",
+      "case": "flag-static-authorization-header-no-oauth",
+      "version": "0.18.0",
+      "repetition": 3,
+      "result_written_utc": "2026-12-11T08:06:31Z",
+      "stderr_log_sha256": "33c6f397931b3a3b1c331b804fb16a8d83ea7ff6e10ff3df0d5b9388f3f222af"
+    }
+  ]
+}

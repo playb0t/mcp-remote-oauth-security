@@ -30,7 +30,7 @@ The sign-in fallback added in 0.17.3 handles refusals on the SDK-coordinated ref
 
 ## Cookie store
 
-0.18.1 changes how the cookie store keys cookies. Apart from the definition of one helper function, the changed statements execute only after a server has sent a Set-Cookie header. No fixture of this run sends one. The run repeated the default scenarios on the 0.18.1 package and therefore did not execute the change itself; cookie handling remains unmeasured.
+0.18.1 changes how the cookie store keys cookies. Apart from the definition of one helper function, the changed statements execute only after a server has sent a Set-Cookie header. No fixture of this run sends one. The run repeated the default scenarios on the 0.18.1 package and therefore did not execute the change itself; cookie handling remained unmeasured in that run. The [run of 11 December](../research-2026-12-11/README.md) measured it.
 
 ## Limits
 

@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "research_date": "2026-12-11",
+  "readback_date": "2026-12-11",
+  "versions": {
+    "0.18.1": {
+      "package_archive_sha256": "d5530db54e8d69ac67cfe165851e84fb9bab2cb75b6208fa4e78c3d41e1ef025",
+      "main_chunk": "chunk-NYRGITIN.js",
+      "main_chunk_sha256": "48b8a7222232780e54135c7491d0f322538ce6eff47cb1bae9d6843e9dfaf11c",
+      "proxy_sha256": "b6bbaab6fba808993585817cd3e83f1214c613f21c44570b3934cee8edf4c8f8"
+    },
+    "0.18.0": {
+      "package_archive_sha256": "8cd3aa9b167d29a5d92a468d36645094d470cfbf18126abae58b5f106d37d695",
+      "main_chunk": "chunk-MJYZGVM2.js",
+      "main_chunk_sha256": "f6378c7be79342c61dff8889d62896e76ae706a2135a7ef1e80a8bc645bec158",
+      "proxy_sha256": "243f9086f1b6897c37478332ff5b9984766ba644c4d8f58df0fc88b251c9440e"
+    }
+  },
+  "entry_point": "dist/proxy.js over stdio, --transport http-only",
+  "runtime": "Node 24.20.0 on Windows",
+  "origins": "three loopback fixture servers on 127.0.0.1, one port each",
+  "cases": 8,
+  "repetitions_per_version": 3,
+  "cli_starts_published": 48,
+  "repetitions_identical_within_version": true,
+  "observations": {
+    "0.18.1": {
+      "same_name_two_paths_cookie_header": "sid=mcp; sid=root",
+      "mcp_cookie_on_authorization_server_requests": "0 of 3",
+      "authorization_server_cookie_seen_on_any_later_request": false,
+      "cross_origin_307_followed": false,
+      "third_origin_requests": 0,
+      "same_origin_307_followed": true,
+      "cookie_header_on_mcp2": "mcpsess=M1; hop=H1",
+      "cookie_header_on_next_mcp_request": "scoped=S1; mcpsess=M1; hop=H1",
+      "no_oauth_requests_total": 1,
+      "no_oauth_exit_code": 1,
+      "header_command_header_on_mcp_requests": "11 of 13",
+      "header_command_header_on_authorization_server_requests": "0 of 3",
+      "static_header_on_mcp_requests": "12 of 13",
+      "static_header_on_authorization_server_requests": "1 of 3",
+      "static_authorization_value_on_authorization_server_requests": "1 of 3",
+      "request_that_carried_the_static_header": "second GET of the authorization server metadata, after the 401 answer to initialize",
+      "token_request_carried_the_static_header": false
+    },
+    "0.18.0": {
+      "same_name_two_paths_cookie_header": "sid=mcp",
+      "mcp_cookie_on_authorization_server_requests": "0 of 3",
+      "authorization_server_cookie_seen_on_any_later_request": false,
+      "cross_origin_307_followed": false,
+      "third_origin_requests": 0,
+      "same_origin_307_followed": true,
+      "cookie_header_on_mcp2": "mcpsess=M1; hop=H1",
+      "cookie_header_on_next_mcp_request": "mcpsess=M1; scoped=S1; hop=H1",
+      "no_oauth_requests_total": 1,
+      "no_oauth_exit_code": 1,
+      "header_command_header_on_mcp_requests": "11 of 13",
+      "header_command_header_on_authorization_server_requests": "0 of 3",
+      "static_header_on_mcp_requests": "12 of 13",
+      "static_header_on_authorization_server_requests": "1 of 3",
+      "static_authorization_value_on_authorization_server_requests": "1 of 3",
+      "request_that_carried_the_static_header": "second GET of the authorization server metadata, after the 401 answer to initialize",
+      "token_request_carried_the_static_header": false
+    }
+  },
+  "source_locator": {
+    "expression": "fetchFn: createFetchWithInit(fetchWithMcpHeaders, { headers })",
+    "file": "dist/proxy.js",
+    "line": 13235,
+    "versions": [
+      "0.18.1",
+      "0.18.0"
+    ]
+  },
+  "extends": "../research-2026-11-09-static-bearer/README.md",
+  "not_measured": [
+    "different host names",
+    "browser sign-in",
+    "device-code sign-in",
+    "token refresh",
+    "SSE transport",
+    "cookie attributes Domain, Secure, HttpOnly, SameSite and expiry",
+    "--header-command-timeout",
+    "--header-file",
+    "HTTP server URL on the IPv6 loopback address",
+    "releases other than 0.18.1 and 0.18.0 in this profile",
+    "first release that binds configured headers to the metadata requests"
+  ],
+  "author": "Alex Gercog"
+}

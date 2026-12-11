@@ -1,0 +1,38 @@
+[
+  {
+    "id": "cookie-same-name-two-paths",
+    "portBase": 18610,
+    "mcpSetCookieOnInit": ["sid=root; Path=/", "sid=mcp; Path=/mcp"]
+  },
+  {
+    "id": "cookie-mcp-to-as",
+    "portBase": 18620,
+    "mcpSetCookieOn401": ["mcpsess=M1; Path=/"],
+    "asSetCookieOnMetadata": ["assess=A1; Path=/"]
+  },
+  {
+    "id": "cookie-redirect-cross-307",
+    "portBase": 18630,
+    "mcpSetCookieOnInit": ["mcpsess=M1; Path=/"],
+    "redirect": {"onMethod": "tools/list", "onId": 2, "status": 307, "to": "cross", "setCookie": ["hop=H1; Path=/"]},
+    "otherSetCookie": ["xsess=X1; Path=/"]
+  },
+  {
+    "id": "cookie-redirect-same-307",
+    "portBase": 18640,
+    "mcpSetCookieOnInit": ["mcpsess=M1; Path=/", "scoped=S1; Path=/mcp"],
+    "redirect": {"onMethod": "tools/list", "onId": 2, "status": 307, "to": "same", "setCookie": ["hop=H1; Path=/"]}
+  },
+  {
+    "id": "flag-no-oauth",
+    "portBase": 18650,
+    "noStaticClient": true,
+    "extraArgs": ["--no-oauth"]
+  },
+  {
+    "id": "flag-header-command",
+    "portBase": 18660,
+    "extraArgs": ["--header", "X-Static:s1", "--header-command", "\"{NODE}\" \"{PROCEDURE}/print-header.mjs\""],
+    "redirect": {"onMethod": "tools/list", "onId": 2, "status": 307, "to": "cross"}
+  }
+]

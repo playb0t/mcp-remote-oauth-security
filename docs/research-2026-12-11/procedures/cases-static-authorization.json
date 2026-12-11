@@ -1,0 +1,13 @@
+[
+  {
+    "id": "flag-static-authorization-header",
+    "portBase": 18670,
+    "extraArgs": ["--header", "Authorization:Bearer {STATIC}"]
+  },
+  {
+    "id": "flag-static-authorization-header-no-oauth",
+    "portBase": 18680,
+    "noStaticClient": true,
+    "extraArgs": ["--header", "Authorization:Bearer {STATIC}", "--no-oauth"]
+  }
+]

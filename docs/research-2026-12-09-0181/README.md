@@ -2,7 +2,7 @@ This static assessment compares the published mcp-remote 0.18.1 package with 0.1
 
 # mcp-remote 0.18.1 static package assessment
 
-9 December 2026. Research by Alex Gercog. The baseline is the published [0.18.0 assessment](../research-2026-12-07/README.md), where the observations for all seven original records were retained on 7 December. The opening line and the limits were updated on 11 December 2026 to point to the bench run of 9 December.
+9 December 2026. Research by Alex Gercog. The baseline is the published [0.18.0 assessment](../research-2026-12-07/README.md), where the observations for all seven original records were retained on 7 December. The opening line and the limits were updated on 11 December 2026 to point to the bench run of 9 December and to the run of 11 December.
 
 ## Published package
 
@@ -14,6 +14,6 @@ The release adds one upstream commit. Its release note reads "keep cookies with 
 
 ## Limits
 
-The evidence establishes package identity and static code continuity. It supplies no runtime verdicts. The bench ran on 0.18.1 the same day, and the [0.18.1 assessment](../research-2026-12-09/README.md) records that run. Apart from the definition of one helper function, the changed statements of the cookie store execute only after a server has sent a Set-Cookie header, and no fixture of the bench sends one. Cookie handling remains unmeasured, together with everything listed in the [limits of the 0.18.1 assessment](../research-2026-12-09/README.md#limits). Published CVE version ranges were outside this assessment. [Runtime coverage on 0.18.1](../research-2026-12-09/README.md#recorded-observations)
+The evidence establishes package identity and static code continuity. It supplies no runtime verdicts. The bench ran on 0.18.1 the same day, and the [0.18.1 assessment](../research-2026-12-09/README.md) records that run. Apart from the definition of one helper function, the changed statements of the cookie store execute only after a server has sent a Set-Cookie header, and no fixture of the bench sends one. Cookie handling and the `--header-command` and `--no-oauth` options were not measured on 9 December; the [run of 11 December](../research-2026-12-11/README.md) measured them. The other items listed in the [limits of the 0.18.1 assessment](../research-2026-12-09/README.md#limits) were outside this assessment too. Published CVE version ranges were outside this assessment. [Runtime coverage on 0.18.1](../research-2026-12-09/README.md#recorded-observations)
 
 [Machine-readable summary](SUMMARY.json) · [File manifest](MANIFEST.json)

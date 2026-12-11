@@ -30,18 +30,23 @@
   <a href="docs/research-2026-12-07/README.md">0.18.0 default-scenario assessment, 7 December 2026</a> ·
   <a href="docs/research-2026-12-09-0181/README.md">0.18.1 static package assessment, 9 December 2026</a> ·
   <a href="docs/research-2026-12-09/README.md">0.18.1 default-scenario assessment, 9 December 2026</a> ·
+  <a href="docs/research-2026-12-11/README.md">Cookie store and launch options on 0.18.1 and 0.18.0, 11 December 2026</a> ·
   <a href="https://github.com/playb0t/mcp-host-matrix">MCP Host Matrix, 25 October 2026</a> ·
   <a href="#advisory-index">Advisory index</a> ·
   <a href="https://playb0t.com">Impact ledger</a>
 </p>
 
+## Research update: 11 December 2026
+
+Cookie handling and the `--header-command` and `--no-oauth` options were measured on mcp-remote 0.18.1 and 0.18.0 with the full CLI against loopback fixtures. On the pair of paths tested, 0.18.1 sent both cookies that share a name, as its release note says; on 0.18.0 only the cookie set second arrived. In both versions a cookie went back only to the origin that set it, a redirect to another origin was not followed, and `--no-oauth` started no sign-in after a 401 answer. A header from `--header-command` stayed on the MCP server's origin. In this fixture a header set with `--header` reached the authorization server's origin on one metadata request per sign-in, which extends the [static Bearer comparison of 9 November](docs/research-2026-11-09-static-bearer/README.md) to these two releases. The run is a separate profile and adds no verdict to the seven original records. [Run, results and limits](docs/research-2026-12-11/README.md).
+
 ## Research update: 9 December 2026
 
-The observations for all seven original records were retained in the repeated default scenarios on mcp-remote 0.18.1. The release of 8 December changes the cookie store. Apart from the version string and the generated bundle filename, the rest of the published code is byte-identical to 0.18.0. No fixture of the run sends a Set-Cookie header, so the changed cookie handling did not run, and cookie handling remains unmeasured. The release note names none of the five published CVE records. [Assessment, results and limits](docs/research-2026-12-09/README.md). The [0.18.1 static package assessment](docs/research-2026-12-09-0181/README.md) covers the package comparison.
+The observations for all seven original records were retained in the repeated default scenarios on mcp-remote 0.18.1. The release of 8 December changes the cookie store. Apart from the version string and the generated bundle filename, the rest of the published code is byte-identical to 0.18.0. No fixture of the run sends a Set-Cookie header, so the changed cookie handling did not run, and cookie handling remained unmeasured in that run. The [run of 11 December](docs/research-2026-12-11/README.md) measured it. The release note names none of the five published CVE records. [Assessment, results and limits](docs/research-2026-12-09/README.md). The [0.18.1 static package assessment](docs/research-2026-12-09-0181/README.md) covers the package comparison.
 
 ## Research update: 7 December 2026
 
-The observations for all seven original records were retained in the repeated default scenarios on mcp-remote 0.18.0. The [0.17.5 static package assessment](docs/research-2026-12-07-0175/README.md) covers the preceding release. 0.18.0 adds the `--header-command` and `--no-oauth` options; the run set neither, and both remain unmeasured. [Assessment, results and limits](docs/research-2026-12-07/README.md).
+The observations for all seven original records were retained in the repeated default scenarios on mcp-remote 0.18.0. The [0.17.5 static package assessment](docs/research-2026-12-07-0175/README.md) covers the preceding release. 0.18.0 adds the `--header-command` and `--no-oauth` options; the run set neither, and both remained unmeasured in that run. The [run of 11 December](docs/research-2026-12-11/README.md) measured both. [Assessment, results and limits](docs/research-2026-12-07/README.md).
 
 ## Research update: 4 December 2026
 
