@@ -1,0 +1,73 @@
+{
+  "runtime": {
+    "node": "v26.15.0",
+    "platform": "win32",
+    "arch": "x64"
+  },
+  "procedure": {
+    "pipe-events.mjs": "8e63d1a0babc84e2a49016bf54f33bb0540ab064e64d4ce5a06e31cf024a164c"
+  },
+  "results": [
+    {
+      "label": "pipe; the parent writes one line and closes its side 300 ms after the spawn",
+      "exit": 0,
+      "child": {
+        "format": "10000",
+        "isFIFO": false,
+        "isSocket": false,
+        "isCharacterDevice": false,
+        "isFile": false,
+        "stdinClass": "Socket",
+        "isTTY": false,
+        "event": "end",
+        "ms": 233,
+        "bytes": 25
+      }
+    },
+    {
+      "label": "pipe; the parent closes its side at once",
+      "exit": 0,
+      "child": {
+        "format": "10000",
+        "isFIFO": false,
+        "isSocket": false,
+        "isCharacterDevice": false,
+        "isFile": false,
+        "stdinClass": "Socket",
+        "isTTY": false,
+        "event": "end",
+        "ms": 1,
+        "bytes": 0
+      }
+    },
+    {
+      "label": "pipe; the parent keeps its side open for 5 s",
+      "exit": 0,
+      "child": {
+        "format": "10000",
+        "isFIFO": false,
+        "isSocket": false,
+        "isCharacterDevice": false,
+        "isFile": false,
+        "stdinClass": "Socket",
+        "isTTY": false,
+        "event": "none-in-4s",
+        "ms": 4008,
+        "bytes": 0
+      }
+    },
+    {
+      "label": "stdin ignored (null device)",
+      "exit": 0,
+      "child": {
+        "format": "20000",
+        "isFIFO": false,
+        "isSocket": false,
+        "isCharacterDevice": true,
+        "isFile": false,
+        "stdinClass": "ReadStream",
+        "isTTY": false
+      }
+    }
+  ]
+}

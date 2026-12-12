@@ -1,0 +1,296 @@
+{
+  "package": {
+    "name": "mcp-remote",
+    "version": "0.18.3",
+    "proxy_js_sha256": "2127e0014dbe15e9170cc53a206ace06c124d9dedc38386ffed3595b52185297",
+    "main_chunk": "chunk-UIRUY36E.js",
+    "main_chunk_sha256": "efa45acf4f0a9fa4cbc6a32dd9a7fca0482ec65644d0ca85bbf8888f3d2728f1"
+  },
+  "dependencies": {
+    "express": "4.22.3",
+    "open": "10.2.0",
+    "strict-url-sanitise": "0.0.1",
+    "undici": "7.30.5"
+  },
+  "runtime": {
+    "node": "v24.20.0",
+    "platform": "win32",
+    "arch": "x64",
+    "release": "10.0.26300"
+  },
+  "procedure": {
+    "stdin-close.mjs": "84dcdc5c649827fffae0a54116c00ff2051cde5583ba03087a0b16c4f1708e29",
+    "opener-stub.cjs": "957efa8c126a396cf9e3a8359b6484c499be8705edddc7d03368fb0bbdc8266a",
+    "clock": "performance.now(), milliseconds from the start of each instance"
+  },
+  "scope": "Unmodified published CLI started with a pipe on stdin; loopback fixtures for the MCP resource and the authorization server; the browser launch is recorded by a preloaded stub and not performed; no sign-in is completed.",
+  "results": [
+    {
+      "case": "kept-open",
+      "run": 1,
+      "stdin_type": {
+        "isFIFO": false,
+        "isSocket": false,
+        "format": "10000"
+      },
+      "browser_launch_requested": true,
+      "launch_program": "powershell.exe",
+      "launch_target_is_fixture_authorize": true,
+      "browser_launch_at_ms": 740,
+      "stdin_closed_at_ms": null,
+      "exited_on_its_own": false,
+      "own_exit": null,
+      "observed_ms": 3763,
+      "shutdown_line": false,
+      "second_instance": null,
+      "requests_to_fixtures": 7
+    },
+    {
+      "case": "kept-open",
+      "run": 2,
+      "stdin_type": {
+        "isFIFO": false,
+        "isSocket": false,
+        "format": "10000"
+      },
+      "browser_launch_requested": true,
+      "launch_program": "powershell.exe",
+      "launch_target_is_fixture_authorize": true,
+      "browser_launch_at_ms": 925,
+      "stdin_closed_at_ms": null,
+      "exited_on_its_own": false,
+      "own_exit": null,
+      "observed_ms": 3939,
+      "shutdown_line": false,
+      "second_instance": null,
+      "requests_to_fixtures": 7
+    },
+    {
+      "case": "kept-open",
+      "run": 3,
+      "stdin_type": {
+        "isFIFO": false,
+        "isSocket": false,
+        "format": "10000"
+      },
+      "browser_launch_requested": true,
+      "launch_program": "powershell.exe",
+      "launch_target_is_fixture_authorize": true,
+      "browser_launch_at_ms": 749,
+      "stdin_closed_at_ms": null,
+      "exited_on_its_own": false,
+      "own_exit": null,
+      "observed_ms": 3750,
+      "shutdown_line": false,
+      "second_instance": null,
+      "requests_to_fixtures": 7
+    },
+    {
+      "case": "close-late",
+      "run": 1,
+      "stdin_type": {
+        "isFIFO": false,
+        "isSocket": false,
+        "format": "10000"
+      },
+      "browser_launch_requested": true,
+      "launch_program": "powershell.exe",
+      "launch_target_is_fixture_authorize": true,
+      "browser_launch_at_ms": 818,
+      "stdin_closed_at_ms": 819,
+      "exited_on_its_own": false,
+      "own_exit": null,
+      "observed_ms": 5841,
+      "shutdown_line": false,
+      "second_instance": null,
+      "requests_to_fixtures": 7
+    },
+    {
+      "case": "close-late",
+      "run": 2,
+      "stdin_type": {
+        "isFIFO": false,
+        "isSocket": false,
+        "format": "10000"
+      },
+      "browser_launch_requested": true,
+      "launch_program": "powershell.exe",
+      "launch_target_is_fixture_authorize": true,
+      "browser_launch_at_ms": 840,
+      "stdin_closed_at_ms": 840,
+      "exited_on_its_own": false,
+      "own_exit": null,
+      "observed_ms": 5870,
+      "shutdown_line": false,
+      "second_instance": null,
+      "requests_to_fixtures": 7
+    },
+    {
+      "case": "close-late",
+      "run": 3,
+      "stdin_type": {
+        "isFIFO": false,
+        "isSocket": false,
+        "format": "10000"
+      },
+      "browser_launch_requested": true,
+      "launch_program": "powershell.exe",
+      "launch_target_is_fixture_authorize": true,
+      "browser_launch_at_ms": 871,
+      "stdin_closed_at_ms": 871,
+      "exited_on_its_own": false,
+      "own_exit": null,
+      "observed_ms": 5881,
+      "shutdown_line": false,
+      "second_instance": null,
+      "requests_to_fixtures": 7
+    },
+    {
+      "case": "close-early",
+      "run": 1,
+      "stdin_type": {
+        "isFIFO": false,
+        "isSocket": false,
+        "format": "10000"
+      },
+      "browser_launch_requested": true,
+      "launch_program": "powershell.exe",
+      "launch_target_is_fixture_authorize": true,
+      "browser_launch_at_ms": 1019,
+      "stdin_closed_at_ms": 0,
+      "exited_on_its_own": false,
+      "own_exit": null,
+      "observed_ms": 8007,
+      "shutdown_line": false,
+      "second_instance": null,
+      "requests_to_fixtures": 7
+    },
+    {
+      "case": "close-early",
+      "run": 2,
+      "stdin_type": {
+        "isFIFO": false,
+        "isSocket": false,
+        "format": "10000"
+      },
+      "browser_launch_requested": true,
+      "launch_program": "powershell.exe",
+      "launch_target_is_fixture_authorize": true,
+      "browser_launch_at_ms": 737,
+      "stdin_closed_at_ms": 0,
+      "exited_on_its_own": false,
+      "own_exit": null,
+      "observed_ms": 8007,
+      "shutdown_line": false,
+      "second_instance": null,
+      "requests_to_fixtures": 7
+    },
+    {
+      "case": "close-early",
+      "run": 3,
+      "stdin_type": {
+        "isFIFO": false,
+        "isSocket": false,
+        "format": "10000"
+      },
+      "browser_launch_requested": true,
+      "launch_program": "powershell.exe",
+      "launch_target_is_fixture_authorize": true,
+      "browser_launch_at_ms": 805,
+      "stdin_closed_at_ms": 0,
+      "exited_on_its_own": false,
+      "own_exit": null,
+      "observed_ms": 8015,
+      "shutdown_line": false,
+      "second_instance": null,
+      "requests_to_fixtures": 7
+    },
+    {
+      "case": "second-instance",
+      "run": 1,
+      "stdin_type": {
+        "isFIFO": false,
+        "isSocket": false,
+        "format": "10000"
+      },
+      "browser_launch_requested": true,
+      "launch_program": "powershell.exe",
+      "launch_target_is_fixture_authorize": true,
+      "browser_launch_at_ms": 806,
+      "stdin_closed_at_ms": 806,
+      "exited_on_its_own": false,
+      "own_exit": null,
+      "observed_ms": 8872,
+      "shutdown_line": false,
+      "second_instance": {
+        "first_alive_when_second_started": true,
+        "started_ms_after_stdin_close": 2021,
+        "browser_launch_requested": false,
+        "launch_target_is_fixture_authorize": null,
+        "reports_another_instance": true,
+        "another_instance_line": "Another instance is running the sign-in for this server on port 8831",
+        "exited_on_its_own": false,
+        "own_exit": null
+      },
+      "requests_to_fixtures": 11
+    },
+    {
+      "case": "second-instance",
+      "run": 2,
+      "stdin_type": {
+        "isFIFO": false,
+        "isSocket": false,
+        "format": "10000"
+      },
+      "browser_launch_requested": true,
+      "launch_program": "powershell.exe",
+      "launch_target_is_fixture_authorize": true,
+      "browser_launch_at_ms": 884,
+      "stdin_closed_at_ms": 884,
+      "exited_on_its_own": false,
+      "own_exit": null,
+      "observed_ms": 8938,
+      "shutdown_line": false,
+      "second_instance": {
+        "first_alive_when_second_started": true,
+        "started_ms_after_stdin_close": 2016,
+        "browser_launch_requested": false,
+        "launch_target_is_fixture_authorize": null,
+        "reports_another_instance": true,
+        "another_instance_line": "Another instance is running the sign-in for this server on port 5794",
+        "exited_on_its_own": false,
+        "own_exit": null
+      },
+      "requests_to_fixtures": 11
+    },
+    {
+      "case": "second-instance",
+      "run": 3,
+      "stdin_type": {
+        "isFIFO": false,
+        "isSocket": false,
+        "format": "10000"
+      },
+      "browser_launch_requested": true,
+      "launch_program": "powershell.exe",
+      "launch_target_is_fixture_authorize": true,
+      "browser_launch_at_ms": 1465,
+      "stdin_closed_at_ms": 1465,
+      "exited_on_its_own": false,
+      "own_exit": null,
+      "observed_ms": 9515,
+      "shutdown_line": false,
+      "second_instance": {
+        "first_alive_when_second_started": true,
+        "started_ms_after_stdin_close": 2024,
+        "browser_launch_requested": false,
+        "launch_target_is_fixture_authorize": null,
+        "reports_another_instance": true,
+        "another_instance_line": "Another instance is running the sign-in for this server on port 16083",
+        "exited_on_its_own": false,
+        "own_exit": null
+      },
+      "requests_to_fixtures": 11
+    }
+  ]
+}

@@ -14,7 +14,7 @@
 <p align="center">
   <a href="#advisory-index"><img alt="CVE records" src="https://img.shields.io/badge/CVE_records-5-b91c1c"></a>
   <a href="#advisory-index"><img alt="CISA-ADP score" src="https://img.shields.io/badge/CISA--ADP-up_to_9.8_Critical-f59e0b"></a>
-  <a href="docs/research-2026-12-09/README.md"><img alt="Default scenarios assessed" src="https://img.shields.io/badge/default_scenarios-0.18.1_(9_Dec_2026)-8b5cf6"></a>
+  <a href="docs/research-2026-12-12/README.md"><img alt="Default scenarios assessed" src="https://img.shields.io/badge/default_scenarios-0.18.3_(12_Dec_2026)-8b5cf6"></a>
   <a href="CORRECTIONS.md"><img alt="Latest release" src="https://img.shields.io/badge/release-v1.0.2-58a6ff"></a>
   <a href="https://playb0t.com"><img alt="Impact record" src="https://img.shields.io/badge/impact_record-playb0t.com-0f766e"></a>
 </p>
@@ -31,10 +31,21 @@
   <a href="docs/research-2026-12-09-0181/README.md">0.18.1 static package assessment, 9 December 2026</a> ·
   <a href="docs/research-2026-12-09/README.md">0.18.1 default-scenario assessment, 9 December 2026</a> ·
   <a href="docs/research-2026-12-11/README.md">Cookie store and launch options on 0.18.1 and 0.18.0, 11 December 2026</a> ·
+  <a href="docs/research-2026-12-12-0182/README.md">0.18.2 static package assessment, 12 December 2026</a> ·
+  <a href="docs/research-2026-12-12/README.md">0.18.3 default-scenario assessment, 12 December 2026</a> ·
+  <a href="docs/research-2026-12-12-stdin-watch/README.md">Standard input watch of 0.18.3 on Windows, 12 December 2026</a> ·
   <a href="https://github.com/playb0t/mcp-host-matrix">MCP Host Matrix, 25 October 2026</a> ·
   <a href="#advisory-index">Advisory index</a> ·
   <a href="https://playb0t.com">Impact ledger</a>
 </p>
+
+## Research update: 12 December 2026
+
+The observations for all seven original records were retained in the repeated default scenarios on mcp-remote 0.18.3. Two releases appeared on 11 December. 0.18.2 raises the lower bounds of express and undici and changes no code of the package; the [0.18.2 static package assessment](docs/research-2026-12-12-0182/README.md) covers it. 0.18.3 adds an exit for a host that closes standard input during a pending sign-in. Outside the version line its main bundle is byte-identical to 0.18.1. The run used undici 7.30.5 to meet the new bound, while the 0.18.1 baseline was recorded with 7.30.0. Neither release note names any of the five published CVE records. [Assessment, results and limits](docs/research-2026-12-12/README.md).
+
+## Standard input watch: 12 December 2026
+
+The exit that 0.18.3 adds was measured separately with the full CLI. On Linux under WSL2 the proxy exited with code 0 when its standard input was closed during a pending sign-in, and a second instance then requested its own browser launch. On Windows the watch did not start: the process stayed, as on 0.18.1, and a second instance logged that another instance was running the sign-in and requested no launch. The release starts the watch only when Node's FIFO or socket predicate is true for standard input, and on Windows Node answers false for both. This is a separate record about one release and adds no verdict to the seven original records. [Runs, procedures and limits](docs/research-2026-12-12-stdin-watch/README.md).
 
 ## Research update: 11 December 2026
 
@@ -158,9 +169,9 @@ Picked up: [agent-audit-kit v0.6.18](https://github.com/sattyamjjain/agent-audit
 
 ## Responsible-disclosure summary
 
-The private advisory was submitted on 17 February 2026 and the findings revalidated on 3 May 2026 after no maintainer response or new release; the reviewed and revalidated commit is `02619aff36e79803d7c894e8c8ae7b34b2d11f8c` (`0.1.38`). Public disclosure on 31 July 2026 followed an extended coordination period. Since disclosure, releases `0.1.39` (21 August 2026) through `0.18.1` (8 December 2026) were published from `punkpeye/mcp-remote`, where the repository moved; the CVE records name it `geelen mcp-remote`, and the `geelen` URLs redirect. The earlier [CVE-2025-6514](https://nvd.nist.gov/vuln/detail/CVE-2025-6514) fixed command injection in the browser-launch path in `0.1.16`; this repository documents the adjacent trust-boundary findings.
+The private advisory was submitted on 17 February 2026 and the findings revalidated on 3 May 2026 after no maintainer response or new release; the reviewed and revalidated commit is `02619aff36e79803d7c894e8c8ae7b34b2d11f8c` (`0.1.38`). Public disclosure on 31 July 2026 followed an extended coordination period. Since disclosure, releases `0.1.39` (21 August 2026) through `0.18.3` (11 December 2026) were published from `punkpeye/mcp-remote`, where the repository moved; the CVE records name it `geelen mcp-remote`, and the `geelen` URLs redirect. The earlier [CVE-2025-6514](https://nvd.nist.gov/vuln/detail/CVE-2025-6514) fixed command injection in the browser-launch path in `0.1.16`; this repository documents the adjacent trust-boundary findings.
 
-The latest default-scenario assessment covers `0.18.1` on 9 December 2026. [Assessment, results and limits](docs/research-2026-12-09/README.md). The [0.18.1 static package assessment](docs/research-2026-12-09-0181/README.md) of the same day covers the package comparison. The [19 November assessment](docs/research-2026-11-19/README.md) documents the two cache changes measured on `0.16.7`.
+The latest default-scenario assessment covers `0.18.3` on 12 December 2026. [Assessment, results and limits](docs/research-2026-12-12/README.md). The [0.18.2 static package assessment](docs/research-2026-12-12-0182/README.md) of the same day covers the release before it. The [19 November assessment](docs/research-2026-11-19/README.md) documents the two cache changes measured on `0.16.7`.
 
 [Full timeline](TIMELINE.md) · [Scope and version corrections](CORRECTIONS.md) · [Publication corrections and upstream routing](SECURITY.md)
 

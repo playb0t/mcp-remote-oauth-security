@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "research_date": "2026-12-12",
+  "source_artifacts": {
+    "repo_base": "e5edfbb527d3d1ba6093a182be0102f5c1c7791a",
+    "package_archive_sha256": {
+      "0.18.1": "d5530db54e8d69ac67cfe165851e84fb9bab2cb75b6208fa4e78c3d41e1ef025",
+      "0.18.3": "3896176c253f8c6e9b7651ad0b39efc17782baa7927ff73e1b19a29dd8dbcffe"
+    }
+  },
+  "files": [
+    {
+      "path": "data/pipe-events-linux-node24.json",
+      "bytes": 1682,
+      "sha256": "4a747eae13a4d0b14e470296b2e0e0ae03e4049be7cd805ff234ac31f33f82fe"
+    },
+    {
+      "path": "data/pipe-events-linux-node26.json",
+      "bytes": 1681,
+      "sha256": "6e8a30f9d3eca5b3109bd9c225fe736f8c429129d08150e04267304b88808292"
+    },
+    {
+      "path": "data/pipe-events-win32-node24.json",
+      "bytes": 1682,
+      "sha256": "0b9c7972444c331d0f50ef7200dcd0a1af9513ba16311b2534f646581b96bcba"
+    },
+    {
+      "path": "data/pipe-events-win32-node26.json",
+      "bytes": 1682,
+      "sha256": "20cca56dd68d27acc6b27bb8245a6f31ac515e7965a7497b60c4c682b0236a07"
+    },
+    {
+      "path": "data/results-0.18.1-linux-node24.json",
+      "bytes": 8855,
+      "sha256": "7383be9ef24f6fd59c75ca8c6e9ba6c4f2c37442d800675324e4fec8203173a4"
+    },
+    {
+      "path": "data/results-0.18.1-linux-node26.json",
+      "bytes": 8854,
+      "sha256": "42ea6b95c50afea3b9eed7ae3e70667b5761e5d1e2c974558a5e71799b21d8b0"
+    },
+    {
+      "path": "data/results-0.18.1-win32-node24.json",
+      "bytes": 8838,
+      "sha256": "48c41d4f1abb8585284970652ea3a50e24a2d362f6f287299dc1e291ddf48eaa"
+    },
+    {
+      "path": "data/results-0.18.1-win32-node26.json",
+      "bytes": 8833,
+      "sha256": "2989799aaa2b0fa089ce4feb609be8dd5e04a77eeef499fd5f5db2392d0f3980"
+    },
+    {
+      "path": "data/results-0.18.3-linux-node24.json",
+      "bytes": 9198,
+      "sha256": "8520f5e3e6aaaa60a5ed8ce15f39fba4f42e46792f54bc66d170d29a70edf876"
+    },
+    {
+      "path": "data/results-0.18.3-linux-node26.json",
+      "bytes": 9197,
+      "sha256": "73e612ea80d4786382eb0f92cdba99b3c8bd53056535be5523836f9a34cb27f7"
+    },
+    {
+      "path": "data/results-0.18.3-win32-node24.json",
+      "bytes": 8834,
+      "sha256": "b5877b58af0946f8a738f6a607707d0706109a54c3e844b9d9c4af4603083551"
+    },
+    {
+      "path": "data/results-0.18.3-win32-node26.json",
+      "bytes": 8837,
+      "sha256": "735229ecdc0ba1a63fca4be9fce9179ae56c24333020f347892d41582a73ccb0"
+    },
+    {
+      "path": "logs/run-linux-ubuntu2204-node24.log",
+      "bytes": 11415,
+      "sha256": "3593a1399e29d60ced25dda1bab211741d2fdec8b86e74425afd4d24fc615ab6"
+    },
+    {
+      "path": "logs/run-linux-ubuntu2604-node26.log",
+      "bytes": 11410,
+      "sha256": "1bc58edf99231afda42dd974d19fe583a5f2d67d3a4f092737ad194832479a07"
+    },
+    {
+      "path": "logs/run-windows.log",
+      "bytes": 22807,
+      "sha256": "cb70466cb04d0b46b4a743ffce34fb3b11408e53e20b699f503c8da4fa1a62a7"
+    },
+    {
+      "path": "procedures/opener-stub.cjs",
+      "bytes": 1495,
+      "sha256": "957efa8c126a396cf9e3a8359b6484c499be8705edddc7d03368fb0bbdc8266a"
+    },
+    {
+      "path": "procedures/pipe-events.mjs",
+      "bytes": 2727,
+      "sha256": "8e63d1a0babc84e2a49016bf54f33bb0540ab064e64d4ce5a06e31cf024a164c"
+    },
+    {
+      "path": "procedures/stdin-close.mjs",
+      "bytes": 9657,
+      "sha256": "84dcdc5c649827fffae0a54116c00ff2051cde5583ba03087a0b16c4f1708e29"
+    },
+    {
+      "path": "README.md",
+      "bytes": 8934,
+      "sha256": "62dc9017e2e0b582f6b37bd1c077a2caa9ec575f03a31bc573edbff1df19f03f"
+    },
+    {
+      "path": "SUMMARY.json",
+      "bytes": 8677,
+      "sha256": "60de842b721ac113b819c16a334d27c65b23fe1b21794c3835dcb7dbc8288d6e"
+    }
+  ]
+}

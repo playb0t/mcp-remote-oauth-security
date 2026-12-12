@@ -1,0 +1,300 @@
+{
+  "schema_version": 1,
+  "research_date": "2026-12-12",
+  "author": "Alex Gercog",
+  "subject": "watch on standard input added in mcp-remote 0.18.3 (upstream pull request 419)",
+  "packages": [
+    {
+      "version": "0.18.1",
+      "npm_published_utc": "2026-12-08T21:28:37.442Z",
+      "git_head": "794ad8c2c40d924bc03660e7ef09d0995a946e14",
+      "archive_sha256": "d5530db54e8d69ac67cfe165851e84fb9bab2cb75b6208fa4e78c3d41e1ef025",
+      "npm_integrity_verified": true
+    },
+    {
+      "version": "0.18.3",
+      "npm_published_utc": "2026-12-11T21:23:30.412Z",
+      "git_head": "fba89ef0d73f752017abbe1c089633386ad85d61",
+      "archive_sha256": "3896176c253f8c6e9b7651ad0b39efc17782baa7927ff73e1b19a29dd8dbcffe",
+      "npm_integrity_verified": true
+    }
+  ],
+  "watch_condition_in_published_code": "const stats = fstatSync(0); return stats.isFIFO() || stats.isSocket();",
+  "stdin_pipe_as_reported_by_fstat": {
+    "win32": {
+      "isFIFO": false,
+      "isSocket": false,
+      "format": "10000"
+    },
+    "linux": {
+      "isFIFO": false,
+      "isSocket": true,
+      "format": "140000"
+    }
+  },
+  "format_note": "octal format bits of the mode, printed as recorded, without a leading zero",
+  "runs": 96,
+  "procedure_sha256": {
+    "stdin-close.mjs": "84dcdc5c649827fffae0a54116c00ff2051cde5583ba03087a0b16c4f1708e29",
+    "opener-stub.cjs": "957efa8c126a396cf9e3a8359b6484c499be8705edddc7d03368fb0bbdc8266a",
+    "pipe-events.mjs": "8e63d1a0babc84e2a49016bf54f33bb0540ab064e64d4ce5a06e31cf024a164c"
+  },
+  "exit_after_late_close_ms": {
+    "min": 6,
+    "max": 8,
+    "exits": 12
+  },
+  "table": [
+    {
+      "platform": "win32",
+      "node": "v24.20.0",
+      "version": "0.18.1",
+      "stdin_reported_as_fifo_or_socket": false,
+      "runs_with_shutdown_line": 0,
+      "cases": {
+        "kept-open": {
+          "runs": 3,
+          "first_instance_exited_on_its_own": 0,
+          "browser_launch_requested": 3
+        },
+        "close-late": {
+          "runs": 3,
+          "first_instance_exited_on_its_own": 0,
+          "browser_launch_requested": 3
+        },
+        "close-early": {
+          "runs": 3,
+          "first_instance_exited_on_its_own": 0,
+          "browser_launch_requested": 3
+        },
+        "second-instance": {
+          "runs": 3,
+          "first_instance_exited_on_its_own": 0,
+          "browser_launch_requested": 3,
+          "second_instance_requested_its_own_launch": 0
+        }
+      }
+    },
+    {
+      "platform": "win32",
+      "node": "v24.20.0",
+      "version": "0.18.3",
+      "stdin_reported_as_fifo_or_socket": false,
+      "runs_with_shutdown_line": 0,
+      "cases": {
+        "kept-open": {
+          "runs": 3,
+          "first_instance_exited_on_its_own": 0,
+          "browser_launch_requested": 3
+        },
+        "close-late": {
+          "runs": 3,
+          "first_instance_exited_on_its_own": 0,
+          "browser_launch_requested": 3
+        },
+        "close-early": {
+          "runs": 3,
+          "first_instance_exited_on_its_own": 0,
+          "browser_launch_requested": 3
+        },
+        "second-instance": {
+          "runs": 3,
+          "first_instance_exited_on_its_own": 0,
+          "browser_launch_requested": 3,
+          "second_instance_requested_its_own_launch": 0
+        }
+      }
+    },
+    {
+      "platform": "win32",
+      "node": "v26.15.0",
+      "version": "0.18.1",
+      "stdin_reported_as_fifo_or_socket": false,
+      "runs_with_shutdown_line": 0,
+      "cases": {
+        "kept-open": {
+          "runs": 3,
+          "first_instance_exited_on_its_own": 0,
+          "browser_launch_requested": 3
+        },
+        "close-late": {
+          "runs": 3,
+          "first_instance_exited_on_its_own": 0,
+          "browser_launch_requested": 3
+        },
+        "close-early": {
+          "runs": 3,
+          "first_instance_exited_on_its_own": 0,
+          "browser_launch_requested": 3
+        },
+        "second-instance": {
+          "runs": 3,
+          "first_instance_exited_on_its_own": 0,
+          "browser_launch_requested": 3,
+          "second_instance_requested_its_own_launch": 0
+        }
+      }
+    },
+    {
+      "platform": "win32",
+      "node": "v26.15.0",
+      "version": "0.18.3",
+      "stdin_reported_as_fifo_or_socket": false,
+      "runs_with_shutdown_line": 0,
+      "cases": {
+        "kept-open": {
+          "runs": 3,
+          "first_instance_exited_on_its_own": 0,
+          "browser_launch_requested": 3
+        },
+        "close-late": {
+          "runs": 3,
+          "first_instance_exited_on_its_own": 0,
+          "browser_launch_requested": 3
+        },
+        "close-early": {
+          "runs": 3,
+          "first_instance_exited_on_its_own": 0,
+          "browser_launch_requested": 3
+        },
+        "second-instance": {
+          "runs": 3,
+          "first_instance_exited_on_its_own": 0,
+          "browser_launch_requested": 3,
+          "second_instance_requested_its_own_launch": 0
+        }
+      }
+    },
+    {
+      "platform": "linux",
+      "node": "v24.22.2",
+      "version": "0.18.1",
+      "stdin_reported_as_fifo_or_socket": true,
+      "runs_with_shutdown_line": 0,
+      "cases": {
+        "kept-open": {
+          "runs": 3,
+          "first_instance_exited_on_its_own": 0,
+          "browser_launch_requested": 3
+        },
+        "close-late": {
+          "runs": 3,
+          "first_instance_exited_on_its_own": 0,
+          "browser_launch_requested": 3
+        },
+        "close-early": {
+          "runs": 3,
+          "first_instance_exited_on_its_own": 0,
+          "browser_launch_requested": 3
+        },
+        "second-instance": {
+          "runs": 3,
+          "first_instance_exited_on_its_own": 0,
+          "browser_launch_requested": 3,
+          "second_instance_requested_its_own_launch": 0
+        }
+      }
+    },
+    {
+      "platform": "linux",
+      "node": "v24.22.2",
+      "version": "0.18.3",
+      "stdin_reported_as_fifo_or_socket": true,
+      "runs_with_shutdown_line": 9,
+      "cases": {
+        "kept-open": {
+          "runs": 3,
+          "first_instance_exited_on_its_own": 0,
+          "browser_launch_requested": 3
+        },
+        "close-late": {
+          "runs": 3,
+          "first_instance_exited_on_its_own": 3,
+          "browser_launch_requested": 3
+        },
+        "close-early": {
+          "runs": 3,
+          "first_instance_exited_on_its_own": 3,
+          "browser_launch_requested": 0
+        },
+        "second-instance": {
+          "runs": 3,
+          "first_instance_exited_on_its_own": 3,
+          "browser_launch_requested": 3,
+          "second_instance_requested_its_own_launch": 3
+        }
+      }
+    },
+    {
+      "platform": "linux",
+      "node": "v26.8.1",
+      "version": "0.18.1",
+      "stdin_reported_as_fifo_or_socket": true,
+      "runs_with_shutdown_line": 0,
+      "cases": {
+        "kept-open": {
+          "runs": 3,
+          "first_instance_exited_on_its_own": 0,
+          "browser_launch_requested": 3
+        },
+        "close-late": {
+          "runs": 3,
+          "first_instance_exited_on_its_own": 0,
+          "browser_launch_requested": 3
+        },
+        "close-early": {
+          "runs": 3,
+          "first_instance_exited_on_its_own": 0,
+          "browser_launch_requested": 3
+        },
+        "second-instance": {
+          "runs": 3,
+          "first_instance_exited_on_its_own": 0,
+          "browser_launch_requested": 3,
+          "second_instance_requested_its_own_launch": 0
+        }
+      }
+    },
+    {
+      "platform": "linux",
+      "node": "v26.8.1",
+      "version": "0.18.3",
+      "stdin_reported_as_fifo_or_socket": true,
+      "runs_with_shutdown_line": 9,
+      "cases": {
+        "kept-open": {
+          "runs": 3,
+          "first_instance_exited_on_its_own": 0,
+          "browser_launch_requested": 3
+        },
+        "close-late": {
+          "runs": 3,
+          "first_instance_exited_on_its_own": 3,
+          "browser_launch_requested": 3
+        },
+        "close-early": {
+          "runs": 3,
+          "first_instance_exited_on_its_own": 3,
+          "browser_launch_requested": 0
+        },
+        "second-instance": {
+          "runs": 3,
+          "first_instance_exited_on_its_own": 3,
+          "browser_launch_requested": 3,
+          "second_instance_requested_its_own_launch": 3
+        }
+      }
+    }
+  ],
+  "sign_in_completed": false,
+  "seven_original_records_verdict_added": false,
+  "not_run": [
+    "Linux outside WSL2",
+    "macOS",
+    "an MCP client application as the host",
+    "--device-code",
+    "--client-credentials",
+    "terminal on standard input",
+    "redirected file on standard input"
+  ]
+}

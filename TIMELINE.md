@@ -35,6 +35,9 @@
 | 2026-12-09 | [0.18.1 static package assessment](docs/research-2026-12-09-0181/README.md): the published package changes how the cookie store keys cookies. Outside the cookie store and the version string, the main bundle is byte-identical to 0.18.0. Runtime behavior was outside this assessment. |
 | 2026-12-09 | [0.18.1 default-scenario assessment](docs/research-2026-12-09/README.md): observations retained for the seven original records. No fixture sends a Set-Cookie header, so the changed cookie handling did not run, and cookie handling remains unmeasured. |
 | 2026-12-11 | [Cookie store and launch options on 0.18.1 and 0.18.0](docs/research-2026-12-11/README.md): 0.18.1 keeps cookies with one name on different paths apart; in both versions cookies stayed on the origin that set them and `--no-oauth` started no sign-in. In this fixture a header set with `--header` reached the authorization server's origin on a repeated metadata request, the behavior the comparison of 9 November recorded for 0.14.3 and 0.16.5. A separate profile; no verdict is added to the seven original records. |
+| 2026-12-12 | [0.18.2 static package assessment](docs/research-2026-12-12-0182/README.md): the published package raises the lower bounds of express and undici. The main bundle differs from 0.18.1 in the version string only. Runtime behavior was outside this assessment. |
+| 2026-12-12 | [0.18.3 default-scenario assessment](docs/research-2026-12-12/README.md): observations retained for the seven original records. The run used undici 7.30.5 to meet the bound raised in 0.18.2; the baseline was recorded with 7.30.0. |
+| 2026-12-12 | [Standard input watch of 0.18.3](docs/research-2026-12-12-stdin-watch/README.md): the exit added for a host that closes standard input during a pending sign-in ran on Linux under WSL2 and did not run on Windows, where the watch does not start. A separate record; no verdict is added to the seven original records. |
 
 ## Coordination status
 

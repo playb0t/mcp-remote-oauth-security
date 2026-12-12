@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "research_date": "2026-12-12",
+  "author": "Alex Gercog",
+  "assessment_type": "static_package_comparison",
+  "baseline": {
+    "version": "0.18.1",
+    "npm_published_utc": "2026-12-08T21:28:37.442Z",
+    "git_head": "794ad8c2c40d924bc03660e7ef09d0995a946e14",
+    "archive_sha256": "d5530db54e8d69ac67cfe165851e84fb9bab2cb75b6208fa4e78c3d41e1ef025",
+    "npm_integrity_verified": true
+  },
+  "candidate": {
+    "version": "0.18.2",
+    "npm_published_utc": "2026-12-11T21:12:32.414Z",
+    "git_head": "4793ecf50cad5631575814324e617bac12cab52c",
+    "archive_sha256": "e634c91e3adb0e8a033551b97410bbc66a05c3c915b0f6e2372ae95cb529176f",
+    "npm_integrity_verified": true
+  },
+  "upstream": {
+    "pull_request": 418,
+    "commits_since_baseline": 1,
+    "npm_dependency_declaration_changed": true,
+    "runtime_dependency_ranges": {
+      "express": [
+        "^4.21.2",
+        "^4.22.3"
+      ],
+      "undici": [
+        "^7.12.0",
+        "^7.30.1"
+      ]
+    },
+    "development_dependencies_changed": [
+      "oxfmt",
+      "vitest"
+    ],
+    "bundled_sdk_changed": false
+  },
+  "comparison": {
+    "normalization": [
+      "package version",
+      "main bundle filename and matching entrypoint imports"
+    ],
+    "changed_packaged_files_after_normalization": [
+      "package.json"
+    ],
+    "main_bundle_difference": [
+      "version string"
+    ],
+    "main_bundle_identical_outside_difference": true,
+    "helper_bodies_compared": 12,
+    "helper_bodies_identical": 12,
+    "runtime_run": false,
+    "latest_runtime_run": {
+      "version": "0.18.3",
+      "assessment": "../research-2026-12-12/README.md"
+    },
+    "cve_version_ranges_reassessed": false
+  }
+}
