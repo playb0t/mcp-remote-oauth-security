@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "research_date": "2026-12-17",
+  "readback_date": "2026-12-17",
+  "baseline": {
+    "version": "0.18.3",
+    "npm_published_utc": "2026-12-11T21:23:30.412Z",
+    "git_head": "fba89ef0d73f752017abbe1c089633386ad85d61",
+    "archive_sha256": "3896176c253f8c6e9b7651ad0b39efc17782baa7927ff73e1b19a29dd8dbcffe",
+    "npm_integrity_verified": true,
+    "installed_undici": "7.30.5"
+  },
+  "candidates": [
+    {
+      "version": "0.18.4",
+      "npm_published_utc": "2026-12-17T06:44:28.723Z",
+      "git_head": "4f6f3cd498908c603a14658f6d03903eed0655e0",
+      "archive_sha256": "aa3cc2fa752b6a0be3dbbfd4fe79daeb3c18a5eda39b942ba6b1a673527f2491",
+      "npm_integrity_verified": true,
+      "installed_undici": "7.30.5",
+      "runtime_run": true
+    },
+    {
+      "version": "0.19.0",
+      "npm_published_utc": "2026-12-17T06:54:18.639Z",
+      "git_head": "a59993b3012a0972a9c9a3d2ae9588e26834ebcb",
+      "archive_sha256": "438d2287ac305c2fc80e48b6ec8c34932d5539f5c44de1d43c8c93e50f95d585",
+      "npm_integrity_verified": true,
+      "installed_undici": "7.30.5",
+      "runtime_run": true
+    }
+  ],
+  "upstream": {
+    "pull_requests": [
+      420,
+      422,
+      423,
+      424
+    ],
+    "commits_since_baseline": 4,
+    "npm_dependency_declaration_changed": true,
+    "runtime_dependency_removed": "express",
+    "bundled_sdk_changed": false,
+    "helper_bodies_compared": 12,
+    "helper_bodies_identical_in_all_three": 11,
+    "helper_body_changed_in_0_18_4": "setupOAuthCallbackServerWithLongPoll"
+  },
+  "comparison_per_candidate": {
+    "completed_pairs": 22,
+    "pairs_against_the_package": 16,
+    "bench_self_check_pairs": 6,
+    "default_scenarios_only": true,
+    "seven_bounded_observations_retained": true,
+    "records": [
+      "F-01",
+      "F-02",
+      "F-04",
+      "F-08",
+      "F-09",
+      "F-10",
+      "F-11"
+    ],
+    "verdict_totals": {
+      "v2": {
+        "PASS": 13,
+        "FAIL": 2,
+        "INCONCLUSIVE": 3
+      },
+      "cache-r2": {
+        "FAIL": 2,
+        "INCONCLUSIVE": 1
+      },
+      "cache-r3": {
+        "FAIL": 2,
+        "PASS": 1
+      },
+      "cache-r4-scope": {
+        "FAIL": 2,
+        "PASS": 1
+      }
+    }
+  },
+  "f08_log_review": {
+    "saved_pairs_per_candidate": 3,
+    "matched_recording_outcomes_per_candidate": 3,
+    "stderr_tails_equal_after_masking": {
+      "0.18.4": true,
+      "0.19.0": false
+    }
+  },
+  "f11_log_review": {
+    "saved_pairs_per_candidate": 4,
+    "all_equal_after_normalization": true,
+    "cross_origin_bearer_transfer_observed": false
+  },
+  "cache_r4_scope": {
+    "path": "proactive_refresh",
+    "cases": 3,
+    "token_endpoint_requests_per_case": 2,
+    "recorded_policy_violations_by_case": [
+      4,
+      4,
+      0
+    ]
+  },
+  "callback_server": {
+    "rewritten_in": "0.18.4",
+    "start_observed": true,
+    "authorization_code_sent_to_it": false
+  },
+  "not_measured": [
+    "authorization code handling by the rewritten callback server",
+    "--instructions-file",
+    "-32602 answer for an ignored tool",
+    "byte order mark in header and JSON argument files",
+    "standard input watch",
+    "cookie handling",
+    "--header-command",
+    "--no-oauth",
+    "--header-command-timeout",
+    "optional flags of earlier releases",
+    "entry points without OAuth",
+    "HTTP server URL on the IPv6 loopback address",
+    "clean install of either release",
+    "SDK sign-in fallback after a refused refresh",
+    "modern response-stream cancellation",
+    "sign-in midway through a session",
+    "pending-browser-tab limit",
+    "npm provenance attestations"
+  ],
+  "hardening_classification_retained": [
+    "F-04",
+    "F-11"
+  ],
+  "author": "Alex Gercog"
+}

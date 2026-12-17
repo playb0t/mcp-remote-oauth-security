@@ -14,7 +14,7 @@
 <p align="center">
   <a href="#advisory-index"><img alt="CVE records" src="https://img.shields.io/badge/CVE_records-5-b91c1c"></a>
   <a href="#advisory-index"><img alt="CISA-ADP score" src="https://img.shields.io/badge/CISA--ADP-up_to_9.8_Critical-f59e0b"></a>
-  <a href="docs/research-2026-12-12/README.md"><img alt="Default scenarios assessed" src="https://img.shields.io/badge/default_scenarios-0.18.3_(12_Dec_2026)-8b5cf6"></a>
+  <a href="docs/research-2026-12-17/README.md"><img alt="Default scenarios assessed" src="https://img.shields.io/badge/default_scenarios-0.19.0_(17_Dec_2026)-8b5cf6"></a>
   <a href="CORRECTIONS.md"><img alt="Latest release" src="https://img.shields.io/badge/release-v1.0.2-58a6ff"></a>
   <a href="https://playb0t.com"><img alt="Impact record" src="https://img.shields.io/badge/impact_record-playb0t.com-0f766e"></a>
 </p>
@@ -34,10 +34,15 @@
   <a href="docs/research-2026-12-12-0182/README.md">0.18.2 static package assessment, 12 December 2026</a> ·
   <a href="docs/research-2026-12-12/README.md">0.18.3 default-scenario assessment, 12 December 2026</a> ·
   <a href="docs/research-2026-12-12-stdin-watch/README.md">Standard input watch of 0.18.3 on Windows, 12 December 2026</a> ·
+  <a href="docs/research-2026-12-17/README.md">0.18.4 and 0.19.0 default-scenario assessment, 17 December 2026</a> ·
   <a href="https://github.com/playb0t/mcp-host-matrix">MCP Host Matrix, 25 October 2026</a> ·
   <a href="#advisory-index">Advisory index</a> ·
   <a href="https://playb0t.com">Impact ledger</a>
 </p>
+
+## Research update: 17 December 2026
+
+The observations for all seven original records were retained in the repeated default scenarios on mcp-remote 0.18.4 and 0.19.0, both published on 17 December. 0.18.4 moves the OAuth callback server from express to `node:http` and drops express from the runtime dependencies; 0.19.0 adds the `--instructions-file` option. The bench saw the new callback server start and sends it no authorization code, so how it handles a code was not measured. Neither release note names any of the five published CVE records. [Assessment, results and limits](docs/research-2026-12-17/README.md).
 
 ## Research update: 12 December 2026
 
@@ -169,9 +174,9 @@ Picked up: [agent-audit-kit v0.6.18](https://github.com/sattyamjjain/agent-audit
 
 ## Responsible-disclosure summary
 
-The private advisory was submitted on 17 February 2026 and the findings revalidated on 3 May 2026 after no maintainer response or new release; the reviewed and revalidated commit is `02619aff36e79803d7c894e8c8ae7b34b2d11f8c` (`0.1.38`). Public disclosure on 31 July 2026 followed an extended coordination period. Since disclosure, releases `0.1.39` (21 August 2026) through `0.18.3` (11 December 2026) were published from `punkpeye/mcp-remote`, where the repository moved; the CVE records name it `geelen mcp-remote`, and the `geelen` URLs redirect. The earlier [CVE-2025-6514](https://nvd.nist.gov/vuln/detail/CVE-2025-6514) fixed command injection in the browser-launch path in `0.1.16`; this repository documents the adjacent trust-boundary findings.
+The private advisory was submitted on 17 February 2026 and the findings revalidated on 3 May 2026 after no maintainer response or new release; the reviewed and revalidated commit is `02619aff36e79803d7c894e8c8ae7b34b2d11f8c` (`0.1.38`). Public disclosure on 31 July 2026 followed an extended coordination period. Since disclosure, releases `0.1.39` (21 August 2026) through `0.19.0` (17 December 2026) were published from `punkpeye/mcp-remote`, where the repository moved; the CVE records name it `geelen mcp-remote`, and the `geelen` URLs redirect. The earlier [CVE-2025-6514](https://nvd.nist.gov/vuln/detail/CVE-2025-6514) fixed command injection in the browser-launch path in `0.1.16`; this repository documents the adjacent trust-boundary findings.
 
-The latest default-scenario assessment covers `0.18.3` on 12 December 2026. [Assessment, results and limits](docs/research-2026-12-12/README.md). The [0.18.2 static package assessment](docs/research-2026-12-12-0182/README.md) of the same day covers the release before it. The [19 November assessment](docs/research-2026-11-19/README.md) documents the two cache changes measured on `0.16.7`.
+The latest default-scenario assessment covers `0.18.4` and `0.19.0` on 17 December 2026. [Assessment, results and limits](docs/research-2026-12-17/README.md). The [19 November assessment](docs/research-2026-11-19/README.md) documents the two cache changes measured on `0.16.7`.
 
 [Full timeline](TIMELINE.md) · [Scope and version corrections](CORRECTIONS.md) · [Publication corrections and upstream routing](SECURITY.md)
 
