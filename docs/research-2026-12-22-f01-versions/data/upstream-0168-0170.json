@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "source": "GitHub REST API, repository punkpeye/mcp-remote",
+  "requests": [
+    "repos/punkpeye/mcp-remote/git/ref/tags/v<version>",
+    "repos/punkpeye/mcp-remote/releases/tags/v<version>"
+  ],
+  "read_utc": "2026-12-22T05:26:43Z",
+  "releases": {
+    "0.16.8": {
+      "tag": "refs/tags/v0.16.8",
+      "tag_object_type": "commit",
+      "tag_commit": "eb25ec4fb26cba0b506de3b113b07130c171f161",
+      "registry_git_head": "eb25ec4fb26cba0b506de3b113b07130c171f161",
+      "tag_commit_equals_registry_git_head": true,
+      "release_url": "https://github.com/punkpeye/mcp-remote/releases/tag/v0.16.8",
+      "release_published_utc": "2026-11-26T07:37:25Z",
+      "release_note": "## [0.16.8](https://github.com/punkpeye/mcp-remote/compare/v0.16.7...v0.16.8) (2026-11-26)\n\n\n### Bug Fixes\n\n* bind the OAuth callback server before a mid-session sign-in opens the browser ([#399](https://github.com/punkpeye/mcp-remote/issues/399)) ([eb25ec4](https://github.com/punkpeye/mcp-remote/commit/eb25ec4fb26cba0b506de3b113b07130c171f161))\n",
+      "release_note_names_a_cve_record": false
+    },
+    "0.17.0": {
+      "tag": "refs/tags/v0.17.0",
+      "tag_object_type": "commit",
+      "tag_commit": "6c93e591e6ffade9c3b696c3d36b37d86e4f53bd",
+      "registry_git_head": "6c93e591e6ffade9c3b696c3d36b37d86e4f53bd",
+      "tag_commit_equals_registry_git_head": true,
+      "release_url": "https://github.com/punkpeye/mcp-remote/releases/tag/v0.17.0",
+      "release_published_utc": "2026-11-26T07:41:08Z",
+      "release_note": "# [0.17.0](https://github.com/punkpeye/mcp-remote/compare/v0.16.8...v0.17.0) (2026-11-26)\n\n\n### Bug Fixes\n\n* drop idle browser connections when releasing the callback server ([#404](https://github.com/punkpeye/mcp-remote/issues/404)) ([ff9214f](https://github.com/punkpeye/mcp-remote/commit/ff9214fc373e305569086578f8c81b52dcfab54f))\n* keep Entra's added .default out of the scope repeated on refresh ([#405](https://github.com/punkpeye/mcp-remote/issues/405)) ([96107cd](https://github.com/punkpeye/mcp-remote/commit/96107cda4d9827be6132facb2fbf4cc3e67a0da0))\n* retry a refresh without scope when the server refuses it as invalid_request or invalid_scope ([#397](https://github.com/punkpeye/mcp-remote/issues/397)) ([8add099](https://github.com/punkpeye/mcp-remote/commit/8add09933335014d02e3344a64e258ed66efa8e9))\n\n\n### Features\n\n* add --authorization-server and --skip-issuer-metadata-validation options ([#400](https://github.com/punkpeye/mcp-remote/issues/400)) ([6c93e59](https://github.com/punkpeye/mcp-remote/commit/6c93e591e6ffade9c3b696c3d36b37d86e4f53bd))\n",
+      "release_note_names_a_cve_record": false
+    }
+  }
+}

@@ -39,6 +39,7 @@
 | 2026-12-12 | [0.18.3 default-scenario assessment](docs/research-2026-12-12/README.md): observations retained for the seven original records. The run used undici 7.30.5 to meet the bound raised in 0.18.2; the baseline was recorded with 7.30.0. |
 | 2026-12-12 | [Standard input watch of 0.18.3](docs/research-2026-12-12-stdin-watch/README.md): the exit added for a host that closes standard input during a pending sign-in ran on Linux under WSL2 and did not run on Windows, where the watch does not start. A separate record; no verdict is added to the seven original records. |
 | 2026-12-17 | [0.18.4 and 0.19.0 default-scenario assessment](docs/research-2026-12-17/README.md): observations retained for the seven original records on both releases. 0.18.4 rewrites the OAuth callback server; the bench saw it start and sent it no authorization code, so its handling of a code was not measured. |
+| 2026-12-22 | [F-01 across 0.1.32 to 0.19.0](docs/research-2026-12-22-f01-versions/README.md): the published evidence for CVE-2026-51994 in one table, release by release. The request path was observed at run time in 77 of the 84 stable releases. In the other seven, 0.16.8 and 0.17.0 among them, the compared functions on the path are byte-identical to a release that ran. |
 
 ## Coordination status
 

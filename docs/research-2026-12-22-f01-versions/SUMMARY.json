@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "research_date": "2026-12-22",
+  "author": "Alex Gercog",
+  "assessment_type": "per_release_evidence_table",
+  "record": {
+    "finding": "F-01",
+    "cve": "CVE-2026-51994"
+  },
+  "stable_releases": {
+    "first": "0.1.32",
+    "last": "0.19.0",
+    "count": 84
+  },
+  "registry_latest_on_research_date": "0.19.0",
+  "evidence_classes": {
+    "helper_execution": 58,
+    "full_cli": 12,
+    "static_comparison": 7,
+    "default_scenario_run": 7
+  },
+  "runtime_observed_releases": 77,
+  "full_cli_without_completed_run": [
+    "0.16.5"
+  ],
+  "static_only_releases": [
+    "0.16.1",
+    "0.16.2",
+    "0.16.8",
+    "0.17.0",
+    "0.17.3",
+    "0.17.5",
+    "0.18.2"
+  ],
+  "static_comparison": {
+    "tarballs_compared": 16,
+    "path_functions_compared": 13,
+    "byte_identical_to_a_release_that_ran": {
+      "0.16.1": [
+        "0.16.3"
+      ],
+      "0.16.2": [
+        "0.16.3"
+      ],
+      "0.16.8": [
+        "0.16.7"
+      ],
+      "0.17.0": [
+        "0.17.1"
+      ],
+      "0.17.3": [
+        "0.17.2",
+        "0.17.4"
+      ],
+      "0.17.5": [
+        "0.17.4"
+      ],
+      "0.18.2": [
+        "0.18.1",
+        "0.18.3"
+      ]
+    },
+    "rebuilt_step": {
+      "pair": "0.16.0->0.16.1",
+      "path_functions_equal": 7,
+      "path_functions_equal_generated_names_normalized": 13
+    },
+    "runtime_run": false
+  },
+  "first_covered_in_this_entry": [
+    "0.16.8",
+    "0.17.0"
+  ],
+  "evidence_supported_interval": ">=0.1.32, <=0.19.0",
+  "official_ranges_changed": false
+}

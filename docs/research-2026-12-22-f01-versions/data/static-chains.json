@@ -1,0 +1,3166 @@
+{
+  "schema_version": 1,
+  "source": "projection of the analysis.json written by procedures/fetch_and_compare.py, built by procedures/build_entry.py",
+  "compared_utc": "2026-12-22T06:11:40Z",
+  "registry": "https://registry.npmjs.org/mcp-remote",
+  "registry_dist_tags": {
+    "next": "0.1.0",
+    "latest": "0.19.0"
+  },
+  "method": "registry tarballs verified against registry integrity, main bundle read as text, nothing executed",
+  "chains": [
+    [
+      "0.16.0",
+      "0.16.1",
+      "0.16.2",
+      "0.16.3"
+    ],
+    [
+      "0.16.7",
+      "0.16.8",
+      "0.17.0",
+      "0.17.1"
+    ],
+    [
+      "0.17.2",
+      "0.17.3",
+      "0.17.4"
+    ],
+    [
+      "0.17.4",
+      "0.17.5",
+      "0.18.0"
+    ],
+    [
+      "0.18.1",
+      "0.18.2",
+      "0.18.3"
+    ]
+  ],
+  "stable_release_times": {
+    "0.1.32": "2025-12-17T01:09:11.489Z",
+    "0.1.33": "2025-12-17T01:21:47.773Z",
+    "0.1.34": "2025-12-17T01:33:27.739Z",
+    "0.1.35": "2025-12-17T03:51:46.103Z",
+    "0.1.36": "2025-12-17T03:55:25.082Z",
+    "0.1.37": "2025-12-17T04:11:49.561Z",
+    "0.1.38": "2026-02-05T23:21:44.895Z",
+    "0.1.39": "2026-08-21T20:53:08.889Z",
+    "0.1.40": "2026-08-21T20:53:48.492Z",
+    "0.1.41": "2026-08-21T21:28:14.035Z",
+    "0.1.42": "2026-08-21T22:23:44.644Z",
+    "0.1.43": "2026-08-21T22:33:41.704Z",
+    "0.1.44": "2026-08-23T17:39:22.721Z",
+    "0.1.45": "2026-08-23T17:46:32.561Z",
+    "0.1.46": "2026-08-23T19:22:58.875Z",
+    "0.1.47": "2026-08-23T19:59:55.253Z",
+    "0.1.48": "2026-08-23T20:01:16.778Z",
+    "0.1.49": "2026-08-23T20:05:11.505Z",
+    "0.2.0": "2026-08-24T17:27:07.130Z",
+    "0.2.1": "2026-08-24T18:14:39.031Z",
+    "0.2.2": "2026-08-25T18:27:34.802Z",
+    "0.2.3": "2026-08-25T18:55:13.641Z",
+    "0.2.4": "2026-08-25T19:03:44.885Z",
+    "0.2.5": "2026-08-26T03:27:28.210Z",
+    "0.2.6": "2026-08-26T16:27:59.571Z",
+    "0.2.7": "2026-08-26T17:45:31.031Z",
+    "0.3.0": "2026-08-26T17:59:37.487Z",
+    "0.3.1": "2026-08-26T19:07:30.788Z",
+    "0.3.2": "2026-08-26T20:30:51.354Z",
+    "0.3.3": "2026-08-26T21:41:04.065Z",
+    "0.4.0": "2026-08-26T23:23:11.565Z",
+    "0.4.1": "2026-08-27T03:28:51.981Z",
+    "0.5.0": "2026-08-27T03:38:07.309Z",
+    "0.6.0": "2026-08-27T04:13:04.374Z",
+    "0.7.0": "2026-08-27T14:39:27.787Z",
+    "0.8.0": "2026-08-27T14:49:45.040Z",
+    "0.8.1": "2026-08-27T15:06:31.484Z",
+    "0.8.2": "2026-08-28T23:45:45.450Z",
+    "0.8.3": "2026-08-31T17:46:43.483Z",
+    "0.8.4": "2026-09-07T23:28:24.066Z",
+    "0.8.5": "2026-09-08T14:20:33.208Z",
+    "0.8.6": "2026-09-09T17:43:58.962Z",
+    "0.8.7": "2026-09-11T01:17:48.642Z",
+    "0.9.0": "2026-09-11T01:43:29.314Z",
+    "0.10.0": "2026-09-11T02:37:50.220Z",
+    "0.11.0": "2026-09-11T03:06:14.072Z",
+    "0.12.0": "2026-09-11T03:24:45.671Z",
+    "0.12.1": "2026-09-11T04:19:03.731Z",
+    "0.13.0": "2026-09-11T04:30:29.098Z",
+    "0.13.1": "2026-09-11T04:48:41.531Z",
+    "0.13.2": "2026-09-11T05:08:15.488Z",
+    "0.13.3": "2026-09-11T05:27:40.547Z",
+    "0.13.4": "2026-09-11T05:58:24.477Z",
+    "0.13.5": "2026-09-11T07:13:58.188Z",
+    "0.14.0": "2026-09-13T06:34:36.901Z",
+    "0.14.1": "2026-09-13T22:34:59.759Z",
+    "0.14.2": "2026-09-13T22:53:51.408Z",
+    "0.14.3": "2026-09-21T00:28:03.293Z",
+    "0.14.4": "2026-10-14T18:27:34.578Z",
+    "0.14.5": "2026-10-14T18:35:04.827Z",
+    "0.15.0": "2026-10-14T18:41:25.928Z",
+    "0.15.1": "2026-10-14T22:36:58.425Z",
+    "0.15.2": "2026-10-20T17:19:09.950Z",
+    "0.16.0": "2026-11-02T05:25:09.871Z",
+    "0.16.1": "2026-11-05T20:45:11.485Z",
+    "0.16.2": "2026-11-06T22:31:21.094Z",
+    "0.16.3": "2026-11-06T22:40:18.606Z",
+    "0.16.4": "2026-11-06T22:55:22.622Z",
+    "0.16.5": "2026-11-07T04:49:49.299Z",
+    "0.16.6": "2026-11-11T05:58:07.296Z",
+    "0.16.7": "2026-11-19T00:19:22.315Z",
+    "0.16.8": "2026-11-26T07:39:32.025Z",
+    "0.17.0": "2026-11-26T07:43:45.977Z",
+    "0.17.1": "2026-11-26T07:46:12.450Z",
+    "0.17.2": "2026-11-28T07:53:11.582Z",
+    "0.17.3": "2026-12-03T19:55:42.541Z",
+    "0.17.4": "2026-12-03T20:00:33.546Z",
+    "0.17.5": "2026-12-07T09:33:18.935Z",
+    "0.18.0": "2026-12-07T09:35:53.413Z",
+    "0.18.1": "2026-12-08T21:28:37.442Z",
+    "0.18.2": "2026-12-11T21:12:32.414Z",
+    "0.18.3": "2026-12-11T21:23:30.412Z",
+    "0.18.4": "2026-12-17T06:44:28.723Z",
+    "0.19.0": "2026-12-17T06:54:18.639Z"
+  },
+  "versions": {
+    "0.16.0": {
+      "npm_published_utc": "2026-11-02T05:25:09.871Z",
+      "git_head": "11984b0e78e74f655ed493dc382b33897180cf9d",
+      "tarball_bytes": 405751,
+      "tarball_sha256": "72564c80fcfe6e15c459900ec796a7dc9ed7887f2c915076e3bd050e62ed27ea",
+      "tarball_sha512_sri": "sha512-LvEbfF8fEjDKPoD+9ELThgaBPAThiq/pEBUfUXmlAZ1oxRiduP+dJ3NQvsaiFbWSoNqfKFoan49i3x9HYvD27g==",
+      "npm_integrity_verified": true,
+      "main_chunk": "chunk-K6DREQAS.js",
+      "main_chunk_sha256": "8b429f3fbbbba7471249d70f8ff8637c1b0c1f3766a4ae0412ffeaf26c82ccac",
+      "main_chunk_lines": 35905,
+      "bundled_sdk": [
+        "@modelcontextprotocol+client@2.0.0",
+        "@modelcontextprotocol+core@2.0.0"
+      ],
+      "bundle_sections": 102,
+      "path_functions": {
+        "handleOAuthUnauthorized": [
+          {
+            "line": 27756,
+            "lines": 10,
+            "bytes": 360,
+            "sha256": "7f5f5e79eac0b0d6bd47985ffb196973d3459f33574f7bab9bf225500fbe4cd5",
+            "sha256_generated_names_normalized": "7f5f5e79eac0b0d6bd47985ffb196973d3459f33574f7bab9bf225500fbe4cd5"
+          }
+        ],
+        "auth": [
+          {
+            "line": 27938,
+            "lines": 17,
+            "bytes": 661,
+            "sha256": "00fbbcffeecb2bb9d1bf0f746b151e0e3187f9403cfb46173e00ae2a5c92584b",
+            "sha256_generated_names_normalized": "26ded3fbe0b813e9684c245e7a25746d7b1805922852e265e2ffddea39848d7c"
+          }
+        ],
+        "authInternal": [
+          {
+            "line": 27961,
+            "lines": 158,
+            "bytes": 7318,
+            "sha256": "146d6e54d70eb7aa6456ed6ed1b56e7703334f73fd9d97a008c1dae345550973",
+            "sha256_generated_names_normalized": "7537913b71a1ebdc1de70f08bc641a431cb9a26a10da3656241027b343c4a31f"
+          }
+        ],
+        "extractWWWAuthenticateParams": [
+          {
+            "line": 28138,
+            "lines": 21,
+            "bytes": 811,
+            "sha256": "fedd26e0efe73da21c4e09e8380e247c83c7050ea926eecc1494a6bed2d608f0",
+            "sha256_generated_names_normalized": "7d7becfa560caf27d0da660242e1f2a43f3c8d91278b4c164d873fecfbb6586d"
+          }
+        ],
+        "extractFieldFromWwwAuth": [
+          {
+            "line": 28159,
+            "lines": 11,
+            "bytes": 391,
+            "sha256": "9fe2228f45b88e8b284d3510f4bc51bc301bfc2075f5d67d0ad7642499f30562",
+            "sha256_generated_names_normalized": "9fe2228f45b88e8b284d3510f4bc51bc301bfc2075f5d67d0ad7642499f30562"
+          }
+        ],
+        "discoverOAuthProtectedResourceMetadata": [
+          {
+            "line": 28170,
+            "lines": 17,
+            "bytes": 749,
+            "sha256": "22ea5cb9a2b224fa255bf51a31c90b74e652ab0bd0181400d2c3c433989b2217",
+            "sha256_generated_names_normalized": "22ea5cb9a2b224fa255bf51a31c90b74e652ab0bd0181400d2c3c433989b2217"
+          }
+        ],
+        "fetchWithCorsRetry": [
+          {
+            "line": 28187,
+            "lines": 14,
+            "bytes": 410,
+            "sha256": "d7ea0055dd69e5f84fdf064fb8129a103340c15ae58a78a9bf8bb0fe8dca61dc",
+            "sha256_generated_names_normalized": "e8074b4eb893f78e3252f8f36988ba1ace7e352f077dcc16721fdb1d90880a48"
+          }
+        ],
+        "tryMetadataDiscovery": [
+          {
+            "line": 28205,
+            "lines": 3,
+            "bytes": 175,
+            "sha256": "783c4e9d7460db04b15fd92ed67e0fa0cf3b2047bb9fe5b30ac2e4904eada2ae",
+            "sha256_generated_names_normalized": "783c4e9d7460db04b15fd92ed67e0fa0cf3b2047bb9fe5b30ac2e4904eada2ae"
+          }
+        ],
+        "discoverMetadataWithFallback": [
+          {
+            "line": 28213,
+            "lines": 14,
+            "bytes": 756,
+            "sha256": "92594741395b2d61c8788f60d16fccdfebb34ebe918a9ee81b58ec2ecea7cefd",
+            "sha256_generated_names_normalized": "92594741395b2d61c8788f60d16fccdfebb34ebe918a9ee81b58ec2ecea7cefd"
+          }
+        ],
+        "selectResourceURL": [
+          {
+            "line": 28128,
+            "lines": 10,
+            "bytes": 590,
+            "sha256": "f4edc823b0fef5aaa4e08645922d9598110d0cdd501362dfe88caae84aeb123b",
+            "sha256_generated_names_normalized": "f4edc823b0fef5aaa4e08645922d9598110d0cdd501362dfe88caae84aeb123b"
+          }
+        ],
+        "discoverOAuthServerInfo": [
+          {
+            "line": 28279,
+            "lines": 20,
+            "bytes": 905,
+            "sha256": "611302dbd418035caace8e0999d6c524d2b54a1cc741669e11aac67e959bcacf",
+            "sha256_generated_names_normalized": "d7232d857260e9dc62d89aac726d921763c3d504ae4f557a049528753f75b268"
+          }
+        ],
+        "parseWWWAuthenticateHeader": [
+          {
+            "line": 31912,
+            "lines": 33,
+            "bytes": 876,
+            "sha256": "fecbfbac97cf526ddf445ea3ab64ac82f41189d91c2866d59c7f9dc4a46fd1f0",
+            "sha256_generated_names_normalized": "fecbfbac97cf526ddf445ea3ab64ac82f41189d91c2866d59c7f9dc4a46fd1f0"
+          }
+        ],
+        "connectToRemoteServer": [
+          {
+            "line": 33212,
+            "lines": 211,
+            "bytes": 8944,
+            "sha256": "f49e5b85436e628e5ccbe6dbe9fa0903c82a77b2fb6a481b0063161c6f450cd1",
+            "sha256_generated_names_normalized": "dc8b49b06ef2abf255a69b44793ad9b5a08b4a9883570e60ca82106cbb31c399"
+          }
+        ]
+      },
+      "path_function_sections": {
+        "handleOAuthUnauthorized": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.0.0/node_modules/@modelcontextprotocol/client/dist/index.mjs"
+        ],
+        "auth": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.0.0/node_modules/@modelcontextprotocol/client/dist/index.mjs"
+        ],
+        "authInternal": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.0.0/node_modules/@modelcontextprotocol/client/dist/index.mjs"
+        ],
+        "extractWWWAuthenticateParams": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.0.0/node_modules/@modelcontextprotocol/client/dist/index.mjs"
+        ],
+        "extractFieldFromWwwAuth": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.0.0/node_modules/@modelcontextprotocol/client/dist/index.mjs"
+        ],
+        "discoverOAuthProtectedResourceMetadata": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.0.0/node_modules/@modelcontextprotocol/client/dist/index.mjs"
+        ],
+        "fetchWithCorsRetry": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.0.0/node_modules/@modelcontextprotocol/client/dist/index.mjs"
+        ],
+        "tryMetadataDiscovery": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.0.0/node_modules/@modelcontextprotocol/client/dist/index.mjs"
+        ],
+        "discoverMetadataWithFallback": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.0.0/node_modules/@modelcontextprotocol/client/dist/index.mjs"
+        ],
+        "selectResourceURL": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.0.0/node_modules/@modelcontextprotocol/client/dist/index.mjs"
+        ],
+        "discoverOAuthServerInfo": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.0.0/node_modules/@modelcontextprotocol/client/dist/index.mjs"
+        ],
+        "parseWWWAuthenticateHeader": [
+          "src/lib/protected-resource-metadata.ts"
+        ],
+        "connectToRemoteServer": [
+          "src/lib/utils.ts"
+        ]
+      }
+    },
+    "0.16.1": {
+      "npm_published_utc": "2026-11-05T20:45:11.485Z",
+      "git_head": "5e407e516af22fb78263dbd556368a243179a3f0",
+      "tarball_bytes": 443115,
+      "tarball_sha256": "e70863727f02fd69e9b0149400e4e10c51c4c148c39c95a216b1f238f93ee051",
+      "tarball_sha512_sri": "sha512-a09YnLKkGafc3nq619LulpWDgii0CODfr9l5liTcX3kEQkrv+LAzA3EJlGHM9a2SjcSe8JsGJQtmufdLfG42Ig==",
+      "npm_integrity_verified": true,
+      "main_chunk": "chunk-J7ASXSVV.js",
+      "main_chunk_sha256": "de08896078744da06afe51fd10c5a846b7a974222b4a818263564823b7582c1c",
+      "main_chunk_lines": 41108,
+      "bundled_sdk": [
+        "@modelcontextprotocol+client@2.0.0",
+        "@modelcontextprotocol+core@2.0.0"
+      ],
+      "bundle_sections": 118,
+      "path_functions": {
+        "handleOAuthUnauthorized": [
+          {
+            "line": 32959,
+            "lines": 10,
+            "bytes": 360,
+            "sha256": "7f5f5e79eac0b0d6bd47985ffb196973d3459f33574f7bab9bf225500fbe4cd5",
+            "sha256_generated_names_normalized": "7f5f5e79eac0b0d6bd47985ffb196973d3459f33574f7bab9bf225500fbe4cd5"
+          }
+        ],
+        "auth": [
+          {
+            "line": 33141,
+            "lines": 17,
+            "bytes": 661,
+            "sha256": "4a18f2f934ab46f1489467ab202968f1a85e8961f9313291c2684e1f558d198f",
+            "sha256_generated_names_normalized": "26ded3fbe0b813e9684c245e7a25746d7b1805922852e265e2ffddea39848d7c"
+          }
+        ],
+        "authInternal": [
+          {
+            "line": 33164,
+            "lines": 158,
+            "bytes": 7318,
+            "sha256": "bfe1d54d96434c2c775caeef156480370bad0fbe32386baec2a1557414697969",
+            "sha256_generated_names_normalized": "7537913b71a1ebdc1de70f08bc641a431cb9a26a10da3656241027b343c4a31f"
+          }
+        ],
+        "extractWWWAuthenticateParams": [
+          {
+            "line": 33341,
+            "lines": 21,
+            "bytes": 811,
+            "sha256": "2934f7a6eba1a3b40f19bc47aaef7899f804b08f24f3d5bc07fb87b7530c9211",
+            "sha256_generated_names_normalized": "7d7becfa560caf27d0da660242e1f2a43f3c8d91278b4c164d873fecfbb6586d"
+          }
+        ],
+        "extractFieldFromWwwAuth": [
+          {
+            "line": 33362,
+            "lines": 11,
+            "bytes": 391,
+            "sha256": "9fe2228f45b88e8b284d3510f4bc51bc301bfc2075f5d67d0ad7642499f30562",
+            "sha256_generated_names_normalized": "9fe2228f45b88e8b284d3510f4bc51bc301bfc2075f5d67d0ad7642499f30562"
+          }
+        ],
+        "discoverOAuthProtectedResourceMetadata": [
+          {
+            "line": 33373,
+            "lines": 17,
+            "bytes": 749,
+            "sha256": "22ea5cb9a2b224fa255bf51a31c90b74e652ab0bd0181400d2c3c433989b2217",
+            "sha256_generated_names_normalized": "22ea5cb9a2b224fa255bf51a31c90b74e652ab0bd0181400d2c3c433989b2217"
+          }
+        ],
+        "fetchWithCorsRetry": [
+          {
+            "line": 33390,
+            "lines": 14,
+            "bytes": 410,
+            "sha256": "be4d4f3a330ac3eb45b9c22889b0e49790c29fd2edd3bba7e4a840965042004e",
+            "sha256_generated_names_normalized": "e8074b4eb893f78e3252f8f36988ba1ace7e352f077dcc16721fdb1d90880a48"
+          }
+        ],
+        "tryMetadataDiscovery": [
+          {
+            "line": 33408,
+            "lines": 3,
+            "bytes": 175,
+            "sha256": "783c4e9d7460db04b15fd92ed67e0fa0cf3b2047bb9fe5b30ac2e4904eada2ae",
+            "sha256_generated_names_normalized": "783c4e9d7460db04b15fd92ed67e0fa0cf3b2047bb9fe5b30ac2e4904eada2ae"
+          }
+        ],
+        "discoverMetadataWithFallback": [
+          {
+            "line": 33416,
+            "lines": 14,
+            "bytes": 756,
+            "sha256": "92594741395b2d61c8788f60d16fccdfebb34ebe918a9ee81b58ec2ecea7cefd",
+            "sha256_generated_names_normalized": "92594741395b2d61c8788f60d16fccdfebb34ebe918a9ee81b58ec2ecea7cefd"
+          }
+        ],
+        "selectResourceURL": [
+          {
+            "line": 33331,
+            "lines": 10,
+            "bytes": 590,
+            "sha256": "f4edc823b0fef5aaa4e08645922d9598110d0cdd501362dfe88caae84aeb123b",
+            "sha256_generated_names_normalized": "f4edc823b0fef5aaa4e08645922d9598110d0cdd501362dfe88caae84aeb123b"
+          }
+        ],
+        "discoverOAuthServerInfo": [
+          {
+            "line": 33482,
+            "lines": 20,
+            "bytes": 905,
+            "sha256": "f427458147e11042edc45d1c54be7fb19029033d1892f0e8a36592c9fffe408c",
+            "sha256_generated_names_normalized": "d7232d857260e9dc62d89aac726d921763c3d504ae4f557a049528753f75b268"
+          }
+        ],
+        "parseWWWAuthenticateHeader": [
+          {
+            "line": 37115,
+            "lines": 33,
+            "bytes": 876,
+            "sha256": "fecbfbac97cf526ddf445ea3ab64ac82f41189d91c2866d59c7f9dc4a46fd1f0",
+            "sha256_generated_names_normalized": "fecbfbac97cf526ddf445ea3ab64ac82f41189d91c2866d59c7f9dc4a46fd1f0"
+          }
+        ],
+        "connectToRemoteServer": [
+          {
+            "line": 38415,
+            "lines": 211,
+            "bytes": 8944,
+            "sha256": "3094b6089c4594527a4bd799d5144c643e48f8027f8a455f12d415581f1d458e",
+            "sha256_generated_names_normalized": "dc8b49b06ef2abf255a69b44793ad9b5a08b4a9883570e60ca82106cbb31c399"
+          }
+        ]
+      },
+      "path_function_sections": {
+        "handleOAuthUnauthorized": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.0.0/node_modules/@modelcontextprotocol/client/dist/index.mjs"
+        ],
+        "auth": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.0.0/node_modules/@modelcontextprotocol/client/dist/index.mjs"
+        ],
+        "authInternal": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.0.0/node_modules/@modelcontextprotocol/client/dist/index.mjs"
+        ],
+        "extractWWWAuthenticateParams": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.0.0/node_modules/@modelcontextprotocol/client/dist/index.mjs"
+        ],
+        "extractFieldFromWwwAuth": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.0.0/node_modules/@modelcontextprotocol/client/dist/index.mjs"
+        ],
+        "discoverOAuthProtectedResourceMetadata": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.0.0/node_modules/@modelcontextprotocol/client/dist/index.mjs"
+        ],
+        "fetchWithCorsRetry": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.0.0/node_modules/@modelcontextprotocol/client/dist/index.mjs"
+        ],
+        "tryMetadataDiscovery": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.0.0/node_modules/@modelcontextprotocol/client/dist/index.mjs"
+        ],
+        "discoverMetadataWithFallback": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.0.0/node_modules/@modelcontextprotocol/client/dist/index.mjs"
+        ],
+        "selectResourceURL": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.0.0/node_modules/@modelcontextprotocol/client/dist/index.mjs"
+        ],
+        "discoverOAuthServerInfo": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.0.0/node_modules/@modelcontextprotocol/client/dist/index.mjs"
+        ],
+        "parseWWWAuthenticateHeader": [
+          "src/lib/protected-resource-metadata.ts"
+        ],
+        "connectToRemoteServer": [
+          "src/lib/utils.ts"
+        ]
+      }
+    },
+    "0.16.2": {
+      "npm_published_utc": "2026-11-06T22:31:21.094Z",
+      "git_head": "3b5f639603b72de4d3e1f0b63343eb9b7c0b136d",
+      "tarball_bytes": 443221,
+      "tarball_sha256": "26f0ded3033295658d3f769940f45e0bc3cf3979dfc6ef94458550d3f83e4782",
+      "tarball_sha512_sri": "sha512-xkJjxfEcdg5JVnwScr4m8GGKTaQNrfZZ2B3CvRBpf99gG8GxaVbQMFgnZOSvfG3nxW5yBEhPj8xsuIqPOx1PBg==",
+      "npm_integrity_verified": true,
+      "main_chunk": "chunk-35O4GRTB.js",
+      "main_chunk_sha256": "d9d8146b26487ee2cdb9088d7fe16904d353f3f230a8285ddd7f3148a083575d",
+      "main_chunk_lines": 41117,
+      "bundled_sdk": [
+        "@modelcontextprotocol+client@2.0.0",
+        "@modelcontextprotocol+core@2.0.0"
+      ],
+      "bundle_sections": 118,
+      "path_functions": {
+        "handleOAuthUnauthorized": [
+          {
+            "line": 32959,
+            "lines": 10,
+            "bytes": 360,
+            "sha256": "7f5f5e79eac0b0d6bd47985ffb196973d3459f33574f7bab9bf225500fbe4cd5",
+            "sha256_generated_names_normalized": "7f5f5e79eac0b0d6bd47985ffb196973d3459f33574f7bab9bf225500fbe4cd5"
+          }
+        ],
+        "auth": [
+          {
+            "line": 33141,
+            "lines": 17,
+            "bytes": 661,
+            "sha256": "4a18f2f934ab46f1489467ab202968f1a85e8961f9313291c2684e1f558d198f",
+            "sha256_generated_names_normalized": "26ded3fbe0b813e9684c245e7a25746d7b1805922852e265e2ffddea39848d7c"
+          }
+        ],
+        "authInternal": [
+          {
+            "line": 33164,
+            "lines": 158,
+            "bytes": 7318,
+            "sha256": "bfe1d54d96434c2c775caeef156480370bad0fbe32386baec2a1557414697969",
+            "sha256_generated_names_normalized": "7537913b71a1ebdc1de70f08bc641a431cb9a26a10da3656241027b343c4a31f"
+          }
+        ],
+        "extractWWWAuthenticateParams": [
+          {
+            "line": 33341,
+            "lines": 21,
+            "bytes": 811,
+            "sha256": "2934f7a6eba1a3b40f19bc47aaef7899f804b08f24f3d5bc07fb87b7530c9211",
+            "sha256_generated_names_normalized": "7d7becfa560caf27d0da660242e1f2a43f3c8d91278b4c164d873fecfbb6586d"
+          }
+        ],
+        "extractFieldFromWwwAuth": [
+          {
+            "line": 33362,
+            "lines": 11,
+            "bytes": 391,
+            "sha256": "9fe2228f45b88e8b284d3510f4bc51bc301bfc2075f5d67d0ad7642499f30562",
+            "sha256_generated_names_normalized": "9fe2228f45b88e8b284d3510f4bc51bc301bfc2075f5d67d0ad7642499f30562"
+          }
+        ],
+        "discoverOAuthProtectedResourceMetadata": [
+          {
+            "line": 33373,
+            "lines": 17,
+            "bytes": 749,
+            "sha256": "22ea5cb9a2b224fa255bf51a31c90b74e652ab0bd0181400d2c3c433989b2217",
+            "sha256_generated_names_normalized": "22ea5cb9a2b224fa255bf51a31c90b74e652ab0bd0181400d2c3c433989b2217"
+          }
+        ],
+        "fetchWithCorsRetry": [
+          {
+            "line": 33390,
+            "lines": 14,
+            "bytes": 410,
+            "sha256": "be4d4f3a330ac3eb45b9c22889b0e49790c29fd2edd3bba7e4a840965042004e",
+            "sha256_generated_names_normalized": "e8074b4eb893f78e3252f8f36988ba1ace7e352f077dcc16721fdb1d90880a48"
+          }
+        ],
+        "tryMetadataDiscovery": [
+          {
+            "line": 33408,
+            "lines": 3,
+            "bytes": 175,
+            "sha256": "783c4e9d7460db04b15fd92ed67e0fa0cf3b2047bb9fe5b30ac2e4904eada2ae",
+            "sha256_generated_names_normalized": "783c4e9d7460db04b15fd92ed67e0fa0cf3b2047bb9fe5b30ac2e4904eada2ae"
+          }
+        ],
+        "discoverMetadataWithFallback": [
+          {
+            "line": 33416,
+            "lines": 14,
+            "bytes": 756,
+            "sha256": "92594741395b2d61c8788f60d16fccdfebb34ebe918a9ee81b58ec2ecea7cefd",
+            "sha256_generated_names_normalized": "92594741395b2d61c8788f60d16fccdfebb34ebe918a9ee81b58ec2ecea7cefd"
+          }
+        ],
+        "selectResourceURL": [
+          {
+            "line": 33331,
+            "lines": 10,
+            "bytes": 590,
+            "sha256": "f4edc823b0fef5aaa4e08645922d9598110d0cdd501362dfe88caae84aeb123b",
+            "sha256_generated_names_normalized": "f4edc823b0fef5aaa4e08645922d9598110d0cdd501362dfe88caae84aeb123b"
+          }
+        ],
+        "discoverOAuthServerInfo": [
+          {
+            "line": 33482,
+            "lines": 20,
+            "bytes": 905,
+            "sha256": "f427458147e11042edc45d1c54be7fb19029033d1892f0e8a36592c9fffe408c",
+            "sha256_generated_names_normalized": "d7232d857260e9dc62d89aac726d921763c3d504ae4f557a049528753f75b268"
+          }
+        ],
+        "parseWWWAuthenticateHeader": [
+          {
+            "line": 37115,
+            "lines": 33,
+            "bytes": 876,
+            "sha256": "fecbfbac97cf526ddf445ea3ab64ac82f41189d91c2866d59c7f9dc4a46fd1f0",
+            "sha256_generated_names_normalized": "fecbfbac97cf526ddf445ea3ab64ac82f41189d91c2866d59c7f9dc4a46fd1f0"
+          }
+        ],
+        "connectToRemoteServer": [
+          {
+            "line": 38415,
+            "lines": 211,
+            "bytes": 8944,
+            "sha256": "3094b6089c4594527a4bd799d5144c643e48f8027f8a455f12d415581f1d458e",
+            "sha256_generated_names_normalized": "dc8b49b06ef2abf255a69b44793ad9b5a08b4a9883570e60ca82106cbb31c399"
+          }
+        ]
+      },
+      "path_function_sections": {
+        "handleOAuthUnauthorized": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.0.0/node_modules/@modelcontextprotocol/client/dist/index.mjs"
+        ],
+        "auth": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.0.0/node_modules/@modelcontextprotocol/client/dist/index.mjs"
+        ],
+        "authInternal": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.0.0/node_modules/@modelcontextprotocol/client/dist/index.mjs"
+        ],
+        "extractWWWAuthenticateParams": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.0.0/node_modules/@modelcontextprotocol/client/dist/index.mjs"
+        ],
+        "extractFieldFromWwwAuth": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.0.0/node_modules/@modelcontextprotocol/client/dist/index.mjs"
+        ],
+        "discoverOAuthProtectedResourceMetadata": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.0.0/node_modules/@modelcontextprotocol/client/dist/index.mjs"
+        ],
+        "fetchWithCorsRetry": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.0.0/node_modules/@modelcontextprotocol/client/dist/index.mjs"
+        ],
+        "tryMetadataDiscovery": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.0.0/node_modules/@modelcontextprotocol/client/dist/index.mjs"
+        ],
+        "discoverMetadataWithFallback": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.0.0/node_modules/@modelcontextprotocol/client/dist/index.mjs"
+        ],
+        "selectResourceURL": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.0.0/node_modules/@modelcontextprotocol/client/dist/index.mjs"
+        ],
+        "discoverOAuthServerInfo": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.0.0/node_modules/@modelcontextprotocol/client/dist/index.mjs"
+        ],
+        "parseWWWAuthenticateHeader": [
+          "src/lib/protected-resource-metadata.ts"
+        ],
+        "connectToRemoteServer": [
+          "src/lib/utils.ts"
+        ]
+      }
+    },
+    "0.16.3": {
+      "npm_published_utc": "2026-11-06T22:40:18.606Z",
+      "git_head": "c000b39f86b5f0a4e64b4f1eaee4fd6c37557946",
+      "tarball_bytes": 443344,
+      "tarball_sha256": "3aa2cd2271b4d06a58b43cc0c16d843d999ffe8bc3ec38f4ec81a3fae87eb134",
+      "tarball_sha512_sri": "sha512-tI77rAor67nYU++kT9+d3p67ndMuWNiep8Gc3rvRsM5WU7Ie0jiXWC4vHX9kuJXB7NaJOd+tdUSUeH+eK2lyQg==",
+      "npm_integrity_verified": true,
+      "main_chunk": "chunk-VBHEG6AN.js",
+      "main_chunk_sha256": "9694ce58c4fe3cb7c825f6e56ce0bbe9120351d10339e1459a8081dec076ef63",
+      "main_chunk_lines": 41121,
+      "bundled_sdk": [
+        "@modelcontextprotocol+client@2.0.0",
+        "@modelcontextprotocol+core@2.0.0"
+      ],
+      "bundle_sections": 118,
+      "path_functions": {
+        "handleOAuthUnauthorized": [
+          {
+            "line": 32959,
+            "lines": 10,
+            "bytes": 360,
+            "sha256": "7f5f5e79eac0b0d6bd47985ffb196973d3459f33574f7bab9bf225500fbe4cd5",
+            "sha256_generated_names_normalized": "7f5f5e79eac0b0d6bd47985ffb196973d3459f33574f7bab9bf225500fbe4cd5"
+          }
+        ],
+        "auth": [
+          {
+            "line": 33141,
+            "lines": 17,
+            "bytes": 661,
+            "sha256": "4a18f2f934ab46f1489467ab202968f1a85e8961f9313291c2684e1f558d198f",
+            "sha256_generated_names_normalized": "26ded3fbe0b813e9684c245e7a25746d7b1805922852e265e2ffddea39848d7c"
+          }
+        ],
+        "authInternal": [
+          {
+            "line": 33164,
+            "lines": 158,
+            "bytes": 7318,
+            "sha256": "bfe1d54d96434c2c775caeef156480370bad0fbe32386baec2a1557414697969",
+            "sha256_generated_names_normalized": "7537913b71a1ebdc1de70f08bc641a431cb9a26a10da3656241027b343c4a31f"
+          }
+        ],
+        "extractWWWAuthenticateParams": [
+          {
+            "line": 33341,
+            "lines": 21,
+            "bytes": 811,
+            "sha256": "2934f7a6eba1a3b40f19bc47aaef7899f804b08f24f3d5bc07fb87b7530c9211",
+            "sha256_generated_names_normalized": "7d7becfa560caf27d0da660242e1f2a43f3c8d91278b4c164d873fecfbb6586d"
+          }
+        ],
+        "extractFieldFromWwwAuth": [
+          {
+            "line": 33362,
+            "lines": 11,
+            "bytes": 391,
+            "sha256": "9fe2228f45b88e8b284d3510f4bc51bc301bfc2075f5d67d0ad7642499f30562",
+            "sha256_generated_names_normalized": "9fe2228f45b88e8b284d3510f4bc51bc301bfc2075f5d67d0ad7642499f30562"
+          }
+        ],
+        "discoverOAuthProtectedResourceMetadata": [
+          {
+            "line": 33373,
+            "lines": 17,
+            "bytes": 749,
+            "sha256": "22ea5cb9a2b224fa255bf51a31c90b74e652ab0bd0181400d2c3c433989b2217",
+            "sha256_generated_names_normalized": "22ea5cb9a2b224fa255bf51a31c90b74e652ab0bd0181400d2c3c433989b2217"
+          }
+        ],
+        "fetchWithCorsRetry": [
+          {
+            "line": 33390,
+            "lines": 14,
+            "bytes": 410,
+            "sha256": "be4d4f3a330ac3eb45b9c22889b0e49790c29fd2edd3bba7e4a840965042004e",
+            "sha256_generated_names_normalized": "e8074b4eb893f78e3252f8f36988ba1ace7e352f077dcc16721fdb1d90880a48"
+          }
+        ],
+        "tryMetadataDiscovery": [
+          {
+            "line": 33408,
+            "lines": 3,
+            "bytes": 175,
+            "sha256": "783c4e9d7460db04b15fd92ed67e0fa0cf3b2047bb9fe5b30ac2e4904eada2ae",
+            "sha256_generated_names_normalized": "783c4e9d7460db04b15fd92ed67e0fa0cf3b2047bb9fe5b30ac2e4904eada2ae"
+          }
+        ],
+        "discoverMetadataWithFallback": [
+          {
+            "line": 33416,
+            "lines": 14,
+            "bytes": 756,
+            "sha256": "92594741395b2d61c8788f60d16fccdfebb34ebe918a9ee81b58ec2ecea7cefd",
+            "sha256_generated_names_normalized": "92594741395b2d61c8788f60d16fccdfebb34ebe918a9ee81b58ec2ecea7cefd"
+          }
+        ],
+        "selectResourceURL": [
+          {
+            "line": 33331,
+            "lines": 10,
+            "bytes": 590,
+            "sha256": "f4edc823b0fef5aaa4e08645922d9598110d0cdd501362dfe88caae84aeb123b",
+            "sha256_generated_names_normalized": "f4edc823b0fef5aaa4e08645922d9598110d0cdd501362dfe88caae84aeb123b"
+          }
+        ],
+        "discoverOAuthServerInfo": [
+          {
+            "line": 33482,
+            "lines": 20,
+            "bytes": 905,
+            "sha256": "f427458147e11042edc45d1c54be7fb19029033d1892f0e8a36592c9fffe408c",
+            "sha256_generated_names_normalized": "d7232d857260e9dc62d89aac726d921763c3d504ae4f557a049528753f75b268"
+          }
+        ],
+        "parseWWWAuthenticateHeader": [
+          {
+            "line": 37115,
+            "lines": 33,
+            "bytes": 876,
+            "sha256": "fecbfbac97cf526ddf445ea3ab64ac82f41189d91c2866d59c7f9dc4a46fd1f0",
+            "sha256_generated_names_normalized": "fecbfbac97cf526ddf445ea3ab64ac82f41189d91c2866d59c7f9dc4a46fd1f0"
+          }
+        ],
+        "connectToRemoteServer": [
+          {
+            "line": 38415,
+            "lines": 211,
+            "bytes": 8944,
+            "sha256": "3094b6089c4594527a4bd799d5144c643e48f8027f8a455f12d415581f1d458e",
+            "sha256_generated_names_normalized": "dc8b49b06ef2abf255a69b44793ad9b5a08b4a9883570e60ca82106cbb31c399"
+          }
+        ]
+      },
+      "path_function_sections": {
+        "handleOAuthUnauthorized": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.0.0/node_modules/@modelcontextprotocol/client/dist/index.mjs"
+        ],
+        "auth": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.0.0/node_modules/@modelcontextprotocol/client/dist/index.mjs"
+        ],
+        "authInternal": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.0.0/node_modules/@modelcontextprotocol/client/dist/index.mjs"
+        ],
+        "extractWWWAuthenticateParams": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.0.0/node_modules/@modelcontextprotocol/client/dist/index.mjs"
+        ],
+        "extractFieldFromWwwAuth": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.0.0/node_modules/@modelcontextprotocol/client/dist/index.mjs"
+        ],
+        "discoverOAuthProtectedResourceMetadata": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.0.0/node_modules/@modelcontextprotocol/client/dist/index.mjs"
+        ],
+        "fetchWithCorsRetry": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.0.0/node_modules/@modelcontextprotocol/client/dist/index.mjs"
+        ],
+        "tryMetadataDiscovery": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.0.0/node_modules/@modelcontextprotocol/client/dist/index.mjs"
+        ],
+        "discoverMetadataWithFallback": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.0.0/node_modules/@modelcontextprotocol/client/dist/index.mjs"
+        ],
+        "selectResourceURL": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.0.0/node_modules/@modelcontextprotocol/client/dist/index.mjs"
+        ],
+        "discoverOAuthServerInfo": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.0.0/node_modules/@modelcontextprotocol/client/dist/index.mjs"
+        ],
+        "parseWWWAuthenticateHeader": [
+          "src/lib/protected-resource-metadata.ts"
+        ],
+        "connectToRemoteServer": [
+          "src/lib/utils.ts"
+        ]
+      }
+    },
+    "0.16.7": {
+      "npm_published_utc": "2026-11-19T00:19:22.315Z",
+      "git_head": "aa0c219b19e9f299fba599fe14df88b14d1e21a8",
+      "tarball_bytes": 462507,
+      "tarball_sha256": "5886c7cabf92199e4dfe9aa0f7cc5518d16e7907dc4b3bfcd7882874f9934582",
+      "tarball_sha512_sri": "sha512-mKYcD/mkD5yGlyc2fwU7zFkgGRxzEzBplPcLhoykgaqnQxW/IVC4ol6VHEqIhJkKDdmSNToI9MXiOXCsrsTjxA==",
+      "npm_integrity_verified": true,
+      "main_chunk": "chunk-M3H22C2S.js",
+      "main_chunk_sha256": "f199a4b8c42b23a6bdbf88274426464c70f11dde7edce6accd1ca8bf26bdceb4",
+      "main_chunk_lines": 42233,
+      "bundled_sdk": [
+        "@modelcontextprotocol+client@2.4.0",
+        "@modelcontextprotocol+core@2.4.0"
+      ],
+      "bundle_sections": 121,
+      "path_functions": {
+        "handleOAuthUnauthorized": [
+          {
+            "line": 33027,
+            "lines": 10,
+            "bytes": 360,
+            "sha256": "7f5f5e79eac0b0d6bd47985ffb196973d3459f33574f7bab9bf225500fbe4cd5",
+            "sha256_generated_names_normalized": "7f5f5e79eac0b0d6bd47985ffb196973d3459f33574f7bab9bf225500fbe4cd5"
+          }
+        ],
+        "auth": [
+          {
+            "line": 33213,
+            "lines": 19,
+            "bytes": 866,
+            "sha256": "baed7e0b225a44010e8c0986f8c9fd3ea64a4c6ba0cfbc32c31039d09212767a",
+            "sha256_generated_names_normalized": "903becdff1cd95563b5045162160b7c5b2d1fd658796cd5d828deceacc20cf32"
+          }
+        ],
+        "authInternal": [
+          {
+            "line": 33238,
+            "lines": 167,
+            "bytes": 7890,
+            "sha256": "a0201f974729b9a4f6987cfbdea185097233c0199b54b8bfc91cfb6fe177394c",
+            "sha256_generated_names_normalized": "bca397e5961a2c7d3b64a1e2fcfff3cdd3191c40204ee01062c4f0e591765dd1"
+          }
+        ],
+        "extractWWWAuthenticateParams": [
+          {
+            "line": 33425,
+            "lines": 21,
+            "bytes": 841,
+            "sha256": "b3273df28c59c763a52956e8e06c5093be88168faa9f24e86fc86c0524e904e8",
+            "sha256_generated_names_normalized": "32dc5b3a8312ce6b637a8e50bdefe21cdd1ae6b4335a4999c35e76708dce4650"
+          }
+        ],
+        "extractFieldFromWwwAuth": [
+          {
+            "line": 33446,
+            "lines": 11,
+            "bytes": 391,
+            "sha256": "9fe2228f45b88e8b284d3510f4bc51bc301bfc2075f5d67d0ad7642499f30562",
+            "sha256_generated_names_normalized": "9fe2228f45b88e8b284d3510f4bc51bc301bfc2075f5d67d0ad7642499f30562"
+          }
+        ],
+        "discoverOAuthProtectedResourceMetadata": [
+          {
+            "line": 33457,
+            "lines": 17,
+            "bytes": 749,
+            "sha256": "22ea5cb9a2b224fa255bf51a31c90b74e652ab0bd0181400d2c3c433989b2217",
+            "sha256_generated_names_normalized": "22ea5cb9a2b224fa255bf51a31c90b74e652ab0bd0181400d2c3c433989b2217"
+          }
+        ],
+        "fetchWithCorsRetry": [
+          {
+            "line": 33474,
+            "lines": 15,
+            "bytes": 471,
+            "sha256": "37da99bc3060d8075eb360de103711e6a6a53209683bb4585718ee84a9018b5c",
+            "sha256_generated_names_normalized": "1e8defe3cd718cdbbe505c3e2997f27c21ed83c9ad05ac6fe10005bd8e646fb5"
+          }
+        ],
+        "tryMetadataDiscovery": [
+          {
+            "line": 33493,
+            "lines": 3,
+            "bytes": 175,
+            "sha256": "783c4e9d7460db04b15fd92ed67e0fa0cf3b2047bb9fe5b30ac2e4904eada2ae",
+            "sha256_generated_names_normalized": "783c4e9d7460db04b15fd92ed67e0fa0cf3b2047bb9fe5b30ac2e4904eada2ae"
+          }
+        ],
+        "discoverMetadataWithFallback": [
+          {
+            "line": 33501,
+            "lines": 14,
+            "bytes": 756,
+            "sha256": "92594741395b2d61c8788f60d16fccdfebb34ebe918a9ee81b58ec2ecea7cefd",
+            "sha256_generated_names_normalized": "92594741395b2d61c8788f60d16fccdfebb34ebe918a9ee81b58ec2ecea7cefd"
+          }
+        ],
+        "selectResourceURL": [
+          {
+            "line": 33414,
+            "lines": 10,
+            "bytes": 590,
+            "sha256": "f4edc823b0fef5aaa4e08645922d9598110d0cdd501362dfe88caae84aeb123b",
+            "sha256_generated_names_normalized": "f4edc823b0fef5aaa4e08645922d9598110d0cdd501362dfe88caae84aeb123b"
+          }
+        ],
+        "discoverOAuthServerInfo": [
+          {
+            "line": 33567,
+            "lines": 20,
+            "bytes": 905,
+            "sha256": "f427458147e11042edc45d1c54be7fb19029033d1892f0e8a36592c9fffe408c",
+            "sha256_generated_names_normalized": "d7232d857260e9dc62d89aac726d921763c3d504ae4f557a049528753f75b268"
+          }
+        ],
+        "parseWWWAuthenticateHeader": [
+          {
+            "line": 37914,
+            "lines": 33,
+            "bytes": 876,
+            "sha256": "fecbfbac97cf526ddf445ea3ab64ac82f41189d91c2866d59c7f9dc4a46fd1f0",
+            "sha256_generated_names_normalized": "fecbfbac97cf526ddf445ea3ab64ac82f41189d91c2866d59c7f9dc4a46fd1f0"
+          }
+        ],
+        "connectToRemoteServer": [
+          {
+            "line": 39274,
+            "lines": 213,
+            "bytes": 9084,
+            "sha256": "3f5fabe9d33ee828c76a7cbec318a20f85362ea227b70dd993fc4976828e4256",
+            "sha256_generated_names_normalized": "babfaaaba7d95bfcacc184c776879b3029fa8178058a924170685bd470cad4e0"
+          }
+        ]
+      },
+      "path_function_sections": {
+        "handleOAuthUnauthorized": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "auth": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "authInternal": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "extractWWWAuthenticateParams": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "extractFieldFromWwwAuth": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "discoverOAuthProtectedResourceMetadata": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "fetchWithCorsRetry": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "tryMetadataDiscovery": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "discoverMetadataWithFallback": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "selectResourceURL": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "discoverOAuthServerInfo": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "parseWWWAuthenticateHeader": [
+          "src/lib/protected-resource-metadata.ts"
+        ],
+        "connectToRemoteServer": [
+          "src/lib/utils.ts"
+        ]
+      }
+    },
+    "0.16.8": {
+      "npm_published_utc": "2026-11-26T07:39:32.025Z",
+      "git_head": "eb25ec4fb26cba0b506de3b113b07130c171f161",
+      "tarball_bytes": 462965,
+      "tarball_sha256": "614cf58d670b3e98a8712f88e1ceacbc0c0e570f6f63241e1f5a265f4e389d0a",
+      "tarball_sha512_sri": "sha512-16gtyqHUq13E+sRS/fMdKS+geLx7ACAZ/qd7cB3skTAnhpkrWzQEmXT33cqthbYYDqD60DQhIzmpYEKDwdxw1w==",
+      "npm_integrity_verified": true,
+      "main_chunk": "chunk-FOSBKDEP.js",
+      "main_chunk_sha256": "6b52ba63d5506f23dae7c6d19745e817c7df3e55b0c8547f10911aa8fd68a4c2",
+      "main_chunk_lines": 42244,
+      "bundled_sdk": [
+        "@modelcontextprotocol+client@2.4.0",
+        "@modelcontextprotocol+core@2.4.0"
+      ],
+      "bundle_sections": 121,
+      "path_functions": {
+        "handleOAuthUnauthorized": [
+          {
+            "line": 33027,
+            "lines": 10,
+            "bytes": 360,
+            "sha256": "7f5f5e79eac0b0d6bd47985ffb196973d3459f33574f7bab9bf225500fbe4cd5",
+            "sha256_generated_names_normalized": "7f5f5e79eac0b0d6bd47985ffb196973d3459f33574f7bab9bf225500fbe4cd5"
+          }
+        ],
+        "auth": [
+          {
+            "line": 33213,
+            "lines": 19,
+            "bytes": 866,
+            "sha256": "baed7e0b225a44010e8c0986f8c9fd3ea64a4c6ba0cfbc32c31039d09212767a",
+            "sha256_generated_names_normalized": "903becdff1cd95563b5045162160b7c5b2d1fd658796cd5d828deceacc20cf32"
+          }
+        ],
+        "authInternal": [
+          {
+            "line": 33238,
+            "lines": 167,
+            "bytes": 7890,
+            "sha256": "a0201f974729b9a4f6987cfbdea185097233c0199b54b8bfc91cfb6fe177394c",
+            "sha256_generated_names_normalized": "bca397e5961a2c7d3b64a1e2fcfff3cdd3191c40204ee01062c4f0e591765dd1"
+          }
+        ],
+        "extractWWWAuthenticateParams": [
+          {
+            "line": 33425,
+            "lines": 21,
+            "bytes": 841,
+            "sha256": "b3273df28c59c763a52956e8e06c5093be88168faa9f24e86fc86c0524e904e8",
+            "sha256_generated_names_normalized": "32dc5b3a8312ce6b637a8e50bdefe21cdd1ae6b4335a4999c35e76708dce4650"
+          }
+        ],
+        "extractFieldFromWwwAuth": [
+          {
+            "line": 33446,
+            "lines": 11,
+            "bytes": 391,
+            "sha256": "9fe2228f45b88e8b284d3510f4bc51bc301bfc2075f5d67d0ad7642499f30562",
+            "sha256_generated_names_normalized": "9fe2228f45b88e8b284d3510f4bc51bc301bfc2075f5d67d0ad7642499f30562"
+          }
+        ],
+        "discoverOAuthProtectedResourceMetadata": [
+          {
+            "line": 33457,
+            "lines": 17,
+            "bytes": 749,
+            "sha256": "22ea5cb9a2b224fa255bf51a31c90b74e652ab0bd0181400d2c3c433989b2217",
+            "sha256_generated_names_normalized": "22ea5cb9a2b224fa255bf51a31c90b74e652ab0bd0181400d2c3c433989b2217"
+          }
+        ],
+        "fetchWithCorsRetry": [
+          {
+            "line": 33474,
+            "lines": 15,
+            "bytes": 471,
+            "sha256": "37da99bc3060d8075eb360de103711e6a6a53209683bb4585718ee84a9018b5c",
+            "sha256_generated_names_normalized": "1e8defe3cd718cdbbe505c3e2997f27c21ed83c9ad05ac6fe10005bd8e646fb5"
+          }
+        ],
+        "tryMetadataDiscovery": [
+          {
+            "line": 33493,
+            "lines": 3,
+            "bytes": 175,
+            "sha256": "783c4e9d7460db04b15fd92ed67e0fa0cf3b2047bb9fe5b30ac2e4904eada2ae",
+            "sha256_generated_names_normalized": "783c4e9d7460db04b15fd92ed67e0fa0cf3b2047bb9fe5b30ac2e4904eada2ae"
+          }
+        ],
+        "discoverMetadataWithFallback": [
+          {
+            "line": 33501,
+            "lines": 14,
+            "bytes": 756,
+            "sha256": "92594741395b2d61c8788f60d16fccdfebb34ebe918a9ee81b58ec2ecea7cefd",
+            "sha256_generated_names_normalized": "92594741395b2d61c8788f60d16fccdfebb34ebe918a9ee81b58ec2ecea7cefd"
+          }
+        ],
+        "selectResourceURL": [
+          {
+            "line": 33414,
+            "lines": 10,
+            "bytes": 590,
+            "sha256": "f4edc823b0fef5aaa4e08645922d9598110d0cdd501362dfe88caae84aeb123b",
+            "sha256_generated_names_normalized": "f4edc823b0fef5aaa4e08645922d9598110d0cdd501362dfe88caae84aeb123b"
+          }
+        ],
+        "discoverOAuthServerInfo": [
+          {
+            "line": 33567,
+            "lines": 20,
+            "bytes": 905,
+            "sha256": "f427458147e11042edc45d1c54be7fb19029033d1892f0e8a36592c9fffe408c",
+            "sha256_generated_names_normalized": "d7232d857260e9dc62d89aac726d921763c3d504ae4f557a049528753f75b268"
+          }
+        ],
+        "parseWWWAuthenticateHeader": [
+          {
+            "line": 37914,
+            "lines": 33,
+            "bytes": 876,
+            "sha256": "fecbfbac97cf526ddf445ea3ab64ac82f41189d91c2866d59c7f9dc4a46fd1f0",
+            "sha256_generated_names_normalized": "fecbfbac97cf526ddf445ea3ab64ac82f41189d91c2866d59c7f9dc4a46fd1f0"
+          }
+        ],
+        "connectToRemoteServer": [
+          {
+            "line": 39274,
+            "lines": 213,
+            "bytes": 9084,
+            "sha256": "3f5fabe9d33ee828c76a7cbec318a20f85362ea227b70dd993fc4976828e4256",
+            "sha256_generated_names_normalized": "babfaaaba7d95bfcacc184c776879b3029fa8178058a924170685bd470cad4e0"
+          }
+        ]
+      },
+      "path_function_sections": {
+        "handleOAuthUnauthorized": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "auth": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "authInternal": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "extractWWWAuthenticateParams": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "extractFieldFromWwwAuth": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "discoverOAuthProtectedResourceMetadata": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "fetchWithCorsRetry": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "tryMetadataDiscovery": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "discoverMetadataWithFallback": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "selectResourceURL": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "discoverOAuthServerInfo": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "parseWWWAuthenticateHeader": [
+          "src/lib/protected-resource-metadata.ts"
+        ],
+        "connectToRemoteServer": [
+          "src/lib/utils.ts"
+        ]
+      }
+    },
+    "0.17.0": {
+      "npm_published_utc": "2026-11-26T07:43:45.977Z",
+      "git_head": "6c93e591e6ffade9c3b696c3d36b37d86e4f53bd",
+      "tarball_bytes": 466820,
+      "tarball_sha256": "cf6661e9e1f7f6345e144f02ee634c3517493446f0e4af4168df62743c726fa2",
+      "tarball_sha512_sri": "sha512-nEVAHKTKCkLJc8bayk1Uiv2/CDFKKR/rqNY1JwCf9hcg9PtjtalwAok9PKPXFeLFv40g94OIzlcQYPqjjsdkXw==",
+      "npm_integrity_verified": true,
+      "main_chunk": "chunk-P524WDPM.js",
+      "main_chunk_sha256": "fafe573bf7980b25dd1377a1546dd551219edd8f2d37c1c92ae8363291f59f54",
+      "main_chunk_lines": 42425,
+      "bundled_sdk": [
+        "@modelcontextprotocol+client@2.4.0",
+        "@modelcontextprotocol+core@2.4.0"
+      ],
+      "bundle_sections": 121,
+      "path_functions": {
+        "handleOAuthUnauthorized": [
+          {
+            "line": 33027,
+            "lines": 10,
+            "bytes": 360,
+            "sha256": "7f5f5e79eac0b0d6bd47985ffb196973d3459f33574f7bab9bf225500fbe4cd5",
+            "sha256_generated_names_normalized": "7f5f5e79eac0b0d6bd47985ffb196973d3459f33574f7bab9bf225500fbe4cd5"
+          }
+        ],
+        "auth": [
+          {
+            "line": 33213,
+            "lines": 19,
+            "bytes": 866,
+            "sha256": "baed7e0b225a44010e8c0986f8c9fd3ea64a4c6ba0cfbc32c31039d09212767a",
+            "sha256_generated_names_normalized": "903becdff1cd95563b5045162160b7c5b2d1fd658796cd5d828deceacc20cf32"
+          }
+        ],
+        "authInternal": [
+          {
+            "line": 33238,
+            "lines": 167,
+            "bytes": 7890,
+            "sha256": "a0201f974729b9a4f6987cfbdea185097233c0199b54b8bfc91cfb6fe177394c",
+            "sha256_generated_names_normalized": "bca397e5961a2c7d3b64a1e2fcfff3cdd3191c40204ee01062c4f0e591765dd1"
+          }
+        ],
+        "extractWWWAuthenticateParams": [
+          {
+            "line": 33425,
+            "lines": 21,
+            "bytes": 841,
+            "sha256": "b3273df28c59c763a52956e8e06c5093be88168faa9f24e86fc86c0524e904e8",
+            "sha256_generated_names_normalized": "32dc5b3a8312ce6b637a8e50bdefe21cdd1ae6b4335a4999c35e76708dce4650"
+          }
+        ],
+        "extractFieldFromWwwAuth": [
+          {
+            "line": 33446,
+            "lines": 11,
+            "bytes": 391,
+            "sha256": "9fe2228f45b88e8b284d3510f4bc51bc301bfc2075f5d67d0ad7642499f30562",
+            "sha256_generated_names_normalized": "9fe2228f45b88e8b284d3510f4bc51bc301bfc2075f5d67d0ad7642499f30562"
+          }
+        ],
+        "discoverOAuthProtectedResourceMetadata": [
+          {
+            "line": 33457,
+            "lines": 17,
+            "bytes": 749,
+            "sha256": "22ea5cb9a2b224fa255bf51a31c90b74e652ab0bd0181400d2c3c433989b2217",
+            "sha256_generated_names_normalized": "22ea5cb9a2b224fa255bf51a31c90b74e652ab0bd0181400d2c3c433989b2217"
+          }
+        ],
+        "fetchWithCorsRetry": [
+          {
+            "line": 33474,
+            "lines": 15,
+            "bytes": 471,
+            "sha256": "37da99bc3060d8075eb360de103711e6a6a53209683bb4585718ee84a9018b5c",
+            "sha256_generated_names_normalized": "1e8defe3cd718cdbbe505c3e2997f27c21ed83c9ad05ac6fe10005bd8e646fb5"
+          }
+        ],
+        "tryMetadataDiscovery": [
+          {
+            "line": 33493,
+            "lines": 3,
+            "bytes": 175,
+            "sha256": "783c4e9d7460db04b15fd92ed67e0fa0cf3b2047bb9fe5b30ac2e4904eada2ae",
+            "sha256_generated_names_normalized": "783c4e9d7460db04b15fd92ed67e0fa0cf3b2047bb9fe5b30ac2e4904eada2ae"
+          }
+        ],
+        "discoverMetadataWithFallback": [
+          {
+            "line": 33501,
+            "lines": 14,
+            "bytes": 756,
+            "sha256": "92594741395b2d61c8788f60d16fccdfebb34ebe918a9ee81b58ec2ecea7cefd",
+            "sha256_generated_names_normalized": "92594741395b2d61c8788f60d16fccdfebb34ebe918a9ee81b58ec2ecea7cefd"
+          }
+        ],
+        "selectResourceURL": [
+          {
+            "line": 33414,
+            "lines": 10,
+            "bytes": 590,
+            "sha256": "f4edc823b0fef5aaa4e08645922d9598110d0cdd501362dfe88caae84aeb123b",
+            "sha256_generated_names_normalized": "f4edc823b0fef5aaa4e08645922d9598110d0cdd501362dfe88caae84aeb123b"
+          }
+        ],
+        "discoverOAuthServerInfo": [
+          {
+            "line": 33567,
+            "lines": 20,
+            "bytes": 905,
+            "sha256": "f427458147e11042edc45d1c54be7fb19029033d1892f0e8a36592c9fffe408c",
+            "sha256_generated_names_normalized": "d7232d857260e9dc62d89aac726d921763c3d504ae4f557a049528753f75b268"
+          }
+        ],
+        "parseWWWAuthenticateHeader": [
+          {
+            "line": 37914,
+            "lines": 33,
+            "bytes": 876,
+            "sha256": "fecbfbac97cf526ddf445ea3ab64ac82f41189d91c2866d59c7f9dc4a46fd1f0",
+            "sha256_generated_names_normalized": "fecbfbac97cf526ddf445ea3ab64ac82f41189d91c2866d59c7f9dc4a46fd1f0"
+          }
+        ],
+        "connectToRemoteServer": [
+          {
+            "line": 39307,
+            "lines": 217,
+            "bytes": 9276,
+            "sha256": "4ab079f9dcc0e8a4c8d197c6ae39b43961655471b5ffdec6236ba2684e18eebc",
+            "sha256_generated_names_normalized": "5a64156e3e40a15c7eea8b783244c91307efd9ed6a6d9aa639472fde5072d6bd"
+          }
+        ]
+      },
+      "path_function_sections": {
+        "handleOAuthUnauthorized": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "auth": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "authInternal": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "extractWWWAuthenticateParams": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "extractFieldFromWwwAuth": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "discoverOAuthProtectedResourceMetadata": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "fetchWithCorsRetry": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "tryMetadataDiscovery": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "discoverMetadataWithFallback": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "selectResourceURL": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "discoverOAuthServerInfo": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "parseWWWAuthenticateHeader": [
+          "src/lib/protected-resource-metadata.ts"
+        ],
+        "connectToRemoteServer": [
+          "src/lib/utils.ts"
+        ]
+      }
+    },
+    "0.17.1": {
+      "npm_published_utc": "2026-11-26T07:46:12.450Z",
+      "git_head": "c1d76e4293b538697a15ce79497038ec91099847",
+      "tarball_bytes": 467402,
+      "tarball_sha256": "c582f826f1442fc9e7b34440ebb86741e8aeb5a197a239a397bd7204a4b1e1f3",
+      "tarball_sha512_sri": "sha512-rCd7XQDT3srplmeWA5GpEdS7UT63yQrCLuPS8im7D3V6M7+4EyYfEqfH0F2N4cnTC8/Q1FqkpheZpZ1fTU49LA==",
+      "npm_integrity_verified": true,
+      "main_chunk": "chunk-RSTQQBUC.js",
+      "main_chunk_sha256": "0ee4eed1bc21cc1b202cf119f0afda3f5336a28381ec34fc7b651b3d8b8bc18b",
+      "main_chunk_lines": 42467,
+      "bundled_sdk": [
+        "@modelcontextprotocol+client@2.4.0",
+        "@modelcontextprotocol+core@2.4.0"
+      ],
+      "bundle_sections": 121,
+      "path_functions": {
+        "handleOAuthUnauthorized": [
+          {
+            "line": 33027,
+            "lines": 10,
+            "bytes": 360,
+            "sha256": "7f5f5e79eac0b0d6bd47985ffb196973d3459f33574f7bab9bf225500fbe4cd5",
+            "sha256_generated_names_normalized": "7f5f5e79eac0b0d6bd47985ffb196973d3459f33574f7bab9bf225500fbe4cd5"
+          }
+        ],
+        "auth": [
+          {
+            "line": 33213,
+            "lines": 19,
+            "bytes": 866,
+            "sha256": "baed7e0b225a44010e8c0986f8c9fd3ea64a4c6ba0cfbc32c31039d09212767a",
+            "sha256_generated_names_normalized": "903becdff1cd95563b5045162160b7c5b2d1fd658796cd5d828deceacc20cf32"
+          }
+        ],
+        "authInternal": [
+          {
+            "line": 33238,
+            "lines": 167,
+            "bytes": 7890,
+            "sha256": "a0201f974729b9a4f6987cfbdea185097233c0199b54b8bfc91cfb6fe177394c",
+            "sha256_generated_names_normalized": "bca397e5961a2c7d3b64a1e2fcfff3cdd3191c40204ee01062c4f0e591765dd1"
+          }
+        ],
+        "extractWWWAuthenticateParams": [
+          {
+            "line": 33425,
+            "lines": 21,
+            "bytes": 841,
+            "sha256": "b3273df28c59c763a52956e8e06c5093be88168faa9f24e86fc86c0524e904e8",
+            "sha256_generated_names_normalized": "32dc5b3a8312ce6b637a8e50bdefe21cdd1ae6b4335a4999c35e76708dce4650"
+          }
+        ],
+        "extractFieldFromWwwAuth": [
+          {
+            "line": 33446,
+            "lines": 11,
+            "bytes": 391,
+            "sha256": "9fe2228f45b88e8b284d3510f4bc51bc301bfc2075f5d67d0ad7642499f30562",
+            "sha256_generated_names_normalized": "9fe2228f45b88e8b284d3510f4bc51bc301bfc2075f5d67d0ad7642499f30562"
+          }
+        ],
+        "discoverOAuthProtectedResourceMetadata": [
+          {
+            "line": 33457,
+            "lines": 17,
+            "bytes": 749,
+            "sha256": "22ea5cb9a2b224fa255bf51a31c90b74e652ab0bd0181400d2c3c433989b2217",
+            "sha256_generated_names_normalized": "22ea5cb9a2b224fa255bf51a31c90b74e652ab0bd0181400d2c3c433989b2217"
+          }
+        ],
+        "fetchWithCorsRetry": [
+          {
+            "line": 33474,
+            "lines": 15,
+            "bytes": 471,
+            "sha256": "37da99bc3060d8075eb360de103711e6a6a53209683bb4585718ee84a9018b5c",
+            "sha256_generated_names_normalized": "1e8defe3cd718cdbbe505c3e2997f27c21ed83c9ad05ac6fe10005bd8e646fb5"
+          }
+        ],
+        "tryMetadataDiscovery": [
+          {
+            "line": 33493,
+            "lines": 3,
+            "bytes": 175,
+            "sha256": "783c4e9d7460db04b15fd92ed67e0fa0cf3b2047bb9fe5b30ac2e4904eada2ae",
+            "sha256_generated_names_normalized": "783c4e9d7460db04b15fd92ed67e0fa0cf3b2047bb9fe5b30ac2e4904eada2ae"
+          }
+        ],
+        "discoverMetadataWithFallback": [
+          {
+            "line": 33501,
+            "lines": 14,
+            "bytes": 756,
+            "sha256": "92594741395b2d61c8788f60d16fccdfebb34ebe918a9ee81b58ec2ecea7cefd",
+            "sha256_generated_names_normalized": "92594741395b2d61c8788f60d16fccdfebb34ebe918a9ee81b58ec2ecea7cefd"
+          }
+        ],
+        "selectResourceURL": [
+          {
+            "line": 33414,
+            "lines": 10,
+            "bytes": 590,
+            "sha256": "f4edc823b0fef5aaa4e08645922d9598110d0cdd501362dfe88caae84aeb123b",
+            "sha256_generated_names_normalized": "f4edc823b0fef5aaa4e08645922d9598110d0cdd501362dfe88caae84aeb123b"
+          }
+        ],
+        "discoverOAuthServerInfo": [
+          {
+            "line": 33567,
+            "lines": 20,
+            "bytes": 905,
+            "sha256": "f427458147e11042edc45d1c54be7fb19029033d1892f0e8a36592c9fffe408c",
+            "sha256_generated_names_normalized": "d7232d857260e9dc62d89aac726d921763c3d504ae4f557a049528753f75b268"
+          }
+        ],
+        "parseWWWAuthenticateHeader": [
+          {
+            "line": 37914,
+            "lines": 33,
+            "bytes": 876,
+            "sha256": "fecbfbac97cf526ddf445ea3ab64ac82f41189d91c2866d59c7f9dc4a46fd1f0",
+            "sha256_generated_names_normalized": "fecbfbac97cf526ddf445ea3ab64ac82f41189d91c2866d59c7f9dc4a46fd1f0"
+          }
+        ],
+        "connectToRemoteServer": [
+          {
+            "line": 39307,
+            "lines": 217,
+            "bytes": 9276,
+            "sha256": "4ab079f9dcc0e8a4c8d197c6ae39b43961655471b5ffdec6236ba2684e18eebc",
+            "sha256_generated_names_normalized": "5a64156e3e40a15c7eea8b783244c91307efd9ed6a6d9aa639472fde5072d6bd"
+          }
+        ]
+      },
+      "path_function_sections": {
+        "handleOAuthUnauthorized": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "auth": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "authInternal": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "extractWWWAuthenticateParams": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "extractFieldFromWwwAuth": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "discoverOAuthProtectedResourceMetadata": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "fetchWithCorsRetry": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "tryMetadataDiscovery": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "discoverMetadataWithFallback": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "selectResourceURL": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "discoverOAuthServerInfo": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "parseWWWAuthenticateHeader": [
+          "src/lib/protected-resource-metadata.ts"
+        ],
+        "connectToRemoteServer": [
+          "src/lib/utils.ts"
+        ]
+      }
+    },
+    "0.17.2": {
+      "npm_published_utc": "2026-11-28T07:53:11.582Z",
+      "git_head": "edf15ef30b86492b598a437ed9967abb3ca58e80",
+      "tarball_bytes": 467574,
+      "tarball_sha256": "13bc26baf203a87be0c839419ea226de34a41cdd8a01959a66d605f2b9e60f13",
+      "tarball_sha512_sri": "sha512-lpzdeJYWyKIMTnoe5UgV5CDzIMH+JK9UKMO0ied6bh8Lb/bVrQ7QM9uKhSsgnQvmnkrh3k7gGhEhCjziHlMV4Q==",
+      "npm_integrity_verified": true,
+      "main_chunk": "chunk-KCVOT72F.js",
+      "main_chunk_sha256": "9c3439592c0e886d93b0face431fc87b2a056105841284e23a43376a7226965f",
+      "main_chunk_lines": 42479,
+      "bundled_sdk": [
+        "@modelcontextprotocol+client@2.4.0",
+        "@modelcontextprotocol+core@2.4.0"
+      ],
+      "bundle_sections": 121,
+      "path_functions": {
+        "handleOAuthUnauthorized": [
+          {
+            "line": 33027,
+            "lines": 10,
+            "bytes": 360,
+            "sha256": "7f5f5e79eac0b0d6bd47985ffb196973d3459f33574f7bab9bf225500fbe4cd5",
+            "sha256_generated_names_normalized": "7f5f5e79eac0b0d6bd47985ffb196973d3459f33574f7bab9bf225500fbe4cd5"
+          }
+        ],
+        "auth": [
+          {
+            "line": 33213,
+            "lines": 19,
+            "bytes": 866,
+            "sha256": "baed7e0b225a44010e8c0986f8c9fd3ea64a4c6ba0cfbc32c31039d09212767a",
+            "sha256_generated_names_normalized": "903becdff1cd95563b5045162160b7c5b2d1fd658796cd5d828deceacc20cf32"
+          }
+        ],
+        "authInternal": [
+          {
+            "line": 33238,
+            "lines": 167,
+            "bytes": 7890,
+            "sha256": "a0201f974729b9a4f6987cfbdea185097233c0199b54b8bfc91cfb6fe177394c",
+            "sha256_generated_names_normalized": "bca397e5961a2c7d3b64a1e2fcfff3cdd3191c40204ee01062c4f0e591765dd1"
+          }
+        ],
+        "extractWWWAuthenticateParams": [
+          {
+            "line": 33425,
+            "lines": 21,
+            "bytes": 841,
+            "sha256": "b3273df28c59c763a52956e8e06c5093be88168faa9f24e86fc86c0524e904e8",
+            "sha256_generated_names_normalized": "32dc5b3a8312ce6b637a8e50bdefe21cdd1ae6b4335a4999c35e76708dce4650"
+          }
+        ],
+        "extractFieldFromWwwAuth": [
+          {
+            "line": 33446,
+            "lines": 11,
+            "bytes": 391,
+            "sha256": "9fe2228f45b88e8b284d3510f4bc51bc301bfc2075f5d67d0ad7642499f30562",
+            "sha256_generated_names_normalized": "9fe2228f45b88e8b284d3510f4bc51bc301bfc2075f5d67d0ad7642499f30562"
+          }
+        ],
+        "discoverOAuthProtectedResourceMetadata": [
+          {
+            "line": 33457,
+            "lines": 17,
+            "bytes": 749,
+            "sha256": "22ea5cb9a2b224fa255bf51a31c90b74e652ab0bd0181400d2c3c433989b2217",
+            "sha256_generated_names_normalized": "22ea5cb9a2b224fa255bf51a31c90b74e652ab0bd0181400d2c3c433989b2217"
+          }
+        ],
+        "fetchWithCorsRetry": [
+          {
+            "line": 33474,
+            "lines": 15,
+            "bytes": 471,
+            "sha256": "37da99bc3060d8075eb360de103711e6a6a53209683bb4585718ee84a9018b5c",
+            "sha256_generated_names_normalized": "1e8defe3cd718cdbbe505c3e2997f27c21ed83c9ad05ac6fe10005bd8e646fb5"
+          }
+        ],
+        "tryMetadataDiscovery": [
+          {
+            "line": 33493,
+            "lines": 3,
+            "bytes": 175,
+            "sha256": "783c4e9d7460db04b15fd92ed67e0fa0cf3b2047bb9fe5b30ac2e4904eada2ae",
+            "sha256_generated_names_normalized": "783c4e9d7460db04b15fd92ed67e0fa0cf3b2047bb9fe5b30ac2e4904eada2ae"
+          }
+        ],
+        "discoverMetadataWithFallback": [
+          {
+            "line": 33501,
+            "lines": 14,
+            "bytes": 756,
+            "sha256": "92594741395b2d61c8788f60d16fccdfebb34ebe918a9ee81b58ec2ecea7cefd",
+            "sha256_generated_names_normalized": "92594741395b2d61c8788f60d16fccdfebb34ebe918a9ee81b58ec2ecea7cefd"
+          }
+        ],
+        "selectResourceURL": [
+          {
+            "line": 33414,
+            "lines": 10,
+            "bytes": 590,
+            "sha256": "f4edc823b0fef5aaa4e08645922d9598110d0cdd501362dfe88caae84aeb123b",
+            "sha256_generated_names_normalized": "f4edc823b0fef5aaa4e08645922d9598110d0cdd501362dfe88caae84aeb123b"
+          }
+        ],
+        "discoverOAuthServerInfo": [
+          {
+            "line": 33567,
+            "lines": 20,
+            "bytes": 905,
+            "sha256": "f427458147e11042edc45d1c54be7fb19029033d1892f0e8a36592c9fffe408c",
+            "sha256_generated_names_normalized": "d7232d857260e9dc62d89aac726d921763c3d504ae4f557a049528753f75b268"
+          }
+        ],
+        "parseWWWAuthenticateHeader": [
+          {
+            "line": 37914,
+            "lines": 33,
+            "bytes": 876,
+            "sha256": "fecbfbac97cf526ddf445ea3ab64ac82f41189d91c2866d59c7f9dc4a46fd1f0",
+            "sha256_generated_names_normalized": "fecbfbac97cf526ddf445ea3ab64ac82f41189d91c2866d59c7f9dc4a46fd1f0"
+          }
+        ],
+        "connectToRemoteServer": [
+          {
+            "line": 39319,
+            "lines": 217,
+            "bytes": 9276,
+            "sha256": "4ab079f9dcc0e8a4c8d197c6ae39b43961655471b5ffdec6236ba2684e18eebc",
+            "sha256_generated_names_normalized": "5a64156e3e40a15c7eea8b783244c91307efd9ed6a6d9aa639472fde5072d6bd"
+          }
+        ]
+      },
+      "path_function_sections": {
+        "handleOAuthUnauthorized": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "auth": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "authInternal": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "extractWWWAuthenticateParams": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "extractFieldFromWwwAuth": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "discoverOAuthProtectedResourceMetadata": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "fetchWithCorsRetry": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "tryMetadataDiscovery": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "discoverMetadataWithFallback": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "selectResourceURL": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "discoverOAuthServerInfo": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "parseWWWAuthenticateHeader": [
+          "src/lib/protected-resource-metadata.ts"
+        ],
+        "connectToRemoteServer": [
+          "src/lib/utils.ts"
+        ]
+      }
+    },
+    "0.17.3": {
+      "npm_published_utc": "2026-12-03T19:55:42.541Z",
+      "git_head": "02e855d914f644a508ab96812a86fff67fb015e3",
+      "tarball_bytes": 468204,
+      "tarball_sha256": "63cafc6880a1d9fde2a1adb3c9f3f0f3e2a0defc405ef9f9f6f8f76bc1495639",
+      "tarball_sha512_sri": "sha512-1oJQkDUUMYA1Z38FFRD0lDI8HWqrG2zgIC70JVubd6pdY4BqnPnm3nDbaH1V7cZST/XQ00a1c5SHnWaSmRAlDw==",
+      "npm_integrity_verified": true,
+      "main_chunk": "chunk-QRPKWQYY.js",
+      "main_chunk_sha256": "595c2401362a0cd609182f02f5be7b49ad33ea864034291db6eb8dd5286aabeb",
+      "main_chunk_lines": 42524,
+      "bundled_sdk": [
+        "@modelcontextprotocol+client@2.4.0",
+        "@modelcontextprotocol+core@2.4.0"
+      ],
+      "bundle_sections": 121,
+      "path_functions": {
+        "handleOAuthUnauthorized": [
+          {
+            "line": 33027,
+            "lines": 10,
+            "bytes": 360,
+            "sha256": "7f5f5e79eac0b0d6bd47985ffb196973d3459f33574f7bab9bf225500fbe4cd5",
+            "sha256_generated_names_normalized": "7f5f5e79eac0b0d6bd47985ffb196973d3459f33574f7bab9bf225500fbe4cd5"
+          }
+        ],
+        "auth": [
+          {
+            "line": 33213,
+            "lines": 19,
+            "bytes": 866,
+            "sha256": "baed7e0b225a44010e8c0986f8c9fd3ea64a4c6ba0cfbc32c31039d09212767a",
+            "sha256_generated_names_normalized": "903becdff1cd95563b5045162160b7c5b2d1fd658796cd5d828deceacc20cf32"
+          }
+        ],
+        "authInternal": [
+          {
+            "line": 33238,
+            "lines": 167,
+            "bytes": 7890,
+            "sha256": "a0201f974729b9a4f6987cfbdea185097233c0199b54b8bfc91cfb6fe177394c",
+            "sha256_generated_names_normalized": "bca397e5961a2c7d3b64a1e2fcfff3cdd3191c40204ee01062c4f0e591765dd1"
+          }
+        ],
+        "extractWWWAuthenticateParams": [
+          {
+            "line": 33425,
+            "lines": 21,
+            "bytes": 841,
+            "sha256": "b3273df28c59c763a52956e8e06c5093be88168faa9f24e86fc86c0524e904e8",
+            "sha256_generated_names_normalized": "32dc5b3a8312ce6b637a8e50bdefe21cdd1ae6b4335a4999c35e76708dce4650"
+          }
+        ],
+        "extractFieldFromWwwAuth": [
+          {
+            "line": 33446,
+            "lines": 11,
+            "bytes": 391,
+            "sha256": "9fe2228f45b88e8b284d3510f4bc51bc301bfc2075f5d67d0ad7642499f30562",
+            "sha256_generated_names_normalized": "9fe2228f45b88e8b284d3510f4bc51bc301bfc2075f5d67d0ad7642499f30562"
+          }
+        ],
+        "discoverOAuthProtectedResourceMetadata": [
+          {
+            "line": 33457,
+            "lines": 17,
+            "bytes": 749,
+            "sha256": "22ea5cb9a2b224fa255bf51a31c90b74e652ab0bd0181400d2c3c433989b2217",
+            "sha256_generated_names_normalized": "22ea5cb9a2b224fa255bf51a31c90b74e652ab0bd0181400d2c3c433989b2217"
+          }
+        ],
+        "fetchWithCorsRetry": [
+          {
+            "line": 33474,
+            "lines": 15,
+            "bytes": 471,
+            "sha256": "37da99bc3060d8075eb360de103711e6a6a53209683bb4585718ee84a9018b5c",
+            "sha256_generated_names_normalized": "1e8defe3cd718cdbbe505c3e2997f27c21ed83c9ad05ac6fe10005bd8e646fb5"
+          }
+        ],
+        "tryMetadataDiscovery": [
+          {
+            "line": 33493,
+            "lines": 3,
+            "bytes": 175,
+            "sha256": "783c4e9d7460db04b15fd92ed67e0fa0cf3b2047bb9fe5b30ac2e4904eada2ae",
+            "sha256_generated_names_normalized": "783c4e9d7460db04b15fd92ed67e0fa0cf3b2047bb9fe5b30ac2e4904eada2ae"
+          }
+        ],
+        "discoverMetadataWithFallback": [
+          {
+            "line": 33501,
+            "lines": 14,
+            "bytes": 756,
+            "sha256": "92594741395b2d61c8788f60d16fccdfebb34ebe918a9ee81b58ec2ecea7cefd",
+            "sha256_generated_names_normalized": "92594741395b2d61c8788f60d16fccdfebb34ebe918a9ee81b58ec2ecea7cefd"
+          }
+        ],
+        "selectResourceURL": [
+          {
+            "line": 33414,
+            "lines": 10,
+            "bytes": 590,
+            "sha256": "f4edc823b0fef5aaa4e08645922d9598110d0cdd501362dfe88caae84aeb123b",
+            "sha256_generated_names_normalized": "f4edc823b0fef5aaa4e08645922d9598110d0cdd501362dfe88caae84aeb123b"
+          }
+        ],
+        "discoverOAuthServerInfo": [
+          {
+            "line": 33567,
+            "lines": 20,
+            "bytes": 905,
+            "sha256": "f427458147e11042edc45d1c54be7fb19029033d1892f0e8a36592c9fffe408c",
+            "sha256_generated_names_normalized": "d7232d857260e9dc62d89aac726d921763c3d504ae4f557a049528753f75b268"
+          }
+        ],
+        "parseWWWAuthenticateHeader": [
+          {
+            "line": 37914,
+            "lines": 33,
+            "bytes": 876,
+            "sha256": "fecbfbac97cf526ddf445ea3ab64ac82f41189d91c2866d59c7f9dc4a46fd1f0",
+            "sha256_generated_names_normalized": "fecbfbac97cf526ddf445ea3ab64ac82f41189d91c2866d59c7f9dc4a46fd1f0"
+          }
+        ],
+        "connectToRemoteServer": [
+          {
+            "line": 39319,
+            "lines": 217,
+            "bytes": 9276,
+            "sha256": "4ab079f9dcc0e8a4c8d197c6ae39b43961655471b5ffdec6236ba2684e18eebc",
+            "sha256_generated_names_normalized": "5a64156e3e40a15c7eea8b783244c91307efd9ed6a6d9aa639472fde5072d6bd"
+          }
+        ]
+      },
+      "path_function_sections": {
+        "handleOAuthUnauthorized": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "auth": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "authInternal": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "extractWWWAuthenticateParams": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "extractFieldFromWwwAuth": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "discoverOAuthProtectedResourceMetadata": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "fetchWithCorsRetry": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "tryMetadataDiscovery": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "discoverMetadataWithFallback": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "selectResourceURL": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "discoverOAuthServerInfo": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "parseWWWAuthenticateHeader": [
+          "src/lib/protected-resource-metadata.ts"
+        ],
+        "connectToRemoteServer": [
+          "src/lib/utils.ts"
+        ]
+      }
+    },
+    "0.17.4": {
+      "npm_published_utc": "2026-12-03T20:00:33.546Z",
+      "git_head": "94bc372c3f94b3e6538caafb6de08fe515381077",
+      "tarball_bytes": 468447,
+      "tarball_sha256": "c471e54ccadf776bc633ea68c0bb7ead30623acff49b07c1e4f282069b119c16",
+      "tarball_sha512_sri": "sha512-5bqtf0nucnv5/TG0MdklqwJBMVq+IjmOOV+sX0ANELPieg/PjCywH6zyhAU5CkB//9C2troyhqJ9VUXBIr17XA==",
+      "npm_integrity_verified": true,
+      "main_chunk": "chunk-FPOBO342.js",
+      "main_chunk_sha256": "e35191994f8168cff3ff9e5713e907b2da8f47cb378b887def4e9b487f47757d",
+      "main_chunk_lines": 42548,
+      "bundled_sdk": [
+        "@modelcontextprotocol+client@2.4.0",
+        "@modelcontextprotocol+core@2.4.0"
+      ],
+      "bundle_sections": 121,
+      "path_functions": {
+        "handleOAuthUnauthorized": [
+          {
+            "line": 33027,
+            "lines": 10,
+            "bytes": 360,
+            "sha256": "7f5f5e79eac0b0d6bd47985ffb196973d3459f33574f7bab9bf225500fbe4cd5",
+            "sha256_generated_names_normalized": "7f5f5e79eac0b0d6bd47985ffb196973d3459f33574f7bab9bf225500fbe4cd5"
+          }
+        ],
+        "auth": [
+          {
+            "line": 33213,
+            "lines": 19,
+            "bytes": 866,
+            "sha256": "baed7e0b225a44010e8c0986f8c9fd3ea64a4c6ba0cfbc32c31039d09212767a",
+            "sha256_generated_names_normalized": "903becdff1cd95563b5045162160b7c5b2d1fd658796cd5d828deceacc20cf32"
+          }
+        ],
+        "authInternal": [
+          {
+            "line": 33238,
+            "lines": 167,
+            "bytes": 7890,
+            "sha256": "a0201f974729b9a4f6987cfbdea185097233c0199b54b8bfc91cfb6fe177394c",
+            "sha256_generated_names_normalized": "bca397e5961a2c7d3b64a1e2fcfff3cdd3191c40204ee01062c4f0e591765dd1"
+          }
+        ],
+        "extractWWWAuthenticateParams": [
+          {
+            "line": 33425,
+            "lines": 21,
+            "bytes": 841,
+            "sha256": "b3273df28c59c763a52956e8e06c5093be88168faa9f24e86fc86c0524e904e8",
+            "sha256_generated_names_normalized": "32dc5b3a8312ce6b637a8e50bdefe21cdd1ae6b4335a4999c35e76708dce4650"
+          }
+        ],
+        "extractFieldFromWwwAuth": [
+          {
+            "line": 33446,
+            "lines": 11,
+            "bytes": 391,
+            "sha256": "9fe2228f45b88e8b284d3510f4bc51bc301bfc2075f5d67d0ad7642499f30562",
+            "sha256_generated_names_normalized": "9fe2228f45b88e8b284d3510f4bc51bc301bfc2075f5d67d0ad7642499f30562"
+          }
+        ],
+        "discoverOAuthProtectedResourceMetadata": [
+          {
+            "line": 33457,
+            "lines": 17,
+            "bytes": 749,
+            "sha256": "22ea5cb9a2b224fa255bf51a31c90b74e652ab0bd0181400d2c3c433989b2217",
+            "sha256_generated_names_normalized": "22ea5cb9a2b224fa255bf51a31c90b74e652ab0bd0181400d2c3c433989b2217"
+          }
+        ],
+        "fetchWithCorsRetry": [
+          {
+            "line": 33474,
+            "lines": 15,
+            "bytes": 471,
+            "sha256": "37da99bc3060d8075eb360de103711e6a6a53209683bb4585718ee84a9018b5c",
+            "sha256_generated_names_normalized": "1e8defe3cd718cdbbe505c3e2997f27c21ed83c9ad05ac6fe10005bd8e646fb5"
+          }
+        ],
+        "tryMetadataDiscovery": [
+          {
+            "line": 33493,
+            "lines": 3,
+            "bytes": 175,
+            "sha256": "783c4e9d7460db04b15fd92ed67e0fa0cf3b2047bb9fe5b30ac2e4904eada2ae",
+            "sha256_generated_names_normalized": "783c4e9d7460db04b15fd92ed67e0fa0cf3b2047bb9fe5b30ac2e4904eada2ae"
+          }
+        ],
+        "discoverMetadataWithFallback": [
+          {
+            "line": 33501,
+            "lines": 14,
+            "bytes": 756,
+            "sha256": "92594741395b2d61c8788f60d16fccdfebb34ebe918a9ee81b58ec2ecea7cefd",
+            "sha256_generated_names_normalized": "92594741395b2d61c8788f60d16fccdfebb34ebe918a9ee81b58ec2ecea7cefd"
+          }
+        ],
+        "selectResourceURL": [
+          {
+            "line": 33414,
+            "lines": 10,
+            "bytes": 590,
+            "sha256": "f4edc823b0fef5aaa4e08645922d9598110d0cdd501362dfe88caae84aeb123b",
+            "sha256_generated_names_normalized": "f4edc823b0fef5aaa4e08645922d9598110d0cdd501362dfe88caae84aeb123b"
+          }
+        ],
+        "discoverOAuthServerInfo": [
+          {
+            "line": 33567,
+            "lines": 20,
+            "bytes": 905,
+            "sha256": "f427458147e11042edc45d1c54be7fb19029033d1892f0e8a36592c9fffe408c",
+            "sha256_generated_names_normalized": "d7232d857260e9dc62d89aac726d921763c3d504ae4f557a049528753f75b268"
+          }
+        ],
+        "parseWWWAuthenticateHeader": [
+          {
+            "line": 37914,
+            "lines": 33,
+            "bytes": 876,
+            "sha256": "fecbfbac97cf526ddf445ea3ab64ac82f41189d91c2866d59c7f9dc4a46fd1f0",
+            "sha256_generated_names_normalized": "fecbfbac97cf526ddf445ea3ab64ac82f41189d91c2866d59c7f9dc4a46fd1f0"
+          }
+        ],
+        "connectToRemoteServer": [
+          {
+            "line": 39343,
+            "lines": 217,
+            "bytes": 9276,
+            "sha256": "4ab079f9dcc0e8a4c8d197c6ae39b43961655471b5ffdec6236ba2684e18eebc",
+            "sha256_generated_names_normalized": "5a64156e3e40a15c7eea8b783244c91307efd9ed6a6d9aa639472fde5072d6bd"
+          }
+        ]
+      },
+      "path_function_sections": {
+        "handleOAuthUnauthorized": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "auth": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "authInternal": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "extractWWWAuthenticateParams": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "extractFieldFromWwwAuth": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "discoverOAuthProtectedResourceMetadata": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "fetchWithCorsRetry": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "tryMetadataDiscovery": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "discoverMetadataWithFallback": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "selectResourceURL": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "discoverOAuthServerInfo": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "parseWWWAuthenticateHeader": [
+          "src/lib/protected-resource-metadata.ts"
+        ],
+        "connectToRemoteServer": [
+          "src/lib/utils.ts"
+        ]
+      }
+    },
+    "0.17.5": {
+      "npm_published_utc": "2026-12-07T09:33:18.935Z",
+      "git_head": "e6e7722c3763d5bef94451b6bfc2f0907a90012a",
+      "tarball_bytes": 468510,
+      "tarball_sha256": "62e62894b8ef3de29df05d5f1bfb95dd709b93ef326e05fe8af5d51a94e63157",
+      "tarball_sha512_sri": "sha512-lfJ4tGO8P9dGqGHYfP3GyhNdIDJdfu6HI042jLjgEPAs+1ekrus+3/Ki/OATPH//Rs3Tb1Kydy9V0klWyzbovw==",
+      "npm_integrity_verified": true,
+      "main_chunk": "chunk-HTY5Y4AX.js",
+      "main_chunk_sha256": "22fcb369f9bac0d7404ee71fe2abe5d52b087f281162ec99184ac1190f9eb7c8",
+      "main_chunk_lines": 42553,
+      "bundled_sdk": [
+        "@modelcontextprotocol+client@2.4.0",
+        "@modelcontextprotocol+core@2.4.0"
+      ],
+      "bundle_sections": 121,
+      "path_functions": {
+        "handleOAuthUnauthorized": [
+          {
+            "line": 33027,
+            "lines": 10,
+            "bytes": 360,
+            "sha256": "7f5f5e79eac0b0d6bd47985ffb196973d3459f33574f7bab9bf225500fbe4cd5",
+            "sha256_generated_names_normalized": "7f5f5e79eac0b0d6bd47985ffb196973d3459f33574f7bab9bf225500fbe4cd5"
+          }
+        ],
+        "auth": [
+          {
+            "line": 33213,
+            "lines": 19,
+            "bytes": 866,
+            "sha256": "baed7e0b225a44010e8c0986f8c9fd3ea64a4c6ba0cfbc32c31039d09212767a",
+            "sha256_generated_names_normalized": "903becdff1cd95563b5045162160b7c5b2d1fd658796cd5d828deceacc20cf32"
+          }
+        ],
+        "authInternal": [
+          {
+            "line": 33238,
+            "lines": 167,
+            "bytes": 7890,
+            "sha256": "a0201f974729b9a4f6987cfbdea185097233c0199b54b8bfc91cfb6fe177394c",
+            "sha256_generated_names_normalized": "bca397e5961a2c7d3b64a1e2fcfff3cdd3191c40204ee01062c4f0e591765dd1"
+          }
+        ],
+        "extractWWWAuthenticateParams": [
+          {
+            "line": 33425,
+            "lines": 21,
+            "bytes": 841,
+            "sha256": "b3273df28c59c763a52956e8e06c5093be88168faa9f24e86fc86c0524e904e8",
+            "sha256_generated_names_normalized": "32dc5b3a8312ce6b637a8e50bdefe21cdd1ae6b4335a4999c35e76708dce4650"
+          }
+        ],
+        "extractFieldFromWwwAuth": [
+          {
+            "line": 33446,
+            "lines": 11,
+            "bytes": 391,
+            "sha256": "9fe2228f45b88e8b284d3510f4bc51bc301bfc2075f5d67d0ad7642499f30562",
+            "sha256_generated_names_normalized": "9fe2228f45b88e8b284d3510f4bc51bc301bfc2075f5d67d0ad7642499f30562"
+          }
+        ],
+        "discoverOAuthProtectedResourceMetadata": [
+          {
+            "line": 33457,
+            "lines": 17,
+            "bytes": 749,
+            "sha256": "22ea5cb9a2b224fa255bf51a31c90b74e652ab0bd0181400d2c3c433989b2217",
+            "sha256_generated_names_normalized": "22ea5cb9a2b224fa255bf51a31c90b74e652ab0bd0181400d2c3c433989b2217"
+          }
+        ],
+        "fetchWithCorsRetry": [
+          {
+            "line": 33474,
+            "lines": 15,
+            "bytes": 471,
+            "sha256": "37da99bc3060d8075eb360de103711e6a6a53209683bb4585718ee84a9018b5c",
+            "sha256_generated_names_normalized": "1e8defe3cd718cdbbe505c3e2997f27c21ed83c9ad05ac6fe10005bd8e646fb5"
+          }
+        ],
+        "tryMetadataDiscovery": [
+          {
+            "line": 33493,
+            "lines": 3,
+            "bytes": 175,
+            "sha256": "783c4e9d7460db04b15fd92ed67e0fa0cf3b2047bb9fe5b30ac2e4904eada2ae",
+            "sha256_generated_names_normalized": "783c4e9d7460db04b15fd92ed67e0fa0cf3b2047bb9fe5b30ac2e4904eada2ae"
+          }
+        ],
+        "discoverMetadataWithFallback": [
+          {
+            "line": 33501,
+            "lines": 14,
+            "bytes": 756,
+            "sha256": "92594741395b2d61c8788f60d16fccdfebb34ebe918a9ee81b58ec2ecea7cefd",
+            "sha256_generated_names_normalized": "92594741395b2d61c8788f60d16fccdfebb34ebe918a9ee81b58ec2ecea7cefd"
+          }
+        ],
+        "selectResourceURL": [
+          {
+            "line": 33414,
+            "lines": 10,
+            "bytes": 590,
+            "sha256": "f4edc823b0fef5aaa4e08645922d9598110d0cdd501362dfe88caae84aeb123b",
+            "sha256_generated_names_normalized": "f4edc823b0fef5aaa4e08645922d9598110d0cdd501362dfe88caae84aeb123b"
+          }
+        ],
+        "discoverOAuthServerInfo": [
+          {
+            "line": 33567,
+            "lines": 20,
+            "bytes": 905,
+            "sha256": "f427458147e11042edc45d1c54be7fb19029033d1892f0e8a36592c9fffe408c",
+            "sha256_generated_names_normalized": "d7232d857260e9dc62d89aac726d921763c3d504ae4f557a049528753f75b268"
+          }
+        ],
+        "parseWWWAuthenticateHeader": [
+          {
+            "line": 37918,
+            "lines": 33,
+            "bytes": 876,
+            "sha256": "fecbfbac97cf526ddf445ea3ab64ac82f41189d91c2866d59c7f9dc4a46fd1f0",
+            "sha256_generated_names_normalized": "fecbfbac97cf526ddf445ea3ab64ac82f41189d91c2866d59c7f9dc4a46fd1f0"
+          }
+        ],
+        "connectToRemoteServer": [
+          {
+            "line": 39348,
+            "lines": 217,
+            "bytes": 9276,
+            "sha256": "4ab079f9dcc0e8a4c8d197c6ae39b43961655471b5ffdec6236ba2684e18eebc",
+            "sha256_generated_names_normalized": "5a64156e3e40a15c7eea8b783244c91307efd9ed6a6d9aa639472fde5072d6bd"
+          }
+        ]
+      },
+      "path_function_sections": {
+        "handleOAuthUnauthorized": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "auth": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "authInternal": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "extractWWWAuthenticateParams": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "extractFieldFromWwwAuth": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "discoverOAuthProtectedResourceMetadata": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "fetchWithCorsRetry": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "tryMetadataDiscovery": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "discoverMetadataWithFallback": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "selectResourceURL": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "discoverOAuthServerInfo": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "parseWWWAuthenticateHeader": [
+          "src/lib/protected-resource-metadata.ts"
+        ],
+        "connectToRemoteServer": [
+          "src/lib/utils.ts"
+        ]
+      }
+    },
+    "0.18.0": {
+      "npm_published_utc": "2026-12-07T09:35:53.413Z",
+      "git_head": "64a55e93928ac67575d718949512f439ef9ff293",
+      "tarball_bytes": 471669,
+      "tarball_sha256": "8cd3aa9b167d29a5d92a468d36645094d470cfbf18126abae58b5f106d37d695",
+      "tarball_sha512_sri": "sha512-wb3/052DM/ANwsIIvEvAg5SFSm62WA0LxOcSeVAc1nIRT1WCPEdE9dq70Lku4uJ92prTjdMajiSJwVLErWaVZg==",
+      "npm_integrity_verified": true,
+      "main_chunk": "chunk-MJYZGVM2.js",
+      "main_chunk_sha256": "f6378c7be79342c61dff8889d62896e76ae706a2135a7ef1e80a8bc645bec158",
+      "main_chunk_lines": 42744,
+      "bundled_sdk": [
+        "@modelcontextprotocol+client@2.4.0",
+        "@modelcontextprotocol+core@2.4.0"
+      ],
+      "bundle_sections": 122,
+      "path_functions": {
+        "handleOAuthUnauthorized": [
+          {
+            "line": 33027,
+            "lines": 10,
+            "bytes": 360,
+            "sha256": "7f5f5e79eac0b0d6bd47985ffb196973d3459f33574f7bab9bf225500fbe4cd5",
+            "sha256_generated_names_normalized": "7f5f5e79eac0b0d6bd47985ffb196973d3459f33574f7bab9bf225500fbe4cd5"
+          }
+        ],
+        "auth": [
+          {
+            "line": 33213,
+            "lines": 19,
+            "bytes": 866,
+            "sha256": "baed7e0b225a44010e8c0986f8c9fd3ea64a4c6ba0cfbc32c31039d09212767a",
+            "sha256_generated_names_normalized": "903becdff1cd95563b5045162160b7c5b2d1fd658796cd5d828deceacc20cf32"
+          }
+        ],
+        "authInternal": [
+          {
+            "line": 33238,
+            "lines": 167,
+            "bytes": 7890,
+            "sha256": "a0201f974729b9a4f6987cfbdea185097233c0199b54b8bfc91cfb6fe177394c",
+            "sha256_generated_names_normalized": "bca397e5961a2c7d3b64a1e2fcfff3cdd3191c40204ee01062c4f0e591765dd1"
+          }
+        ],
+        "extractWWWAuthenticateParams": [
+          {
+            "line": 33425,
+            "lines": 21,
+            "bytes": 841,
+            "sha256": "b3273df28c59c763a52956e8e06c5093be88168faa9f24e86fc86c0524e904e8",
+            "sha256_generated_names_normalized": "32dc5b3a8312ce6b637a8e50bdefe21cdd1ae6b4335a4999c35e76708dce4650"
+          }
+        ],
+        "extractFieldFromWwwAuth": [
+          {
+            "line": 33446,
+            "lines": 11,
+            "bytes": 391,
+            "sha256": "9fe2228f45b88e8b284d3510f4bc51bc301bfc2075f5d67d0ad7642499f30562",
+            "sha256_generated_names_normalized": "9fe2228f45b88e8b284d3510f4bc51bc301bfc2075f5d67d0ad7642499f30562"
+          }
+        ],
+        "discoverOAuthProtectedResourceMetadata": [
+          {
+            "line": 33457,
+            "lines": 17,
+            "bytes": 749,
+            "sha256": "22ea5cb9a2b224fa255bf51a31c90b74e652ab0bd0181400d2c3c433989b2217",
+            "sha256_generated_names_normalized": "22ea5cb9a2b224fa255bf51a31c90b74e652ab0bd0181400d2c3c433989b2217"
+          }
+        ],
+        "fetchWithCorsRetry": [
+          {
+            "line": 33474,
+            "lines": 15,
+            "bytes": 471,
+            "sha256": "37da99bc3060d8075eb360de103711e6a6a53209683bb4585718ee84a9018b5c",
+            "sha256_generated_names_normalized": "1e8defe3cd718cdbbe505c3e2997f27c21ed83c9ad05ac6fe10005bd8e646fb5"
+          }
+        ],
+        "tryMetadataDiscovery": [
+          {
+            "line": 33493,
+            "lines": 3,
+            "bytes": 175,
+            "sha256": "783c4e9d7460db04b15fd92ed67e0fa0cf3b2047bb9fe5b30ac2e4904eada2ae",
+            "sha256_generated_names_normalized": "783c4e9d7460db04b15fd92ed67e0fa0cf3b2047bb9fe5b30ac2e4904eada2ae"
+          }
+        ],
+        "discoverMetadataWithFallback": [
+          {
+            "line": 33501,
+            "lines": 14,
+            "bytes": 756,
+            "sha256": "92594741395b2d61c8788f60d16fccdfebb34ebe918a9ee81b58ec2ecea7cefd",
+            "sha256_generated_names_normalized": "92594741395b2d61c8788f60d16fccdfebb34ebe918a9ee81b58ec2ecea7cefd"
+          }
+        ],
+        "selectResourceURL": [
+          {
+            "line": 33414,
+            "lines": 10,
+            "bytes": 590,
+            "sha256": "f4edc823b0fef5aaa4e08645922d9598110d0cdd501362dfe88caae84aeb123b",
+            "sha256_generated_names_normalized": "f4edc823b0fef5aaa4e08645922d9598110d0cdd501362dfe88caae84aeb123b"
+          }
+        ],
+        "discoverOAuthServerInfo": [
+          {
+            "line": 33567,
+            "lines": 20,
+            "bytes": 905,
+            "sha256": "f427458147e11042edc45d1c54be7fb19029033d1892f0e8a36592c9fffe408c",
+            "sha256_generated_names_normalized": "d7232d857260e9dc62d89aac726d921763c3d504ae4f557a049528753f75b268"
+          }
+        ],
+        "parseWWWAuthenticateHeader": [
+          {
+            "line": 37918,
+            "lines": 33,
+            "bytes": 876,
+            "sha256": "fecbfbac97cf526ddf445ea3ab64ac82f41189d91c2866d59c7f9dc4a46fd1f0",
+            "sha256_generated_names_normalized": "fecbfbac97cf526ddf445ea3ab64ac82f41189d91c2866d59c7f9dc4a46fd1f0"
+          }
+        ],
+        "connectToRemoteServer": [
+          {
+            "line": 39504,
+            "lines": 224,
+            "bytes": 9585,
+            "sha256": "7f2f2e000a31fa8b77e1b7050343198733a3b73aa43a4d213cf65aa788cf2c62",
+            "sha256_generated_names_normalized": "8a4b53853c3c883e403f14ef139bcacb1951f93f90f7734d622da971c3b7a2a8"
+          }
+        ]
+      },
+      "path_function_sections": {
+        "handleOAuthUnauthorized": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "auth": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "authInternal": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "extractWWWAuthenticateParams": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "extractFieldFromWwwAuth": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "discoverOAuthProtectedResourceMetadata": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "fetchWithCorsRetry": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "tryMetadataDiscovery": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "discoverMetadataWithFallback": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "selectResourceURL": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "discoverOAuthServerInfo": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "parseWWWAuthenticateHeader": [
+          "src/lib/protected-resource-metadata.ts"
+        ],
+        "connectToRemoteServer": [
+          "src/lib/utils.ts"
+        ]
+      }
+    },
+    "0.18.1": {
+      "npm_published_utc": "2026-12-08T21:28:37.442Z",
+      "git_head": "794ad8c2c40d924bc03660e7ef09d0995a946e14",
+      "tarball_bytes": 471737,
+      "tarball_sha256": "d5530db54e8d69ac67cfe165851e84fb9bab2cb75b6208fa4e78c3d41e1ef025",
+      "tarball_sha512_sri": "sha512-HCVRy2i4Ax1RSZ7osTWmsyjAkFDndU5tlrRMAhKbJInR/NmRkI9Ccv8c1XbhNSCxx32gnPGILUaMWmxVWp4g8w==",
+      "npm_integrity_verified": true,
+      "main_chunk": "chunk-NYRGITIN.js",
+      "main_chunk_sha256": "48b8a7222232780e54135c7491d0f322538ce6eff47cb1bae9d6843e9dfaf11c",
+      "main_chunk_lines": 42752,
+      "bundled_sdk": [
+        "@modelcontextprotocol+client@2.4.0",
+        "@modelcontextprotocol+core@2.4.0"
+      ],
+      "bundle_sections": 122,
+      "path_functions": {
+        "handleOAuthUnauthorized": [
+          {
+            "line": 33027,
+            "lines": 10,
+            "bytes": 360,
+            "sha256": "7f5f5e79eac0b0d6bd47985ffb196973d3459f33574f7bab9bf225500fbe4cd5",
+            "sha256_generated_names_normalized": "7f5f5e79eac0b0d6bd47985ffb196973d3459f33574f7bab9bf225500fbe4cd5"
+          }
+        ],
+        "auth": [
+          {
+            "line": 33213,
+            "lines": 19,
+            "bytes": 866,
+            "sha256": "baed7e0b225a44010e8c0986f8c9fd3ea64a4c6ba0cfbc32c31039d09212767a",
+            "sha256_generated_names_normalized": "903becdff1cd95563b5045162160b7c5b2d1fd658796cd5d828deceacc20cf32"
+          }
+        ],
+        "authInternal": [
+          {
+            "line": 33238,
+            "lines": 167,
+            "bytes": 7890,
+            "sha256": "a0201f974729b9a4f6987cfbdea185097233c0199b54b8bfc91cfb6fe177394c",
+            "sha256_generated_names_normalized": "bca397e5961a2c7d3b64a1e2fcfff3cdd3191c40204ee01062c4f0e591765dd1"
+          }
+        ],
+        "extractWWWAuthenticateParams": [
+          {
+            "line": 33425,
+            "lines": 21,
+            "bytes": 841,
+            "sha256": "b3273df28c59c763a52956e8e06c5093be88168faa9f24e86fc86c0524e904e8",
+            "sha256_generated_names_normalized": "32dc5b3a8312ce6b637a8e50bdefe21cdd1ae6b4335a4999c35e76708dce4650"
+          }
+        ],
+        "extractFieldFromWwwAuth": [
+          {
+            "line": 33446,
+            "lines": 11,
+            "bytes": 391,
+            "sha256": "9fe2228f45b88e8b284d3510f4bc51bc301bfc2075f5d67d0ad7642499f30562",
+            "sha256_generated_names_normalized": "9fe2228f45b88e8b284d3510f4bc51bc301bfc2075f5d67d0ad7642499f30562"
+          }
+        ],
+        "discoverOAuthProtectedResourceMetadata": [
+          {
+            "line": 33457,
+            "lines": 17,
+            "bytes": 749,
+            "sha256": "22ea5cb9a2b224fa255bf51a31c90b74e652ab0bd0181400d2c3c433989b2217",
+            "sha256_generated_names_normalized": "22ea5cb9a2b224fa255bf51a31c90b74e652ab0bd0181400d2c3c433989b2217"
+          }
+        ],
+        "fetchWithCorsRetry": [
+          {
+            "line": 33474,
+            "lines": 15,
+            "bytes": 471,
+            "sha256": "37da99bc3060d8075eb360de103711e6a6a53209683bb4585718ee84a9018b5c",
+            "sha256_generated_names_normalized": "1e8defe3cd718cdbbe505c3e2997f27c21ed83c9ad05ac6fe10005bd8e646fb5"
+          }
+        ],
+        "tryMetadataDiscovery": [
+          {
+            "line": 33493,
+            "lines": 3,
+            "bytes": 175,
+            "sha256": "783c4e9d7460db04b15fd92ed67e0fa0cf3b2047bb9fe5b30ac2e4904eada2ae",
+            "sha256_generated_names_normalized": "783c4e9d7460db04b15fd92ed67e0fa0cf3b2047bb9fe5b30ac2e4904eada2ae"
+          }
+        ],
+        "discoverMetadataWithFallback": [
+          {
+            "line": 33501,
+            "lines": 14,
+            "bytes": 756,
+            "sha256": "92594741395b2d61c8788f60d16fccdfebb34ebe918a9ee81b58ec2ecea7cefd",
+            "sha256_generated_names_normalized": "92594741395b2d61c8788f60d16fccdfebb34ebe918a9ee81b58ec2ecea7cefd"
+          }
+        ],
+        "selectResourceURL": [
+          {
+            "line": 33414,
+            "lines": 10,
+            "bytes": 590,
+            "sha256": "f4edc823b0fef5aaa4e08645922d9598110d0cdd501362dfe88caae84aeb123b",
+            "sha256_generated_names_normalized": "f4edc823b0fef5aaa4e08645922d9598110d0cdd501362dfe88caae84aeb123b"
+          }
+        ],
+        "discoverOAuthServerInfo": [
+          {
+            "line": 33567,
+            "lines": 20,
+            "bytes": 905,
+            "sha256": "f427458147e11042edc45d1c54be7fb19029033d1892f0e8a36592c9fffe408c",
+            "sha256_generated_names_normalized": "d7232d857260e9dc62d89aac726d921763c3d504ae4f557a049528753f75b268"
+          }
+        ],
+        "parseWWWAuthenticateHeader": [
+          {
+            "line": 37918,
+            "lines": 33,
+            "bytes": 876,
+            "sha256": "fecbfbac97cf526ddf445ea3ab64ac82f41189d91c2866d59c7f9dc4a46fd1f0",
+            "sha256_generated_names_normalized": "fecbfbac97cf526ddf445ea3ab64ac82f41189d91c2866d59c7f9dc4a46fd1f0"
+          }
+        ],
+        "connectToRemoteServer": [
+          {
+            "line": 39512,
+            "lines": 224,
+            "bytes": 9585,
+            "sha256": "7f2f2e000a31fa8b77e1b7050343198733a3b73aa43a4d213cf65aa788cf2c62",
+            "sha256_generated_names_normalized": "8a4b53853c3c883e403f14ef139bcacb1951f93f90f7734d622da971c3b7a2a8"
+          }
+        ]
+      },
+      "path_function_sections": {
+        "handleOAuthUnauthorized": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "auth": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "authInternal": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "extractWWWAuthenticateParams": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "extractFieldFromWwwAuth": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "discoverOAuthProtectedResourceMetadata": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "fetchWithCorsRetry": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "tryMetadataDiscovery": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "discoverMetadataWithFallback": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "selectResourceURL": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "discoverOAuthServerInfo": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "parseWWWAuthenticateHeader": [
+          "src/lib/protected-resource-metadata.ts"
+        ],
+        "connectToRemoteServer": [
+          "src/lib/utils.ts"
+        ]
+      }
+    },
+    "0.18.2": {
+      "npm_published_utc": "2026-12-11T21:12:32.414Z",
+      "git_head": "4793ecf50cad5631575814324e617bac12cab52c",
+      "tarball_bytes": 471764,
+      "tarball_sha256": "e634c91e3adb0e8a033551b97410bbc66a05c3c915b0f6e2372ae95cb529176f",
+      "tarball_sha512_sri": "sha512-+vFIhvA4Cx0Ke/Tz86vXZ+1AWvdEn92VtZHZh+FNX6gyzCTcO8HX9MknShUjBMryrz0e+WjZjKuuiop2nECUNg==",
+      "npm_integrity_verified": true,
+      "main_chunk": "chunk-GUHDRQFG.js",
+      "main_chunk_sha256": "d41ef9f6bbc1eaef23a93d00843197687f03f936917d478608143a18e3756655",
+      "main_chunk_lines": 42752,
+      "bundled_sdk": [
+        "@modelcontextprotocol+client@2.4.0",
+        "@modelcontextprotocol+core@2.4.0"
+      ],
+      "bundle_sections": 122,
+      "path_functions": {
+        "handleOAuthUnauthorized": [
+          {
+            "line": 33027,
+            "lines": 10,
+            "bytes": 360,
+            "sha256": "7f5f5e79eac0b0d6bd47985ffb196973d3459f33574f7bab9bf225500fbe4cd5",
+            "sha256_generated_names_normalized": "7f5f5e79eac0b0d6bd47985ffb196973d3459f33574f7bab9bf225500fbe4cd5"
+          }
+        ],
+        "auth": [
+          {
+            "line": 33213,
+            "lines": 19,
+            "bytes": 866,
+            "sha256": "baed7e0b225a44010e8c0986f8c9fd3ea64a4c6ba0cfbc32c31039d09212767a",
+            "sha256_generated_names_normalized": "903becdff1cd95563b5045162160b7c5b2d1fd658796cd5d828deceacc20cf32"
+          }
+        ],
+        "authInternal": [
+          {
+            "line": 33238,
+            "lines": 167,
+            "bytes": 7890,
+            "sha256": "a0201f974729b9a4f6987cfbdea185097233c0199b54b8bfc91cfb6fe177394c",
+            "sha256_generated_names_normalized": "bca397e5961a2c7d3b64a1e2fcfff3cdd3191c40204ee01062c4f0e591765dd1"
+          }
+        ],
+        "extractWWWAuthenticateParams": [
+          {
+            "line": 33425,
+            "lines": 21,
+            "bytes": 841,
+            "sha256": "b3273df28c59c763a52956e8e06c5093be88168faa9f24e86fc86c0524e904e8",
+            "sha256_generated_names_normalized": "32dc5b3a8312ce6b637a8e50bdefe21cdd1ae6b4335a4999c35e76708dce4650"
+          }
+        ],
+        "extractFieldFromWwwAuth": [
+          {
+            "line": 33446,
+            "lines": 11,
+            "bytes": 391,
+            "sha256": "9fe2228f45b88e8b284d3510f4bc51bc301bfc2075f5d67d0ad7642499f30562",
+            "sha256_generated_names_normalized": "9fe2228f45b88e8b284d3510f4bc51bc301bfc2075f5d67d0ad7642499f30562"
+          }
+        ],
+        "discoverOAuthProtectedResourceMetadata": [
+          {
+            "line": 33457,
+            "lines": 17,
+            "bytes": 749,
+            "sha256": "22ea5cb9a2b224fa255bf51a31c90b74e652ab0bd0181400d2c3c433989b2217",
+            "sha256_generated_names_normalized": "22ea5cb9a2b224fa255bf51a31c90b74e652ab0bd0181400d2c3c433989b2217"
+          }
+        ],
+        "fetchWithCorsRetry": [
+          {
+            "line": 33474,
+            "lines": 15,
+            "bytes": 471,
+            "sha256": "37da99bc3060d8075eb360de103711e6a6a53209683bb4585718ee84a9018b5c",
+            "sha256_generated_names_normalized": "1e8defe3cd718cdbbe505c3e2997f27c21ed83c9ad05ac6fe10005bd8e646fb5"
+          }
+        ],
+        "tryMetadataDiscovery": [
+          {
+            "line": 33493,
+            "lines": 3,
+            "bytes": 175,
+            "sha256": "783c4e9d7460db04b15fd92ed67e0fa0cf3b2047bb9fe5b30ac2e4904eada2ae",
+            "sha256_generated_names_normalized": "783c4e9d7460db04b15fd92ed67e0fa0cf3b2047bb9fe5b30ac2e4904eada2ae"
+          }
+        ],
+        "discoverMetadataWithFallback": [
+          {
+            "line": 33501,
+            "lines": 14,
+            "bytes": 756,
+            "sha256": "92594741395b2d61c8788f60d16fccdfebb34ebe918a9ee81b58ec2ecea7cefd",
+            "sha256_generated_names_normalized": "92594741395b2d61c8788f60d16fccdfebb34ebe918a9ee81b58ec2ecea7cefd"
+          }
+        ],
+        "selectResourceURL": [
+          {
+            "line": 33414,
+            "lines": 10,
+            "bytes": 590,
+            "sha256": "f4edc823b0fef5aaa4e08645922d9598110d0cdd501362dfe88caae84aeb123b",
+            "sha256_generated_names_normalized": "f4edc823b0fef5aaa4e08645922d9598110d0cdd501362dfe88caae84aeb123b"
+          }
+        ],
+        "discoverOAuthServerInfo": [
+          {
+            "line": 33567,
+            "lines": 20,
+            "bytes": 905,
+            "sha256": "f427458147e11042edc45d1c54be7fb19029033d1892f0e8a36592c9fffe408c",
+            "sha256_generated_names_normalized": "d7232d857260e9dc62d89aac726d921763c3d504ae4f557a049528753f75b268"
+          }
+        ],
+        "parseWWWAuthenticateHeader": [
+          {
+            "line": 37918,
+            "lines": 33,
+            "bytes": 876,
+            "sha256": "fecbfbac97cf526ddf445ea3ab64ac82f41189d91c2866d59c7f9dc4a46fd1f0",
+            "sha256_generated_names_normalized": "fecbfbac97cf526ddf445ea3ab64ac82f41189d91c2866d59c7f9dc4a46fd1f0"
+          }
+        ],
+        "connectToRemoteServer": [
+          {
+            "line": 39512,
+            "lines": 224,
+            "bytes": 9585,
+            "sha256": "7f2f2e000a31fa8b77e1b7050343198733a3b73aa43a4d213cf65aa788cf2c62",
+            "sha256_generated_names_normalized": "8a4b53853c3c883e403f14ef139bcacb1951f93f90f7734d622da971c3b7a2a8"
+          }
+        ]
+      },
+      "path_function_sections": {
+        "handleOAuthUnauthorized": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "auth": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "authInternal": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "extractWWWAuthenticateParams": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "extractFieldFromWwwAuth": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "discoverOAuthProtectedResourceMetadata": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "fetchWithCorsRetry": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "tryMetadataDiscovery": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "discoverMetadataWithFallback": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "selectResourceURL": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "discoverOAuthServerInfo": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "parseWWWAuthenticateHeader": [
+          "src/lib/protected-resource-metadata.ts"
+        ],
+        "connectToRemoteServer": [
+          "src/lib/utils.ts"
+        ]
+      }
+    },
+    "0.18.3": {
+      "npm_published_utc": "2026-12-11T21:23:30.412Z",
+      "git_head": "fba89ef0d73f752017abbe1c089633386ad85d61",
+      "tarball_bytes": 472086,
+      "tarball_sha256": "3896176c253f8c6e9b7651ad0b39efc17782baa7927ff73e1b19a29dd8dbcffe",
+      "tarball_sha512_sri": "sha512-N1aGFmztrNtPHbjXvfSSYk5yZjwkNYX2fedKw+4mVIXkSb+Nz1flzxf2zzDQWu0cCjN4xX8/UrZFcpM/cADXRQ==",
+      "npm_integrity_verified": true,
+      "main_chunk": "chunk-UIRUY36E.js",
+      "main_chunk_sha256": "efa45acf4f0a9fa4cbc6a32dd9a7fca0482ec65644d0ca85bbf8888f3d2728f1",
+      "main_chunk_lines": 42752,
+      "bundled_sdk": [
+        "@modelcontextprotocol+client@2.4.0",
+        "@modelcontextprotocol+core@2.4.0"
+      ],
+      "bundle_sections": 122,
+      "path_functions": {
+        "handleOAuthUnauthorized": [
+          {
+            "line": 33027,
+            "lines": 10,
+            "bytes": 360,
+            "sha256": "7f5f5e79eac0b0d6bd47985ffb196973d3459f33574f7bab9bf225500fbe4cd5",
+            "sha256_generated_names_normalized": "7f5f5e79eac0b0d6bd47985ffb196973d3459f33574f7bab9bf225500fbe4cd5"
+          }
+        ],
+        "auth": [
+          {
+            "line": 33213,
+            "lines": 19,
+            "bytes": 866,
+            "sha256": "baed7e0b225a44010e8c0986f8c9fd3ea64a4c6ba0cfbc32c31039d09212767a",
+            "sha256_generated_names_normalized": "903becdff1cd95563b5045162160b7c5b2d1fd658796cd5d828deceacc20cf32"
+          }
+        ],
+        "authInternal": [
+          {
+            "line": 33238,
+            "lines": 167,
+            "bytes": 7890,
+            "sha256": "a0201f974729b9a4f6987cfbdea185097233c0199b54b8bfc91cfb6fe177394c",
+            "sha256_generated_names_normalized": "bca397e5961a2c7d3b64a1e2fcfff3cdd3191c40204ee01062c4f0e591765dd1"
+          }
+        ],
+        "extractWWWAuthenticateParams": [
+          {
+            "line": 33425,
+            "lines": 21,
+            "bytes": 841,
+            "sha256": "b3273df28c59c763a52956e8e06c5093be88168faa9f24e86fc86c0524e904e8",
+            "sha256_generated_names_normalized": "32dc5b3a8312ce6b637a8e50bdefe21cdd1ae6b4335a4999c35e76708dce4650"
+          }
+        ],
+        "extractFieldFromWwwAuth": [
+          {
+            "line": 33446,
+            "lines": 11,
+            "bytes": 391,
+            "sha256": "9fe2228f45b88e8b284d3510f4bc51bc301bfc2075f5d67d0ad7642499f30562",
+            "sha256_generated_names_normalized": "9fe2228f45b88e8b284d3510f4bc51bc301bfc2075f5d67d0ad7642499f30562"
+          }
+        ],
+        "discoverOAuthProtectedResourceMetadata": [
+          {
+            "line": 33457,
+            "lines": 17,
+            "bytes": 749,
+            "sha256": "22ea5cb9a2b224fa255bf51a31c90b74e652ab0bd0181400d2c3c433989b2217",
+            "sha256_generated_names_normalized": "22ea5cb9a2b224fa255bf51a31c90b74e652ab0bd0181400d2c3c433989b2217"
+          }
+        ],
+        "fetchWithCorsRetry": [
+          {
+            "line": 33474,
+            "lines": 15,
+            "bytes": 471,
+            "sha256": "37da99bc3060d8075eb360de103711e6a6a53209683bb4585718ee84a9018b5c",
+            "sha256_generated_names_normalized": "1e8defe3cd718cdbbe505c3e2997f27c21ed83c9ad05ac6fe10005bd8e646fb5"
+          }
+        ],
+        "tryMetadataDiscovery": [
+          {
+            "line": 33493,
+            "lines": 3,
+            "bytes": 175,
+            "sha256": "783c4e9d7460db04b15fd92ed67e0fa0cf3b2047bb9fe5b30ac2e4904eada2ae",
+            "sha256_generated_names_normalized": "783c4e9d7460db04b15fd92ed67e0fa0cf3b2047bb9fe5b30ac2e4904eada2ae"
+          }
+        ],
+        "discoverMetadataWithFallback": [
+          {
+            "line": 33501,
+            "lines": 14,
+            "bytes": 756,
+            "sha256": "92594741395b2d61c8788f60d16fccdfebb34ebe918a9ee81b58ec2ecea7cefd",
+            "sha256_generated_names_normalized": "92594741395b2d61c8788f60d16fccdfebb34ebe918a9ee81b58ec2ecea7cefd"
+          }
+        ],
+        "selectResourceURL": [
+          {
+            "line": 33414,
+            "lines": 10,
+            "bytes": 590,
+            "sha256": "f4edc823b0fef5aaa4e08645922d9598110d0cdd501362dfe88caae84aeb123b",
+            "sha256_generated_names_normalized": "f4edc823b0fef5aaa4e08645922d9598110d0cdd501362dfe88caae84aeb123b"
+          }
+        ],
+        "discoverOAuthServerInfo": [
+          {
+            "line": 33567,
+            "lines": 20,
+            "bytes": 905,
+            "sha256": "f427458147e11042edc45d1c54be7fb19029033d1892f0e8a36592c9fffe408c",
+            "sha256_generated_names_normalized": "d7232d857260e9dc62d89aac726d921763c3d504ae4f557a049528753f75b268"
+          }
+        ],
+        "parseWWWAuthenticateHeader": [
+          {
+            "line": 37918,
+            "lines": 33,
+            "bytes": 876,
+            "sha256": "fecbfbac97cf526ddf445ea3ab64ac82f41189d91c2866d59c7f9dc4a46fd1f0",
+            "sha256_generated_names_normalized": "fecbfbac97cf526ddf445ea3ab64ac82f41189d91c2866d59c7f9dc4a46fd1f0"
+          }
+        ],
+        "connectToRemoteServer": [
+          {
+            "line": 39512,
+            "lines": 224,
+            "bytes": 9585,
+            "sha256": "7f2f2e000a31fa8b77e1b7050343198733a3b73aa43a4d213cf65aa788cf2c62",
+            "sha256_generated_names_normalized": "8a4b53853c3c883e403f14ef139bcacb1951f93f90f7734d622da971c3b7a2a8"
+          }
+        ]
+      },
+      "path_function_sections": {
+        "handleOAuthUnauthorized": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "auth": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "authInternal": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "extractWWWAuthenticateParams": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "extractFieldFromWwwAuth": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "discoverOAuthProtectedResourceMetadata": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "fetchWithCorsRetry": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "tryMetadataDiscovery": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "discoverMetadataWithFallback": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "selectResourceURL": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "discoverOAuthServerInfo": [
+          "node_modules/.pnpm/@modelcontextprotocol+client@2.4.0/node_modules/@modelcontextprotocol/client/dist/public-CvV4ZHkX.mjs"
+        ],
+        "parseWWWAuthenticateHeader": [
+          "src/lib/protected-resource-metadata.ts"
+        ],
+        "connectToRemoteServer": [
+          "src/lib/utils.ts"
+        ]
+      }
+    }
+  },
+  "pairs": {
+    "0.16.0->0.16.1": {
+      "path_functions_compared": 13,
+      "path_functions_equal": 7,
+      "path_functions_equal_generated_names_normalized": 13,
+      "path_functions_not_equal": [
+        "auth",
+        "authInternal",
+        "connectToRemoteServer",
+        "discoverOAuthServerInfo",
+        "extractWWWAuthenticateParams",
+        "fetchWithCorsRetry"
+      ],
+      "path_functions_same_lines": false,
+      "bundle_sections_changed_first_party": [
+        "package.json",
+        "src/lib/authorization-server-metadata.ts",
+        "src/lib/coordination.ts",
+        "src/lib/mcp-auth-config.ts",
+        "src/lib/node-oauth-client-provider.ts",
+        "src/lib/open-browser.ts",
+        "src/lib/protected-resource-metadata.ts",
+        "src/lib/utils.ts"
+      ],
+      "bundle_sections_changed_other": [
+        "node_modules/.pnpm/@modelcontextprotocol+client@2.0.0/node_modules/@modelcontextprotocol/client/dist/ajvProvider-97rDpkRx.mjs",
+        "node_modules/.pnpm/@modelcontextprotocol+client@2.0.0/node_modules/@modelcontextprotocol/client/dist/index.mjs",
+        "node_modules/.pnpm/@modelcontextprotocol+client@2.0.0/node_modules/@modelcontextprotocol/client/dist/src-D_zzAWoS.mjs",
+        "node_modules/.pnpm/eventsource-parser@3.0.6/node_modules/eventsource-parser/dist/stream.js",
+        "node_modules/.pnpm/eventsource@3.0.7/node_modules/eventsource/dist/index.js"
+      ],
+      "bundle_sections_added_first_party": [],
+      "bundle_sections_added_other_count": 94,
+      "bundle_sections_removed_count": 78,
+      "bundled_sdk_equal": true
+    },
+    "0.16.1->0.16.2": {
+      "path_functions_compared": 13,
+      "path_functions_equal": 13,
+      "path_functions_equal_generated_names_normalized": 13,
+      "path_functions_not_equal": [],
+      "path_functions_same_lines": true,
+      "bundle_sections_changed_first_party": [
+        "package.json",
+        "src/lib/node-oauth-client-provider.ts",
+        "src/lib/utils.ts"
+      ],
+      "bundle_sections_changed_other": [],
+      "bundle_sections_added_first_party": [],
+      "bundle_sections_added_other_count": 0,
+      "bundle_sections_removed_count": 0,
+      "bundled_sdk_equal": true
+    },
+    "0.16.2->0.16.3": {
+      "path_functions_compared": 13,
+      "path_functions_equal": 13,
+      "path_functions_equal_generated_names_normalized": 13,
+      "path_functions_not_equal": [],
+      "path_functions_same_lines": true,
+      "bundle_sections_changed_first_party": [
+        "package.json",
+        "src/lib/utils.ts"
+      ],
+      "bundle_sections_changed_other": [],
+      "bundle_sections_added_first_party": [],
+      "bundle_sections_added_other_count": 0,
+      "bundle_sections_removed_count": 0,
+      "bundled_sdk_equal": true
+    },
+    "0.16.7->0.16.8": {
+      "path_functions_compared": 13,
+      "path_functions_equal": 13,
+      "path_functions_equal_generated_names_normalized": 13,
+      "path_functions_not_equal": [],
+      "path_functions_same_lines": true,
+      "bundle_sections_changed_first_party": [
+        "package.json",
+        "src/lib/node-oauth-client-provider.ts"
+      ],
+      "bundle_sections_changed_other": [],
+      "bundle_sections_added_first_party": [],
+      "bundle_sections_added_other_count": 0,
+      "bundle_sections_removed_count": 0,
+      "bundled_sdk_equal": true
+    },
+    "0.16.8->0.17.0": {
+      "path_functions_compared": 13,
+      "path_functions_equal": 12,
+      "path_functions_equal_generated_names_normalized": 12,
+      "path_functions_not_equal": [
+        "connectToRemoteServer"
+      ],
+      "path_functions_same_lines": false,
+      "bundle_sections_changed_first_party": [
+        "package.json",
+        "src/lib/coordination.ts",
+        "src/lib/node-oauth-client-provider.ts",
+        "src/lib/utils.ts"
+      ],
+      "bundle_sections_changed_other": [],
+      "bundle_sections_added_first_party": [],
+      "bundle_sections_added_other_count": 0,
+      "bundle_sections_removed_count": 0,
+      "bundled_sdk_equal": true
+    },
+    "0.17.0->0.17.1": {
+      "path_functions_compared": 13,
+      "path_functions_equal": 13,
+      "path_functions_equal_generated_names_normalized": 13,
+      "path_functions_not_equal": [],
+      "path_functions_same_lines": true,
+      "bundle_sections_changed_first_party": [
+        "package.json",
+        "src/lib/node-oauth-client-provider.ts"
+      ],
+      "bundle_sections_changed_other": [],
+      "bundle_sections_added_first_party": [],
+      "bundle_sections_added_other_count": 0,
+      "bundle_sections_removed_count": 0,
+      "bundled_sdk_equal": true
+    },
+    "0.17.2->0.17.3": {
+      "path_functions_compared": 13,
+      "path_functions_equal": 13,
+      "path_functions_equal_generated_names_normalized": 13,
+      "path_functions_not_equal": [],
+      "path_functions_same_lines": true,
+      "bundle_sections_changed_first_party": [
+        "package.json",
+        "src/lib/node-oauth-client-provider.ts"
+      ],
+      "bundle_sections_changed_other": [],
+      "bundle_sections_added_first_party": [],
+      "bundle_sections_added_other_count": 0,
+      "bundle_sections_removed_count": 0,
+      "bundled_sdk_equal": true
+    },
+    "0.17.3->0.17.4": {
+      "path_functions_compared": 13,
+      "path_functions_equal": 13,
+      "path_functions_equal_generated_names_normalized": 13,
+      "path_functions_not_equal": [],
+      "path_functions_same_lines": false,
+      "bundle_sections_changed_first_party": [
+        "package.json",
+        "src/lib/utils.ts"
+      ],
+      "bundle_sections_changed_other": [],
+      "bundle_sections_added_first_party": [],
+      "bundle_sections_added_other_count": 0,
+      "bundle_sections_removed_count": 0,
+      "bundled_sdk_equal": true
+    },
+    "0.17.4->0.17.5": {
+      "path_functions_compared": 13,
+      "path_functions_equal": 13,
+      "path_functions_equal_generated_names_normalized": 13,
+      "path_functions_not_equal": [],
+      "path_functions_same_lines": false,
+      "bundle_sections_changed_first_party": [
+        "package.json",
+        "src/lib/protocol-era.ts",
+        "src/lib/utils.ts"
+      ],
+      "bundle_sections_changed_other": [],
+      "bundle_sections_added_first_party": [],
+      "bundle_sections_added_other_count": 0,
+      "bundle_sections_removed_count": 0,
+      "bundled_sdk_equal": true
+    },
+    "0.17.5->0.18.0": {
+      "path_functions_compared": 13,
+      "path_functions_equal": 12,
+      "path_functions_equal_generated_names_normalized": 12,
+      "path_functions_not_equal": [
+        "connectToRemoteServer"
+      ],
+      "path_functions_same_lines": false,
+      "bundle_sections_changed_first_party": [
+        "package.json",
+        "src/lib/coordination.ts",
+        "src/lib/utils.ts"
+      ],
+      "bundle_sections_changed_other": [],
+      "bundle_sections_added_first_party": [
+        "src/lib/header-command.ts"
+      ],
+      "bundle_sections_added_other_count": 0,
+      "bundle_sections_removed_count": 0,
+      "bundled_sdk_equal": true
+    },
+    "0.18.1->0.18.2": {
+      "path_functions_compared": 13,
+      "path_functions_equal": 13,
+      "path_functions_equal_generated_names_normalized": 13,
+      "path_functions_not_equal": [],
+      "path_functions_same_lines": true,
+      "bundle_sections_changed_first_party": [
+        "package.json"
+      ],
+      "bundle_sections_changed_other": [],
+      "bundle_sections_added_first_party": [],
+      "bundle_sections_added_other_count": 0,
+      "bundle_sections_removed_count": 0,
+      "bundled_sdk_equal": true
+    },
+    "0.18.2->0.18.3": {
+      "path_functions_compared": 13,
+      "path_functions_equal": 13,
+      "path_functions_equal_generated_names_normalized": 13,
+      "path_functions_not_equal": [],
+      "path_functions_same_lines": true,
+      "bundle_sections_changed_first_party": [
+        "package.json"
+      ],
+      "bundle_sections_changed_other": [],
+      "bundle_sections_added_first_party": [],
+      "bundle_sections_added_other_count": 0,
+      "bundle_sections_removed_count": 0,
+      "bundled_sdk_equal": true
+    }
+  }
+}

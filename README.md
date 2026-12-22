@@ -35,10 +35,15 @@
   <a href="docs/research-2026-12-12/README.md">0.18.3 default-scenario assessment, 12 December 2026</a> ·
   <a href="docs/research-2026-12-12-stdin-watch/README.md">Standard input watch of 0.18.3 on Windows, 12 December 2026</a> ·
   <a href="docs/research-2026-12-17/README.md">0.18.4 and 0.19.0 default-scenario assessment, 17 December 2026</a> ·
+  <a href="docs/research-2026-12-22-f01-versions/README.md">F-01 across 0.1.32 to 0.19.0, release by release, 22 December 2026</a> ·
   <a href="https://github.com/playb0t/mcp-host-matrix">MCP Host Matrix, 25 October 2026</a> ·
   <a href="#advisory-index">Advisory index</a> ·
   <a href="https://playb0t.com">Impact ledger</a>
 </p>
+
+## F-01 release by release: 22 December 2026
+
+The published evidence for CVE-2026-51994 is brought into one table. The request path was observed at run time in 77 of the 84 stable releases from 0.1.32 to 0.19.0. In the other seven, 0.16.8 and 0.17.0 among them, the compared functions on the path are byte-identical to a release that ran. For this path the evidence-supported interval is `>=0.1.32, <=0.19.0`. The official records keep their published text and ranges. [Table, comparison data and limits](docs/research-2026-12-22-f01-versions/README.md).
 
 ## Research update: 17 December 2026
 

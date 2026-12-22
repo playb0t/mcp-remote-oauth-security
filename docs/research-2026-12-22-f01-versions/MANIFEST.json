@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "research_date": "2026-12-22",
+  "source_artifacts": {
+    "repo_base": "f77fae5055d433d1df05934b5d45040d7590c662",
+    "package_archive_sha256": {
+      "0.16.0": "72564c80fcfe6e15c459900ec796a7dc9ed7887f2c915076e3bd050e62ed27ea",
+      "0.16.1": "e70863727f02fd69e9b0149400e4e10c51c4c148c39c95a216b1f238f93ee051",
+      "0.16.2": "26f0ded3033295658d3f769940f45e0bc3cf3979dfc6ef94458550d3f83e4782",
+      "0.16.3": "3aa2cd2271b4d06a58b43cc0c16d843d999ffe8bc3ec38f4ec81a3fae87eb134",
+      "0.16.7": "5886c7cabf92199e4dfe9aa0f7cc5518d16e7907dc4b3bfcd7882874f9934582",
+      "0.16.8": "614cf58d670b3e98a8712f88e1ceacbc0c0e570f6f63241e1f5a265f4e389d0a",
+      "0.17.0": "cf6661e9e1f7f6345e144f02ee634c3517493446f0e4af4168df62743c726fa2",
+      "0.17.1": "c582f826f1442fc9e7b34440ebb86741e8aeb5a197a239a397bd7204a4b1e1f3",
+      "0.17.2": "13bc26baf203a87be0c839419ea226de34a41cdd8a01959a66d605f2b9e60f13",
+      "0.17.3": "63cafc6880a1d9fde2a1adb3c9f3f0f3e2a0defc405ef9f9f6f8f76bc1495639",
+      "0.17.4": "c471e54ccadf776bc633ea68c0bb7ead30623acff49b07c1e4f282069b119c16",
+      "0.17.5": "62e62894b8ef3de29df05d5f1bfb95dd709b93ef326e05fe8af5d51a94e63157",
+      "0.18.0": "8cd3aa9b167d29a5d92a468d36645094d470cfbf18126abae58b5f106d37d695",
+      "0.18.1": "d5530db54e8d69ac67cfe165851e84fb9bab2cb75b6208fa4e78c3d41e1ef025",
+      "0.18.2": "e634c91e3adb0e8a033551b97410bbc66a05c3c915b0f6e2372ae95cb529176f",
+      "0.18.3": "3896176c253f8c6e9b7651ad0b39efc17782baa7927ff73e1b19a29dd8dbcffe"
+    }
+  },
+  "files": [
+    {
+      "path": "data/static-chains.json",
+      "bytes": 133349,
+      "sha256": "476b09f13f390857d668937da4d3e2537a8f02b95df92e9ed6072290ef3972b5"
+    },
+    {
+      "path": "data/upstream-0168-0170.json",
+      "bytes": 2696,
+      "sha256": "e22234e5e05f19506865f7c542a33db14d406c42b73928ace28217fe85f0ced0"
+    },
+    {
+      "path": "data/versions.csv",
+      "bytes": 12122,
+      "sha256": "eab6850fb7b3222f7ba340150888a8dc36e5fbfa5423a693224e119d9db55cf3"
+    },
+    {
+      "path": "procedures/build_entry.py",
+      "bytes": 12427,
+      "sha256": "d4abccf2c8d7a70addb9089b1c4d5c1210ed7a4465cee5dfd44cae3d90400093"
+    },
+    {
+      "path": "procedures/fetch_and_compare.py",
+      "bytes": 10843,
+      "sha256": "ee3457ada8e24bb2ddf033c169cac2742c28834273141b1bba1f19a04a5a43c9"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6664,
+      "sha256": "03c4823bd40d643b83956dd9db3924e8617152ea88ee344d641410964c0a3985"
+    },
+    {
+      "path": "SUMMARY.json",
+      "bytes": 1527,
+      "sha256": "8ad8d5a0e14dd91c970356312fea47be8e37e48b24ff2df101f7dc1c8ed6199f"
+    }
+  ]
+}
