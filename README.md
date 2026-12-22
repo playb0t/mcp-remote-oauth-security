@@ -8,7 +8,7 @@
 
 <p align="center">
   <strong>Five published CVE records, all scored by CISA-ADP, up to 9.8 Critical.<br>
-  In the 19 November 2026 loopback runs, published CLI <code>0.16.7</code> reaches the server-selected metadata paths of CVE-2026-51994 and CVE-2026-51995; all seven original findings remain present.</strong>
+  In the 17 December 2026 runs, the observations for all seven original records were retained in the repeated default scenarios on mcp-remote <code>0.18.4</code> and <code>0.19.0</code>.</strong>
 </p>
 
 <p align="center">
@@ -174,6 +174,8 @@ The matrix assigns no severity and extends no CVE record. The records on the pac
 - **CISA KEV.** None of the five records is listed in the Known Exploited Vulnerabilities catalog as of 2026-10-04 (catalog of 1,734 entries); CISA's SSVC on all five records reads exploitation: none.
 
 </details>
+
+**Registry status, 22 December 2026.** On 21 December GitHub reviewed three of the five advisories in the GitHub Advisory Database: [GHSA-8rrr-xx35-4q6h](https://github.com/advisories/GHSA-8rrr-xx35-4q6h) (CVE-2026-51994), [GHSA-5wmf-76f4-cg47](https://github.com/advisories/GHSA-5wmf-76f4-cg47) (CVE-2026-51995) and [GHSA-4gh6-j99c-x6g2](https://github.com/advisories/GHSA-4gh6-j99c-x6g2) (CVE-2026-52001). The review took the package mappings proposed in pull requests [#10204](https://github.com/github/advisory-database/pull/10204), [#10205](https://github.com/github/advisory-database/pull/10205) and [#10208](https://github.com/github/advisory-database/pull/10208). Each advisory names the researcher as analyst, and each range ends at `0.1.38`. The reviewed GHSA-8rrr-xx35-4q6h lists the package under PyPI; pull request [#13057](https://github.com/github/advisory-database/pull/13057) proposes npm. The advisories of CVE-2026-51996 and CVE-2026-51997 remain unreviewed, with [#10206](https://github.com/github/advisory-database/pull/10206) and [#10207](https://github.com/github/advisory-database/pull/10207) open.
 
 Picked up: [agent-audit-kit v0.6.18](https://github.com/sattyamjjain/agent-audit-kit/releases/tag/v0.6.18) added CVE-2026-52001 to its mcp-remote rule within eight hours of the issue and credited the report. [UltraRAG](https://github.com/OpenBMB/UltraRAG/pull/538) fixed the remote-MCP launch reported in issue #537 within 27 hours and credited the report; the fixed path starts an unpinned `npx -y mcp-remote`, and [issue #541](https://github.com/OpenBMB/UltraRAG/issues/541) put the five records to the project the same day. [Supabase](https://github.com/supabase/supabase/pull/51646) merged the pull request that moves its Devin preset off the bridge to the client's native HTTP path, seven hours from opening to merge; the records went to the thread after the merge.
 
