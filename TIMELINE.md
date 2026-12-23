@@ -41,6 +41,7 @@
 | 2026-12-17 | [0.18.4 and 0.19.0 default-scenario assessment](docs/research-2026-12-17/README.md): observations retained for the seven original records on both releases. 0.18.4 rewrites the OAuth callback server; the bench saw it start and sent it no authorization code, so its handling of a code was not measured. |
 | 2026-12-21 | GitHub reviewed three of the five advisories in the GitHub Advisory Database from the researcher's package mappings: GHSA-8rrr-xx35-4q6h (CVE-2026-51994), GHSA-5wmf-76f4-cg47 (CVE-2026-51995) and GHSA-4gh6-j99c-x6g2 (CVE-2026-52001). Each range ends at `0.1.38`. The reviewed GHSA-8rrr-xx35-4q6h lists the package under PyPI; pull request [#13057](https://github.com/github/advisory-database/pull/13057) of 22 December proposes npm. The advisories of CVE-2026-51996 and CVE-2026-51997 remain unreviewed. |
 | 2026-12-22 | [F-01 across 0.1.32 to 0.19.0](docs/research-2026-12-22-f01-versions/README.md): the published evidence for CVE-2026-51994 in one table, release by release. The request path was observed at run time in 77 of the 84 stable releases. In the other seven, 0.16.8 and 0.17.0 among them, the compared functions on the path are byte-identical to a release that ran. |
+| 2026-12-23 | [0.19.1 default-scenario assessment](docs/research-2026-12-23/README.md): observations retained for the seven original records. The release changes how a refresh lease is written and which `--client-metadata-url` values are accepted; neither change was measured. |
 
 ## Coordination status
 

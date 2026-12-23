@@ -95,3 +95,7 @@ The 0.18.1 static package assessment of 9 December was written before the bench 
 ## 11 December 2026: pointers to the run that measured cookie handling and two launch options
 
 The 0.18.1 assessment and the 0.18.1 static package assessment of 9 December, and the root README updates of 9 December and 7 December, said that cookie handling, or the `--header-command` and `--no-oauth` options, remain unmeasured. Each now says what was not measured in that run and points to the run of 11 December, which measured it. The recorded outcomes of 9 December and 7 December are unchanged.
+
+## 23 December 2026: where the releases after disclosure were built
+
+The responsible-disclosure summary in the root README said that releases from `0.1.39` on were published from `punkpeye/mcp-remote`. npm provenance names `geelen/mcp-remote` as the build repository of `0.1.39` (21 August 2026) through `0.2.4` (25 August 2026); the first release built in `punkpeye/mcp-remote` is `0.2.5` (26 August 2026). The summary now says so. The findings, the evidence classes and the CVE records are unchanged.

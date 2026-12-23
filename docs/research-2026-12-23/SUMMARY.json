@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "research_date": "2026-12-23",
+  "readback_date": "2026-12-23",
+  "independent_readbacks": 2,
+  "baseline": {
+    "version": "0.19.0",
+    "npm_published_utc": "2026-12-17T06:54:18.639Z",
+    "git_head": "a59993b3012a0972a9c9a3d2ae9588e26834ebcb",
+    "archive_sha256": "438d2287ac305c2fc80e48b6ec8c34932d5539f5c44de1d43c8c93e50f95d585",
+    "npm_integrity_verified": true,
+    "installed_undici": "7.30.5"
+  },
+  "candidates": [
+    {
+      "version": "0.19.1",
+      "npm_published_utc": "2026-12-23T02:43:15.789Z",
+      "git_head": "b6479fda24ab5b365bc7b1d98896d4caff00dbf0",
+      "archive_sha256": "da90bb898bcc7a8cc965b7cd16f360cfdbd2a8902de5ab94624416b28ea7abdd",
+      "npm_integrity_verified": true,
+      "installed_undici": "7.30.5",
+      "runtime_run": true
+    }
+  ],
+  "upstream": {
+    "pull_requests": [
+      425,
+      428
+    ],
+    "npm_dependency_declaration_changed": false,
+    "bundled_sdk_changed": false,
+    "helper_bodies_compared": 12,
+    "helper_bodies_identical": 12,
+    "first_party_sections_changed": [
+      "src/lib/mcp-auth-config.ts",
+      "src/lib/utils.ts"
+    ],
+    "main_bundle_lines_added": 32,
+    "main_bundle_lines_removed": 8
+  },
+  "comparison": {
+    "completed_pairs": 22,
+    "pairs_against_the_package": 16,
+    "bench_self_check_pairs": 6,
+    "default_scenarios_only": true,
+    "pairs_with_a_result_on_both_sides": 22,
+    "pairs_not_compared": 0,
+    "pairs_equal_as_saved": 20,
+    "seven_bounded_observations_retained": true,
+    "records": [
+      "F-01",
+      "F-02",
+      "F-04",
+      "F-08",
+      "F-09",
+      "F-10",
+      "F-11"
+    ],
+    "verdict_totals": {
+      "v2": {
+        "PASS": 13,
+        "FAIL": 2,
+        "INCONCLUSIVE": 3
+      },
+      "cache-r2": {
+        "FAIL": 2,
+        "INCONCLUSIVE": 1
+      },
+      "cache-r3": {
+        "FAIL": 2,
+        "PASS": 1
+      },
+      "cache-r4-scope": {
+        "FAIL": 2,
+        "PASS": 1
+      }
+    }
+  },
+  "f08_log_review": {
+    "saved_pairs": 3,
+    "matched_recording_outcomes": 3,
+    "stderr_window_characters": 2500,
+    "record_poll_ms": 50,
+    "link_local_log_lines_before_stop": {
+      "0.18.3": 17,
+      "0.19.0": 14,
+      "0.19.1": 15
+    },
+    "stderr_tails_equal_after_masking": {
+      "loopback": true,
+      "link-local": false,
+      "script": false
+    }
+  },
+  "f11_log_review": {
+    "saved_pairs": 4,
+    "all_equal_after_normalization": true,
+    "cross_origin_bearer_transfer_observed": false
+  },
+  "cache_r4_scope": {
+    "path": "proactive_refresh",
+    "cases": 3,
+    "token_endpoint_requests_per_case": 2,
+    "recorded_policy_violations_by_case": [
+      4,
+      4,
+      0
+    ]
+  },
+  "not_measured": [
+    "refresh lease under contention between two processes",
+    "--client-metadata-url validation",
+    "authorization code handling by the rewritten callback server",
+    "--instructions-file",
+    "-32602 answer for an ignored tool",
+    "byte order mark in header and JSON argument files",
+    "standard input watch",
+    "cookie handling",
+    "--header-command",
+    "--no-oauth",
+    "--header-command-timeout",
+    "optional flags of earlier releases",
+    "entry points without OAuth",
+    "HTTP server URL on the IPv6 loopback address",
+    "clean install of the release",
+    "SDK sign-in fallback after a refused refresh",
+    "modern response-stream cancellation",
+    "sign-in midway through a session",
+    "pending-browser-tab limit",
+    "npm provenance attestations"
+  ],
+  "hardening_classification_retained": [
+    "F-04",
+    "F-11"
+  ],
+  "author": "Alex Gercog"
+}
