@@ -47,10 +47,11 @@
     ],
     "main_bundle_lines_added": 191,
     "main_bundle_lines_removed": 13,
-    "proxy_lines_added": 5,
-    "proxy_lines_removed": 3,
-    "client_lines_added": 2,
-    "client_lines_removed": 1
+    "proxy_lines_added": 6,
+    "proxy_lines_removed": 4,
+    "client_lines_added": 3,
+    "client_lines_removed": 2,
+    "entry_file_line_counts_include": "the import of the renamed main bundle file, one line added and one removed in each entry file"
   },
   "comparison": {
     "completed_pairs": 22,
@@ -60,6 +61,9 @@
     "pairs_with_a_result_on_both_sides": 22,
     "pairs_not_compared": 0,
     "pairs_equal_as_saved": 20,
+    "summary_unit": "the last line each series saved",
+    "summaries_identical_as_saved": 16,
+    "summaries_equal_apart_from_the_release_number_in_the_series_name": 4,
     "seven_bounded_observations_retained": true,
     "records": [
       "F-01",
@@ -117,7 +121,10 @@
       "0.19.1": 91,
       "0.20.0": 90
     },
-    "transport_strategy_of_the_cases": "http-only"
+    "cases_of_the_shared_series_that_open_a_connection": 12,
+    "their_transport_strategy": "http-only",
+    "cases_of_the_shared_series_that_open_no_connection": 6,
+    "control_case_entry_point": "the published CLI, dist/proxy.js"
   },
   "f08_log_review": {
     "saved_pairs": 3,

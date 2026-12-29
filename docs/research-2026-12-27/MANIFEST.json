@@ -10,13 +10,13 @@
   "files": [
     {
       "path": "README.md",
-      "bytes": 8763,
-      "sha256": "797e5fb51e4989b55e573c710d9006b7be1d0f8fb88898cfa2e31ffb43a5e3b5"
+      "bytes": 9042,
+      "sha256": "c374d5616928d6c2794a76c1a0f1039b6e7d5c8b1dab1911319efb3195b020b2"
     },
     {
       "path": "SUMMARY.json",
-      "bytes": 4956,
-      "sha256": "2095ee816105e5c9ccddd970a0da16ff0d9a4ca2cecde7ec478201632f962846"
+      "bytes": 5444,
+      "sha256": "9f941c440de37a95a939a1c68cb9936427d0e23324297ac9179e6bd36f9fc9e5"
     }
   ]
 }

@@ -31,7 +31,7 @@ All 22 paired series completed with exit code 0: sixteen against the package and
 | F-10 | The two metadata redirect cases retained their outcomes. In the same-origin control the second origin again received no request. | The result covers the three recorded comparison cases. |
 | F-11 | All four rows of the original transport procedure matched after normalization. No cross-origin Bearer transfer was observed in those rows. | The hardening classification remains in place. The result covers the tested transport. |
 
-The comparison counts a series as matching only when both runs hold a result for it. All 22 series hold one on both sides. Twenty summaries are equal as saved; the two original procedures, F-08 and F-11, differ in ports and version strings and are compared after normalization in the table.
+The comparison counts a series as matching only when both runs hold a result for it. All 22 series hold one on both sides. Twenty summaries, the last line each series saved, are equal as saved, four of them apart from the release number in the series name; the two original procedures, F-08 and F-11, differ in ports and version strings and are compared after normalization in the table.
 
 ## The stderr tail in F-08
 

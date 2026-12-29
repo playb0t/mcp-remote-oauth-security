@@ -46,6 +46,9 @@
     "pairs_with_a_result_on_both_sides": 22,
     "pairs_not_compared": 0,
     "pairs_equal_as_saved": 20,
+    "summary_unit": "the last line each series saved",
+    "summaries_identical_as_saved": 16,
+    "summaries_equal_apart_from_the_release_number_in_the_series_name": 4,
     "seven_bounded_observations_retained": true,
     "records": [
       "F-01",
