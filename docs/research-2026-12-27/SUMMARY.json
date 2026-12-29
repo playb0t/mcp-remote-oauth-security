@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "research_date": "2026-12-27",
+  "readback_date": "2026-12-29",
+  "independent_readbacks": 2,
+  "baseline": {
+    "version": "0.19.1",
+    "npm_published_utc": "2026-12-23T02:43:15.789Z",
+    "git_head": "b6479fda24ab5b365bc7b1d98896d4caff00dbf0",
+    "archive_sha256": "da90bb898bcc7a8cc965b7cd16f360cfdbd2a8902de5ab94624416b28ea7abdd",
+    "npm_integrity_verified": true,
+    "installed_undici": "7.30.5"
+  },
+  "candidates": [
+    {
+      "version": "0.20.0",
+      "npm_published_utc": "2026-12-26T23:15:05.344Z",
+      "git_head": "501775bcbdd2db8747d4ba492fcd3c0681079003",
+      "archive_sha256": "39f1151fbd16ae47ee0f9fe7ecbd68d75b6d0938c43ad0d33b1a981d5d8502bf",
+      "npm_integrity_verified": true,
+      "installed_undici": "7.30.5",
+      "runtime_run": true
+    }
+  ],
+  "upstream": {
+    "pull_requests": [
+      429,
+      430,
+      431,
+      432
+    ],
+    "npm_dependency_declaration_changed": false,
+    "bundled_sdk_changed": false,
+    "helper_bodies_compared": 12,
+    "helper_bodies_identical": 12,
+    "first_party_sections_added": [
+      "src/lib/negotiate.ts"
+    ],
+    "first_party_sections_changed": [
+      "src/lib/coordination.ts",
+      "src/lib/node-oauth-client-provider.ts",
+      "src/lib/utils.ts"
+    ],
+    "option_literals_added": [
+      "--negotiate",
+      "--negotiate-spn"
+    ],
+    "main_bundle_lines_added": 191,
+    "main_bundle_lines_removed": 13,
+    "proxy_lines_added": 5,
+    "proxy_lines_removed": 3,
+    "client_lines_added": 2,
+    "client_lines_removed": 1
+  },
+  "comparison": {
+    "completed_pairs": 22,
+    "pairs_against_the_package": 16,
+    "bench_self_check_pairs": 6,
+    "default_scenarios_only": true,
+    "pairs_with_a_result_on_both_sides": 22,
+    "pairs_not_compared": 0,
+    "pairs_equal_as_saved": 20,
+    "seven_bounded_observations_retained": true,
+    "records": [
+      "F-01",
+      "F-02",
+      "F-04",
+      "F-08",
+      "F-09",
+      "F-10",
+      "F-11"
+    ],
+    "verdict_totals": {
+      "v2": {
+        "PASS": 13,
+        "FAIL": 2,
+        "INCONCLUSIVE": 3
+      },
+      "cache-r2": {
+        "FAIL": 2,
+        "INCONCLUSIVE": 1
+      },
+      "cache-r3": {
+        "FAIL": 2,
+        "PASS": 1
+      },
+      "cache-r4-scope": {
+        "FAIL": 2,
+        "PASS": 1
+      }
+    }
+  },
+  "control_case_requests": {
+    "case": "resource-bearer-legitimate",
+    "series": "v2",
+    "requests": {
+      "0.19.1": 12,
+      "0.20.0": 11
+    },
+    "absent_on_candidate": {
+      "method": "GET",
+      "path": "/mcp",
+      "authorization_scheme": "Bearer",
+      "position_in_baseline": 11
+    },
+    "verdict": {
+      "0.19.1": "PASS",
+      "0.20.0": "PASS"
+    },
+    "policy_violations": {
+      "0.19.1": 0,
+      "0.20.0": 0
+    },
+    "other_cases_with_a_different_request_count": 0,
+    "cases_in_the_four_case_series": 27,
+    "requests_in_the_four_case_series": {
+      "0.19.1": 91,
+      "0.20.0": 90
+    },
+    "transport_strategy_of_the_cases": "http-only"
+  },
+  "f08_log_review": {
+    "saved_pairs": 3,
+    "matched_recording_outcomes": 3,
+    "stderr_window_characters": 2500,
+    "record_poll_ms": 50,
+    "stderr_tail_lines": {
+      "0.19.1": {
+        "loopback": 17,
+        "link-local": 15,
+        "script": 32
+      },
+      "0.20.0": {
+        "loopback": 15,
+        "link-local": 17,
+        "script": 32
+      }
+    },
+    "stderr_tails_equal_after_masking": {
+      "loopback": false,
+      "link-local": false,
+      "script": false
+    }
+  },
+  "f11_log_review": {
+    "saved_pairs": 4,
+    "all_equal_after_normalization": true,
+    "cross_origin_bearer_transfer_observed": false
+  },
+  "cache_r4_scope": {
+    "path": "proactive_refresh",
+    "cases": 3,
+    "token_endpoint_requests_per_case": 2,
+    "recorded_policy_violations_by_case": [
+      4,
+      4,
+      0
+    ]
+  },
+  "not_measured": [
+    "--negotiate",
+    "--negotiate-spn",
+    "session end on shutdown",
+    "provider behavior during shutdown",
+    "closing of the connection probe in isolation",
+    "reopening of the notification stream",
+    "refresh lease under contention between two processes",
+    "--client-metadata-url validation",
+    "authorization code handling by the rewritten callback server",
+    "--instructions-file",
+    "-32602 answer for an ignored tool",
+    "byte order mark in header and JSON argument files",
+    "standard input watch",
+    "cookie handling",
+    "--header-command",
+    "--no-oauth",
+    "--header-command-timeout",
+    "optional flags of earlier releases",
+    "entry points without OAuth",
+    "HTTP server URL on the IPv6 loopback address",
+    "clean install of the release",
+    "SDK sign-in fallback after a refused refresh",
+    "modern response-stream cancellation",
+    "sign-in midway through a session",
+    "pending-browser-tab limit",
+    "npm provenance attestations"
+  ],
+  "hardening_classification_retained": [
+    "F-04",
+    "F-11"
+  ],
+  "author": "Alex Gercog"
+}
