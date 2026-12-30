@@ -8,13 +8,13 @@
 
 <p align="center">
   <strong>Five published CVE records, all scored by CISA-ADP, up to 9.8 Critical.<br>
-  In the 27 December 2026 run, the observations for all seven original records were retained in the repeated default scenarios on mcp-remote <code>0.20.0</code>.</strong>
+  In the 30 December 2026 runs, the observations for all seven original records were retained in the repeated default scenarios on mcp-remote <code>0.20.1</code>, <code>0.20.2</code>, <code>0.21.0</code> and <code>0.21.1</code>.</strong>
 </p>
 
 <p align="center">
   <a href="#advisory-index"><img alt="CVE records" src="https://img.shields.io/badge/CVE_records-5-b91c1c"></a>
   <a href="#advisory-index"><img alt="CISA-ADP score" src="https://img.shields.io/badge/CISA--ADP-up_to_9.8_Critical-f59e0b"></a>
-  <a href="docs/research-2026-12-27/README.md"><img alt="Default scenarios assessed" src="https://img.shields.io/badge/default_scenarios-0.20.0_(27_Dec_2026)-8b5cf6"></a>
+  <a href="docs/research-2026-12-30/README.md"><img alt="Default scenarios assessed" src="https://img.shields.io/badge/default_scenarios-0.21.1_(30_Dec_2026)-8b5cf6"></a>
   <a href="CORRECTIONS.md"><img alt="Latest release" src="https://img.shields.io/badge/release-v1.0.2-58a6ff"></a>
   <a href="https://playb0t.com"><img alt="Impact record" src="https://img.shields.io/badge/impact_record-playb0t.com-0f766e"></a>
 </p>
@@ -38,10 +38,15 @@
   <a href="docs/research-2026-12-22-f01-versions/README.md">F-01 across 0.1.32 to 0.19.0, release by release, 22 December 2026</a> ·
   <a href="docs/research-2026-12-23/README.md">0.19.1 default-scenario assessment, 23 December 2026</a> ·
   <a href="docs/research-2026-12-27/README.md">0.20.0 default-scenario assessment, 27 December 2026</a> ·
+  <a href="docs/research-2026-12-30/README.md">0.20.1, 0.20.2, 0.21.0 and 0.21.1 default-scenario assessment, 30 December 2026</a> ·
   <a href="https://github.com/playb0t/mcp-host-matrix">MCP Host Matrix, 25 October 2026</a> ·
   <a href="#advisory-index">Advisory index</a> ·
   <a href="https://playb0t.com">Impact ledger</a>
 </p>
+
+## Research update: 30 December 2026
+
+The observations for all seven original records were retained in the repeated default scenarios on mcp-remote 0.20.1, 0.20.2, 0.21.0 and 0.21.1, all published on 29 December. Three of the releases change what the proxy does when the server replaces a session: 0.20.1 repeats refused requests on the new session, 0.20.2 repeats resource subscriptions and the log level there, and 0.21.1 closes the notification stream of the old one. In the modern protocol mode over HTTP, 0.21.0 copies tool arguments marked with `x-mcp-header` into `Mcp-Param-` request headers. The saved records hold no replaced session, and the fixtures define no tool, so none of the four changes was measured. All twelve helper bodies compared are byte-identical to 0.20.0. The four release notes name none of the five published CVE records. [Assessment, results and limits](docs/research-2026-12-30/README.md).
 
 ## Research update: 27 December 2026
 
@@ -191,9 +196,9 @@ Picked up: [agent-audit-kit v0.6.18](https://github.com/sattyamjjain/agent-audit
 
 ## Responsible-disclosure summary
 
-The private advisory was submitted on 17 February 2026 and the findings revalidated on 3 May 2026 after no maintainer response or new release; the reviewed and revalidated commit is `02619aff36e79803d7c894e8c8ae7b34b2d11f8c` (`0.1.38`). Public disclosure on 31 July 2026 followed an extended coordination period. Since disclosure, releases `0.1.39` (21 August 2026) through `0.20.0` (26 December 2026) were published. npm provenance names `geelen/mcp-remote` as the build repository through `0.2.4` (25 August 2026) and `punkpeye/mcp-remote` from `0.2.5` (26 August 2026), where the repository moved; the CVE records name it `geelen mcp-remote`, and the `geelen` URLs redirect. The earlier [CVE-2025-6514](https://nvd.nist.gov/vuln/detail/CVE-2025-6514) fixed command injection in the browser-launch path in `0.1.16`; this repository documents the adjacent trust-boundary findings.
+The private advisory was submitted on 17 February 2026 and the findings revalidated on 3 May 2026 after no maintainer response or new release; the reviewed and revalidated commit is `02619aff36e79803d7c894e8c8ae7b34b2d11f8c` (`0.1.38`). Public disclosure on 31 July 2026 followed an extended coordination period. Since disclosure, releases `0.1.39` (21 August 2026) through `0.21.1` (29 December 2026) were published. npm provenance names `geelen/mcp-remote` as the build repository through `0.2.4` (25 August 2026) and `punkpeye/mcp-remote` from `0.2.5` (26 August 2026), where the repository moved; the CVE records name it `geelen mcp-remote`, and the `geelen` URLs redirect. The earlier [CVE-2025-6514](https://nvd.nist.gov/vuln/detail/CVE-2025-6514) fixed command injection in the browser-launch path in `0.1.16`; this repository documents the adjacent trust-boundary findings.
 
-The latest default-scenario assessment covers `0.20.0` on 27 December 2026. [Assessment, results and limits](docs/research-2026-12-27/README.md). The [19 November assessment](docs/research-2026-11-19/README.md) documents the two cache changes measured on `0.16.7`.
+The latest default-scenario assessment covers `0.20.1`, `0.20.2`, `0.21.0` and `0.21.1` on 30 December 2026. [Assessment, results and limits](docs/research-2026-12-30/README.md). The [19 November assessment](docs/research-2026-11-19/README.md) documents the two cache changes measured on `0.16.7`.
 
 [Full timeline](TIMELINE.md) · [Scope and version corrections](CORRECTIONS.md) · [Publication corrections and upstream routing](SECURITY.md)
 

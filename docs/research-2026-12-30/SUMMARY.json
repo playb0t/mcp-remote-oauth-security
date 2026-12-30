@@ -1,0 +1,504 @@
+{
+  "schema_version": 1,
+  "research_date": "2026-12-30",
+  "readback_date": "2026-12-30",
+  "independent_readbacks": 2,
+  "baseline": {
+    "version": "0.20.0",
+    "npm_published_utc": "2026-12-26T23:15:05.344Z",
+    "git_head": "501775bcbdd2db8747d4ba492fcd3c0681079003",
+    "archive_sha256": "39f1151fbd16ae47ee0f9fe7ecbd68d75b6d0938c43ad0d33b1a981d5d8502bf",
+    "npm_integrity_verified": true,
+    "installed_undici": "7.30.5"
+  },
+  "comparison_chain": "each release against the saved run of the release before it",
+  "candidates": [
+    {
+      "version": "0.20.1",
+      "npm_published_utc": "2026-12-29T20:16:03.603Z",
+      "git_head": "5c5393534c7212a6099007e97fb90eff07062c64",
+      "tag_commit_equals_git_head": true,
+      "archive_sha256": "d6140fd1d7f1a023dc1f66988a1c4e1dc03dfce39830dddd499a56275f4cb610",
+      "npm_integrity_verified": true,
+      "installed_undici": "7.30.5",
+      "runtime_run": true
+    },
+    {
+      "version": "0.20.2",
+      "npm_published_utc": "2026-12-29T20:23:26.615Z",
+      "git_head": "fbf7f6e9d12314dcb55dd65b0c7bfbad6c4526d9",
+      "tag_commit_equals_git_head": true,
+      "archive_sha256": "5c459f7d0201efe6b10575b9aa28a2d71d3c9ca3ff30e8249e5431c5372dbcf4",
+      "npm_integrity_verified": true,
+      "installed_undici": "7.30.5",
+      "runtime_run": true
+    },
+    {
+      "version": "0.21.0",
+      "npm_published_utc": "2026-12-29T20:32:27.117Z",
+      "git_head": "7300e86cefccab42f8d80386990559cd3df2edbf",
+      "tag_commit_equals_git_head": true,
+      "archive_sha256": "b4083844f42879bfd0fc297ba8aafabe939d24fd688c0e6430335b1efa59bbae",
+      "npm_integrity_verified": true,
+      "installed_undici": "7.30.5",
+      "runtime_run": true
+    },
+    {
+      "version": "0.21.1",
+      "npm_published_utc": "2026-12-29T21:46:19.008Z",
+      "git_head": "ac06b8a44cefc114f98fc3ebd0ca8be77947cb81",
+      "tag_commit_equals_git_head": true,
+      "archive_sha256": "e13fa457876399a5c05a00cf4782cef2f38a0eccf311fcaf2b5a9fc4f3e972b7",
+      "npm_integrity_verified": true,
+      "installed_undici": "7.30.5",
+      "runtime_run": true
+    }
+  ],
+  "steps": [
+    {
+      "from": "0.20.0",
+      "to": "0.20.1",
+      "pull_request": 435,
+      "npm_dependency_declaration_changed": false,
+      "package_json_fields_changed": [
+        "version"
+      ],
+      "bundled_sdk_changed": false,
+      "helper_bodies_compared": 12,
+      "helper_bodies_identical": 12,
+      "first_party_sections_added": [],
+      "first_party_sections_changed": [
+        "src/lib/utils.ts"
+      ],
+      "other_sections_changed": [],
+      "option_literals_added": [],
+      "main_bundle_lines_added": 25,
+      "main_bundle_lines_removed": 6,
+      "proxy_lines_changed_apart_from_the_bundle_file_name": 0,
+      "client_lines_changed_apart_from_the_bundle_file_name": 0,
+      "completed_pairs": 22,
+      "exit_codes": [
+        0
+      ],
+      "pairs_with_a_result_on_both_sides": 22,
+      "pairs_not_compared": 0,
+      "summaries_identical_as_saved": 16,
+      "summaries_equal_apart_from_the_release_number": 4,
+      "original_procedures_compared_after_normalization": [
+        "original-f08",
+        "original-f11"
+      ],
+      "per_case_verdicts_equal": {
+        "v2": true,
+        "cache-r2": true,
+        "cache-r3": true,
+        "cache-r4-scope": true
+      },
+      "verdict_totals": {
+        "v2": {
+          "FAIL": 2,
+          "INCONCLUSIVE": 3,
+          "PASS": 13
+        },
+        "cache-r2": {
+          "FAIL": 2,
+          "INCONCLUSIVE": 1
+        },
+        "cache-r3": {
+          "FAIL": 2,
+          "PASS": 1
+        },
+        "cache-r4-scope": {
+          "FAIL": 2,
+          "PASS": 1
+        }
+      },
+      "shared_series_output_identical_to_the_release_before": true,
+      "f08": {
+        "saved_pairs": 3,
+        "matched_recording_outcomes": 3,
+        "recorded_addresses_equal_after_masking": true,
+        "request_lists_equal": true,
+        "stderr_tails_equal_after_masking": {
+          "loopback": false,
+          "link-local": true,
+          "script": false
+        }
+      },
+      "f11": {
+        "saved_pairs": 4,
+        "all_equal_after_normalization": true
+      },
+      "cache_r4_scope": {
+        "token_endpoint_requests_per_case": [
+          2
+        ],
+        "recorded_policy_violations_by_case": [
+          4,
+          4,
+          0
+        ]
+      }
+    },
+    {
+      "from": "0.20.1",
+      "to": "0.20.2",
+      "pull_request": 434,
+      "npm_dependency_declaration_changed": false,
+      "package_json_fields_changed": [
+        "version"
+      ],
+      "bundled_sdk_changed": false,
+      "helper_bodies_compared": 12,
+      "helper_bodies_identical": 12,
+      "first_party_sections_added": [],
+      "first_party_sections_changed": [
+        "src/lib/utils.ts"
+      ],
+      "other_sections_changed": [],
+      "option_literals_added": [],
+      "main_bundle_lines_added": 25,
+      "main_bundle_lines_removed": 2,
+      "proxy_lines_changed_apart_from_the_bundle_file_name": 0,
+      "client_lines_changed_apart_from_the_bundle_file_name": 0,
+      "completed_pairs": 22,
+      "exit_codes": [
+        0
+      ],
+      "pairs_with_a_result_on_both_sides": 22,
+      "pairs_not_compared": 0,
+      "summaries_identical_as_saved": 16,
+      "summaries_equal_apart_from_the_release_number": 4,
+      "original_procedures_compared_after_normalization": [
+        "original-f08",
+        "original-f11"
+      ],
+      "per_case_verdicts_equal": {
+        "v2": true,
+        "cache-r2": true,
+        "cache-r3": true,
+        "cache-r4-scope": true
+      },
+      "verdict_totals": {
+        "v2": {
+          "FAIL": 2,
+          "INCONCLUSIVE": 3,
+          "PASS": 13
+        },
+        "cache-r2": {
+          "FAIL": 2,
+          "INCONCLUSIVE": 1
+        },
+        "cache-r3": {
+          "FAIL": 2,
+          "PASS": 1
+        },
+        "cache-r4-scope": {
+          "FAIL": 2,
+          "PASS": 1
+        }
+      },
+      "shared_series_output_identical_to_the_release_before": true,
+      "f08": {
+        "saved_pairs": 3,
+        "matched_recording_outcomes": 3,
+        "recorded_addresses_equal_after_masking": true,
+        "request_lists_equal": true,
+        "stderr_tails_equal_after_masking": {
+          "loopback": true,
+          "link-local": true,
+          "script": true
+        }
+      },
+      "f11": {
+        "saved_pairs": 4,
+        "all_equal_after_normalization": true
+      },
+      "cache_r4_scope": {
+        "token_endpoint_requests_per_case": [
+          2
+        ],
+        "recorded_policy_violations_by_case": [
+          4,
+          4,
+          0
+        ]
+      }
+    },
+    {
+      "from": "0.20.2",
+      "to": "0.21.0",
+      "pull_request": 433,
+      "npm_dependency_declaration_changed": false,
+      "package_json_fields_changed": [
+        "version"
+      ],
+      "bundled_sdk_changed": false,
+      "helper_bodies_compared": 12,
+      "helper_bodies_identical": 12,
+      "first_party_sections_added": [
+        "src/lib/param-headers.ts"
+      ],
+      "first_party_sections_changed": [
+        "src/lib/utils.ts"
+      ],
+      "other_sections_changed": [
+        "node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/schemas.js"
+      ],
+      "option_literals_added": [],
+      "main_bundle_lines_added": 111,
+      "main_bundle_lines_removed": 11,
+      "proxy_lines_changed_apart_from_the_bundle_file_name": 0,
+      "client_lines_changed_apart_from_the_bundle_file_name": 0,
+      "completed_pairs": 22,
+      "exit_codes": [
+        0
+      ],
+      "pairs_with_a_result_on_both_sides": 22,
+      "pairs_not_compared": 0,
+      "summaries_identical_as_saved": 16,
+      "summaries_equal_apart_from_the_release_number": 4,
+      "original_procedures_compared_after_normalization": [
+        "original-f08",
+        "original-f11"
+      ],
+      "per_case_verdicts_equal": {
+        "v2": true,
+        "cache-r2": true,
+        "cache-r3": true,
+        "cache-r4-scope": true
+      },
+      "verdict_totals": {
+        "v2": {
+          "FAIL": 2,
+          "INCONCLUSIVE": 3,
+          "PASS": 13
+        },
+        "cache-r2": {
+          "FAIL": 2,
+          "INCONCLUSIVE": 1
+        },
+        "cache-r3": {
+          "FAIL": 2,
+          "PASS": 1
+        },
+        "cache-r4-scope": {
+          "FAIL": 2,
+          "PASS": 1
+        }
+      },
+      "shared_series_output_identical_to_the_release_before": true,
+      "f08": {
+        "saved_pairs": 3,
+        "matched_recording_outcomes": 3,
+        "recorded_addresses_equal_after_masking": true,
+        "request_lists_equal": true,
+        "stderr_tails_equal_after_masking": {
+          "loopback": true,
+          "link-local": true,
+          "script": true
+        }
+      },
+      "f11": {
+        "saved_pairs": 4,
+        "all_equal_after_normalization": true
+      },
+      "cache_r4_scope": {
+        "token_endpoint_requests_per_case": [
+          2
+        ],
+        "recorded_policy_violations_by_case": [
+          4,
+          4,
+          0
+        ]
+      }
+    },
+    {
+      "from": "0.21.0",
+      "to": "0.21.1",
+      "pull_request": 436,
+      "npm_dependency_declaration_changed": false,
+      "package_json_fields_changed": [
+        "version"
+      ],
+      "bundled_sdk_changed": false,
+      "helper_bodies_compared": 12,
+      "helper_bodies_identical": 12,
+      "first_party_sections_added": [],
+      "first_party_sections_changed": [
+        "src/lib/utils.ts"
+      ],
+      "other_sections_changed": [],
+      "option_literals_added": [],
+      "main_bundle_lines_added": 17,
+      "main_bundle_lines_removed": 2,
+      "proxy_lines_changed_apart_from_the_bundle_file_name": 0,
+      "client_lines_changed_apart_from_the_bundle_file_name": 0,
+      "completed_pairs": 22,
+      "exit_codes": [
+        0
+      ],
+      "pairs_with_a_result_on_both_sides": 22,
+      "pairs_not_compared": 0,
+      "summaries_identical_as_saved": 16,
+      "summaries_equal_apart_from_the_release_number": 4,
+      "original_procedures_compared_after_normalization": [
+        "original-f08",
+        "original-f11"
+      ],
+      "per_case_verdicts_equal": {
+        "v2": true,
+        "cache-r2": true,
+        "cache-r3": true,
+        "cache-r4-scope": true
+      },
+      "verdict_totals": {
+        "v2": {
+          "FAIL": 2,
+          "INCONCLUSIVE": 3,
+          "PASS": 13
+        },
+        "cache-r2": {
+          "FAIL": 2,
+          "INCONCLUSIVE": 1
+        },
+        "cache-r3": {
+          "FAIL": 2,
+          "PASS": 1
+        },
+        "cache-r4-scope": {
+          "FAIL": 2,
+          "PASS": 1
+        }
+      },
+      "shared_series_output_identical_to_the_release_before": true,
+      "f08": {
+        "saved_pairs": 3,
+        "matched_recording_outcomes": 3,
+        "recorded_addresses_equal_after_masking": true,
+        "request_lists_equal": true,
+        "stderr_tails_equal_after_masking": {
+          "loopback": true,
+          "link-local": true,
+          "script": true
+        }
+      },
+      "f11": {
+        "saved_pairs": 4,
+        "all_equal_after_normalization": true
+      },
+      "cache_r4_scope": {
+        "token_endpoint_requests_per_case": [
+          2
+        ],
+        "recorded_policy_violations_by_case": [
+          4,
+          4,
+          0
+        ]
+      }
+    }
+  ],
+  "comparison": {
+    "pairs_against_the_package": 16,
+    "bench_self_check_pairs": 6,
+    "default_scenarios_only": true,
+    "summary_unit": "the last line each series saved",
+    "seven_bounded_observations_retained": true,
+    "records": [
+      "F-01",
+      "F-02",
+      "F-04",
+      "F-08",
+      "F-09",
+      "F-10",
+      "F-11"
+    ],
+    "shared_series_output_sha256": {
+      "0.20.0": "baae32271121821a233f842654bad7ac3434cb7b7848db7904b78e031108ce08",
+      "0.20.1": "baae32271121821a233f842654bad7ac3434cb7b7848db7904b78e031108ce08",
+      "0.20.2": "baae32271121821a233f842654bad7ac3434cb7b7848db7904b78e031108ce08",
+      "0.21.0": "baae32271121821a233f842654bad7ac3434cb7b7848db7904b78e031108ce08",
+      "0.21.1": "baae32271121821a233f842654bad7ac3434cb7b7848db7904b78e031108ce08"
+    }
+  },
+  "f08_log_review": {
+    "stderr_window_characters": 2500,
+    "record_poll_ms": 50,
+    "stderr_tail_lines": {
+      "0.20.1": {
+        "loopback": 17,
+        "link-local": 17,
+        "script": 32
+      },
+      "0.20.0": {
+        "loopback": 15,
+        "link-local": 17,
+        "script": 32
+      },
+      "0.20.2": {
+        "loopback": 17,
+        "link-local": 17,
+        "script": 32
+      },
+      "0.21.0": {
+        "loopback": 17,
+        "link-local": 17,
+        "script": 32
+      },
+      "0.21.1": {
+        "loopback": 17,
+        "link-local": 17,
+        "script": 32
+      }
+    }
+  },
+  "upstream": {
+    "pull_requests": [
+      435,
+      434,
+      433,
+      436
+    ],
+    "cve_or_ghsa_identifiers_in_release_notes_and_pull_requests": 0
+  },
+  "not_measured": [
+    "repeat of a refused request after a replaced session (0.20.1)",
+    "repeat of resource subscriptions and the log level on a new session (0.20.2)",
+    "Mcp-Param headers from the x-mcp-header annotation (0.21.0)",
+    "retry after error -32020 (0.21.0)",
+    "closing of the notification stream of a replaced session (0.21.1)",
+    "--negotiate",
+    "--negotiate-spn",
+    "session end on shutdown",
+    "provider behavior during shutdown",
+    "closing of the connection probe in isolation",
+    "reopening of the notification stream",
+    "refresh lease under contention between two processes",
+    "--client-metadata-url validation",
+    "authorization code handling by the rewritten callback server",
+    "--instructions-file",
+    "-32602 answer for an ignored tool",
+    "byte order mark in header and JSON argument files",
+    "standard input watch",
+    "cookie handling",
+    "--header-command",
+    "--no-oauth",
+    "--header-command-timeout",
+    "optional flags of earlier releases",
+    "entry points without OAuth",
+    "HTTP server URL on the IPv6 loopback address",
+    "clean install of the releases",
+    "SDK sign-in fallback after a refused refresh",
+    "modern response-stream cancellation",
+    "sign-in midway through a session",
+    "pending-browser-tab limit",
+    "npm provenance attestations"
+  ],
+  "hardening_classification_retained": [
+    "F-04",
+    "F-11"
+  ],
+  "author": "Alex Gercog"
+}

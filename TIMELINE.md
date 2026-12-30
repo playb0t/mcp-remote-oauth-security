@@ -43,6 +43,7 @@
 | 2026-12-22 | [F-01 across 0.1.32 to 0.19.0](docs/research-2026-12-22-f01-versions/README.md): the published evidence for CVE-2026-51994 in one table, release by release. The request path was observed at run time in 77 of the 84 stable releases. In the other seven, 0.16.8 and 0.17.0 among them, the compared functions on the path are byte-identical to a release that ran. |
 | 2026-12-23 | [0.19.1 default-scenario assessment](docs/research-2026-12-23/README.md): observations retained for the seven original records. The release changes how a refresh lease is written and which `--client-metadata-url` values are accepted; neither change was measured. |
 | 2026-12-27 | [0.20.0 default-scenario assessment](docs/research-2026-12-27/README.md): observations retained for the seven original records. The release adds the `--negotiate` options and changes how the proxy ends a session, closes its connection probe and reopens the notification stream; the run set neither option and isolates none of the other three changes. |
+| 2026-12-30 | [0.20.1, 0.20.2, 0.21.0 and 0.21.1 default-scenario assessment](docs/research-2026-12-30/README.md): observations retained for the seven original records on all four releases, published on 29 December. Three of them change how the proxy recovers when the server replaces a session, and 0.21.0, in the modern protocol mode over HTTP, copies annotated tool arguments into `Mcp-Param-` request headers; none of the four changes was measured. |
 
 ## Coordination status
 

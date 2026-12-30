@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "research_date": "2026-12-30",
+  "source_artifacts": {
+    "repo_base": "136a714aac457f2fbd33a81cd03a0d3d65fa5446",
+    "package_archive_sha256": {
+      "0.20.1": "d6140fd1d7f1a023dc1f66988a1c4e1dc03dfce39830dddd499a56275f4cb610",
+      "0.20.2": "5c459f7d0201efe6b10575b9aa28a2d71d3c9ca3ff30e8249e5431c5372dbcf4",
+      "0.21.0": "b4083844f42879bfd0fc297ba8aafabe939d24fd688c0e6430335b1efa59bbae",
+      "0.21.1": "e13fa457876399a5c05a00cf4782cef2f38a0eccf311fcaf2b5a9fc4f3e972b7"
+    }
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 10227,
+      "sha256": "f46af0801940eaaca89acf571a4f0590a03e8ba1d140a89920ce075cd48f1132"
+    },
+    {
+      "path": "SUMMARY.json",
+      "bytes": 14369,
+      "sha256": "57c102b0552a05cb7e3a03f42b4aad08c784e6eb760507aee9b3db541cd6a84e"
+    }
+  ]
+}
