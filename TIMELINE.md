@@ -44,6 +44,7 @@
 | 2026-12-23 | [0.19.1 default-scenario assessment](docs/research-2026-12-23/README.md): observations retained for the seven original records. The release changes how a refresh lease is written and which `--client-metadata-url` values are accepted; neither change was measured. |
 | 2026-12-27 | [0.20.0 default-scenario assessment](docs/research-2026-12-27/README.md): observations retained for the seven original records. The release adds the `--negotiate` options and changes how the proxy ends a session, closes its connection probe and reopens the notification stream; the run set neither option and isolates none of the other three changes. |
 | 2026-12-30 | [0.20.1, 0.20.2, 0.21.0 and 0.21.1 default-scenario assessment](docs/research-2026-12-30/README.md): observations retained for the seven original records on all four releases, published on 29 December. Three of them change how the proxy recovers when the server replaces a session, and 0.21.0, in the modern protocol mode over HTTP, copies annotated tool arguments into `Mcp-Param-` request headers; none of the four changes was measured. |
+| 2027-01-01 | [0.21.2, 0.21.3 and 0.21.4 default-scenario assessment](docs/research-2027-01-01/README.md): observations retained for the seven original records on all three releases, published on 31 December and 1 January. Each carries one change, to the substitution of an environment value into a JSON argument, to a repeated header and to the reading of a 401 answer; none of the three was measured. |
 
 ## Coordination status
 
